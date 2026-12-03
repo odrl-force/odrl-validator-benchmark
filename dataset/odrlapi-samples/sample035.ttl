@@ -1,5 +1,4 @@
 @prefix odrl: <http://www.w3.org/ns/odrl/2/> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 
 #valid (Modified example 25, constraint on consequence)
@@ -21,7 +20,7 @@
                 odrl:constraint [
                     odrl:leftOperand odrl:dateTime ;
                     odrl:operator odrl:lteq;
-                    odrl:rightOperand "2017-12-31"^^xsd:date
+                    odrl:rightOperand "2017-12-31"
                 ] 
             ]
         ]            

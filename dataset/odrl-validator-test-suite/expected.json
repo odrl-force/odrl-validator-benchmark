@@ -1,0 +1,328 @@
+[
+  {
+    "id": "R02-invalid-policy-without-rules",
+    "file": "core/R02-invalid-policy-without-rules.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R02"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Policy without rules"
+      ],
+      "conflicts": []
+    },
+    "justification": "The policy has no permission, prohibition or obligation"
+  },
+  {
+    "id": "R108-invalid-permission-typed-as-duty",
+    "file": "core/R108-invalid-permission-typed-as-duty.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R108"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Permission is not typed as Permission"
+      ],
+      "conflicts": []
+    },
+    "justification": "The permission is typed as odrl:Duty, not as odrl:Permission"
+  },
+  {
+    "id": "R109-invalid-obligation-typed-as-permission",
+    "file": "core/R109-invalid-obligation-typed-as-permission.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R109"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Obligation is not typed as Duty"
+      ],
+      "conflicts": []
+    },
+    "justification": "The obligation is typed as odrl:Permission, not as odrl:Duty"
+  },
+  {
+    "id": "R11-invalid-rules-without-action-and-target",
+    "file": "core/R11-invalid-rules-without-action-and-target.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R11",
+      "R25",
+      "R27"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule without action",
+        "Permission without target",
+        "Prohibition without target"
+      ],
+      "conflicts": []
+    },
+    "justification": "A permission and a prohibition without action and without target"
+  },
+  {
+    "id": "R11-valid-rules-with-action-and-target",
+    "file": "core/R11-valid-rules-with-action-and-target.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R11",
+      "R25",
+      "R27"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "A permission and a prohibition, each one with one action and one target"
+  },
+  {
+    "id": "R110-invalid-prohibition-typed-as-duty",
+    "file": "core/R110-invalid-prohibition-typed-as-duty.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R110"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Prohibition is not typed as Prohibition"
+      ],
+      "conflicts": []
+    },
+    "justification": "The prohibition is typed as odrl:Duty, not as odrl:Prohibition"
+  },
+  {
+    "id": "R16-valid-untyped-asset-and-party",
+    "file": "core/R16-valid-untyped-asset-and-party.ttl",
+    "category": "Asset",
+    "requirements": [
+      "R16",
+      "R19"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The target and the assignee are not typed as odrl:Asset and odrl:Party. This only gives warnings, so the policy is valid"
+  },
+  {
+    "id": "R51-invalid-datetime-with-isa",
+    "file": "constraints/R51-invalid-datetime-with-isa.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R51"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:dateTime"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:dateTime can only be used with comparison operators, and here it is odrl:isA"
+  },
+  {
+    "id": "R51-valid-datetime-with-lt",
+    "file": "constraints/R51-valid-datetime-with-lt.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R51",
+      "R52"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "odrl:dateTime with lt and an xsd:date"
+  },
+  {
+    "id": "R52-invalid-datetime-not-a-date",
+    "file": "constraints/R52-invalid-datetime-not-a-date.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R52"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Wrong rightOperand datatype for odrl:dateTime"
+      ],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:dateTime is the string \"tomorrow\", not an xsd:date or xsd:dateTime"
+  },
+  {
+    "id": "R13-invalid-action-not-in-profile",
+    "file": "profiles/R13-invalid-action-not-in-profile.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Unknown action"
+      ],
+      "conflicts": []
+    },
+    "justification": "The policy declares the TOSL profile, but tosl:fly is not an action of TOSL"
+  },
+  {
+    "id": "R32-invalid-tosl-action-without-profile",
+    "file": "profiles/R32-invalid-tosl-action-without-profile.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R32",
+      "R13"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Unknown action"
+      ],
+      "conflicts": []
+    },
+    "justification": "tosl:terminate is a TOSL action, but the policy does not declare the TOSL profile"
+  },
+  {
+    "id": "R33-invalid-dpv-leftoperand-without-profile",
+    "file": "profiles/R33-invalid-dpv-leftoperand-without-profile.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R33",
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Unknown leftOperand"
+      ],
+      "conflicts": []
+    },
+    "justification": "dpv-odrl:Purpose is a DPV-ODRL leftOperand, but the policy does not declare the DPV-ODRL profile"
+  },
+  {
+    "id": "R33-valid-tosl-leftoperand-with-profile",
+    "file": "profiles/R33-valid-tosl-leftoperand-with-profile.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R33",
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "tosl:compliance is a TOSL leftOperand, and the policy declares the TOSL profile"
+  },
+  {
+    "id": "R41-invalid-leftoperand-not-in-profile",
+    "file": "profiles/R41-invalid-leftoperand-not-in-profile.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Unknown leftOperand"
+      ],
+      "conflicts": []
+    },
+    "justification": "The policy declares the TOSL profile, but tosl:shoeSize is not a leftOperand of TOSL"
+  },
+  {
+    "id": "I1-conflict-duty-and-prohibition",
+    "file": "conflicts/I1-conflict-duty-and-prohibition.ttl",
+    "category": "Inconsistency",
+    "requirements": [
+      "I1",
+      "I2"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": [
+        "Duty and prohibition with the same action, target and assignee",
+        "Permission and prohibition with the same action, target and assignee"
+      ]
+    },
+    "justification": "Alice must use file1 (obligation), may use it (permission) and must not use it (prohibition)"
+  },
+  {
+    "id": "I2-conflict-permission-and-prohibition",
+    "file": "conflicts/I2-conflict-permission-and-prohibition.ttl",
+    "category": "Inconsistency",
+    "requirements": [
+      "I2"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": [
+        "Permission and prohibition with the same action, target and assignee"
+      ]
+    },
+    "justification": "Alice may use file1 and must not use it"
+  },
+  {
+    "id": "I2-no-conflict-different-assignee",
+    "file": "conflicts/I2-no-conflict-different-assignee.ttl",
+    "category": "Inconsistency",
+    "requirements": [
+      "I2"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Alice may use file1 and Bob must not use it, so there is no conflict"
+  },
+  {
+    "id": "I3-conflict-purpose-with-two-values",
+    "file": "conflicts/I3-conflict-purpose-with-two-values.ttl",
+    "category": "Inconsistency",
+    "requirements": [
+      "I3"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": [
+        "Two eq constraints with the same leftOperand and different rightOperands"
+      ]
+    },
+    "justification": "The purpose must be both dpv:Advertising and dpv:NonCommercialResearch, so the permission can never be used"
+  }
+]

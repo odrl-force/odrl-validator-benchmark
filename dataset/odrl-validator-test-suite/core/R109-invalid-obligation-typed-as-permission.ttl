@@ -1,0 +1,13 @@
+@prefix : <http://example.com/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+:policy1 a odrl:Set ;
+    odrl:obligation :obl1 .
+
+:obl1 a odrl:Permission ;
+    odrl:assignee :alice ;
+    odrl:action odrl:use ;
+    odrl:target :file1 .
+
+:alice a odrl:Party .
+:file1 a odrl:Asset .

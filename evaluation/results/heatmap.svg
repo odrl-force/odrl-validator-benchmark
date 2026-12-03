@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="308" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="255" y="22" text-anchor="middle" font-size="15" fill="#3d3d3a">Core</text>
+<text x="255" y="40" text-anchor="middle" font-size="11" fill="#7a7a75">40 invalid · 24 valid</text>
+<text x="385" y="22" text-anchor="middle" font-size="15" fill="#3d3d3a">Normalization</text>
+<text x="385" y="40" text-anchor="middle" font-size="11" fill="#7a7a75">3 invalid · 23 valid</text>
+<text x="515" y="22" text-anchor="middle" font-size="15" fill="#3d3d3a">Constraints</text>
+<text x="515" y="40" text-anchor="middle" font-size="11" fill="#7a7a75">26 invalid · 12 valid</text>
+<text x="645" y="22" text-anchor="middle" font-size="15" fill="#3d3d3a">Profiles</text>
+<text x="645" y="40" text-anchor="middle" font-size="11" fill="#7a7a75">6 invalid · 80 valid</text>
+<text x="775" y="22" text-anchor="middle" font-size="15" fill="#3d3d3a">Conflicts</text>
+<text x="775" y="40" text-anchor="middle" font-size="11" fill="#7a7a75">4 with conflicts</text>
+<text x="905" y="22" text-anchor="middle" font-size="15" fill="#3d3d3a">Syntax</text>
+<text x="905" y="40" text-anchor="middle" font-size="11" fill="#7a7a75">6 invalid · 0 valid</text>
+<text x="178" y="89" text-anchor="end" font-size="15" fill="#1f1f1d">odrl-validator</text>
+<rect x="193" y="55" width="124" height="58" rx="6" fill="rgb(13,56,110)"/>
+<text x="255" y="84" text-anchor="middle" font-size="17" fill="#ffffff">0.99</text>
+<text x="255" y="101" text-anchor="middle" font-size="11" fill="#ffffff">TP 39 · FN 1 · FP 0</text>
+<rect x="323" y="55" width="124" height="58" rx="6" fill="rgb(13,54,107)"/>
+<text x="385" y="84" text-anchor="middle" font-size="17" fill="#ffffff">1.00</text>
+<text x="385" y="101" text-anchor="middle" font-size="11" fill="#ffffff">TP 3 · FN 0 · FP 0</text>
+<rect x="453" y="55" width="124" height="58" rx="6" fill="rgb(13,54,107)"/>
+<text x="515" y="84" text-anchor="middle" font-size="17" fill="#ffffff">1.00</text>
+<text x="515" y="101" text-anchor="middle" font-size="11" fill="#ffffff">TP 26 · FN 0 · FP 0</text>
+<rect x="583" y="55" width="124" height="58" rx="6" fill="rgb(57,135,229)"/>
+<text x="645" y="84" text-anchor="middle" font-size="17" fill="#1f1f1d">0.50</text>
+<text x="645" y="101" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 5 · FN 1 · FP 9</text>
+<rect x="713" y="55" width="124" height="58" rx="6" fill="rgb(13,54,107)"/>
+<text x="775" y="84" text-anchor="middle" font-size="17" fill="#ffffff">1.00</text>
+<text x="775" y="101" text-anchor="middle" font-size="11" fill="#ffffff">TP 4 · FN 0 · FP 0</text>
+<rect x="843" y="55" width="124" height="58" rx="6" fill="rgb(13,54,107)"/>
+<text x="905" y="84" text-anchor="middle" font-size="17" fill="#ffffff">1.00</text>
+<text x="905" y="101" text-anchor="middle" font-size="11" fill="#ffffff">TP 6 · FN 0 · FP 0</text>
+<text x="178" y="153" text-anchor="end" font-size="15" fill="#1f1f1d">odrlapi</text>
+<rect x="193" y="119" width="124" height="58" rx="6" fill="rgb(36,104,188)"/>
+<text x="255" y="148" text-anchor="middle" font-size="17" fill="#ffffff">0.68</text>
+<text x="255" y="165" text-anchor="middle" font-size="11" fill="#ffffff">TP 21 · FN 19 · FP 1</text>
+<rect x="323" y="119" width="124" height="58" rx="6" fill="rgb(76,146,230)"/>
+<text x="385" y="148" text-anchor="middle" font-size="17" fill="#1f1f1d">0.44</text>
+<text x="385" y="165" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 2 · FN 1 · FP 4</text>
+<rect x="453" y="119" width="124" height="58" rx="6" fill="rgb(39,112,201)"/>
+<text x="515" y="148" text-anchor="middle" font-size="17" fill="#ffffff">0.63</text>
+<text x="515" y="165" text-anchor="middle" font-size="11" fill="#ffffff">TP 12 · FN 14 · FP 0</text>
+<rect x="583" y="119" width="124" height="58" rx="6" fill="rgb(76,146,230)"/>
+<text x="645" y="148" text-anchor="middle" font-size="17" fill="#1f1f1d">0.44</text>
+<text x="645" y="165" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 2 · FN 4 · FP 1</text>
+<rect x="713" y="119" width="124" height="58" rx="6" fill="rgb(205,226,251)"/>
+<text x="775" y="148" text-anchor="middle" font-size="17" fill="#1f1f1d">0.00</text>
+<text x="775" y="165" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 0 · FN 4 · FP 0</text>
+<rect x="843" y="119" width="124" height="58" rx="6" fill="rgb(57,135,229)"/>
+<text x="905" y="148" text-anchor="middle" font-size="17" fill="#1f1f1d">0.50</text>
+<text x="905" y="165" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 2 · FN 4 · FP 0</text>
+<text x="178" y="217" text-anchor="end" font-size="15" fill="#1f1f1d">odrl-multi-agent-shacl</text>
+<rect x="193" y="183" width="124" height="58" rx="6" fill="rgb(61,138,229)"/>
+<text x="255" y="212" text-anchor="middle" font-size="17" fill="#1f1f1d">0.49</text>
+<text x="255" y="229" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 19 · FN 21 · FP 19</text>
+<rect x="323" y="183" width="124" height="58" rx="6" fill="rgb(205,226,251)"/>
+<text x="385" y="212" text-anchor="middle" font-size="17" fill="#1f1f1d">0.00</text>
+<text x="385" y="229" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 0 · FN 3 · FP 23</text>
+<rect x="453" y="183" width="124" height="58" rx="6" fill="rgb(52,130,224)"/>
+<text x="515" y="212" text-anchor="middle" font-size="17" fill="#1f1f1d">0.53</text>
+<text x="515" y="229" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 10 · FN 16 · FP 2</text>
+<rect x="583" y="183" width="124" height="58" rx="6" fill="rgb(205,226,251)"/>
+<text x="645" y="212" text-anchor="middle" font-size="17" fill="#1f1f1d">0.00</text>
+<text x="645" y="229" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 0 · FN 6 · FP 51</text>
+<rect x="713" y="183" width="124" height="58" rx="6" fill="rgb(205,226,251)"/>
+<text x="775" y="212" text-anchor="middle" font-size="17" fill="#1f1f1d">0.00</text>
+<text x="775" y="229" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 0 · FN 4 · FP 0</text>
+<rect x="843" y="183" width="124" height="58" rx="6" fill="rgb(13,54,107)"/>
+<text x="905" y="212" text-anchor="middle" font-size="17" fill="#ffffff">1.00</text>
+<text x="905" y="229" text-anchor="middle" font-size="11" fill="#ffffff">TP 6 · FN 0 · FP 0</text>
+<text x="178" y="281" text-anchor="end" font-size="15" fill="#1f1f1d">agentodrl-shacl</text>
+<rect x="193" y="247" width="124" height="58" rx="6" fill="rgb(84,151,231)"/>
+<text x="255" y="276" text-anchor="middle" font-size="17" fill="#1f1f1d">0.42</text>
+<text x="255" y="293" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 16 · FN 24 · FP 20</text>
+<rect x="323" y="247" width="124" height="58" rx="6" fill="rgb(205,226,251)"/>
+<text x="385" y="276" text-anchor="middle" font-size="17" fill="#1f1f1d">0.00</text>
+<text x="385" y="293" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 0 · FN 3 · FP 23</text>
+<rect x="453" y="247" width="124" height="58" rx="6" fill="rgb(177,208,246)"/>
+<text x="515" y="276" text-anchor="middle" font-size="17" fill="#1f1f1d">0.10</text>
+<text x="515" y="293" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 2 · FN 24 · FP 11</text>
+<rect x="583" y="247" width="124" height="58" rx="6" fill="rgb(205,226,251)"/>
+<text x="645" y="276" text-anchor="middle" font-size="17" fill="#1f1f1d">0.00</text>
+<text x="645" y="293" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 0 · FN 6 · FP 79</text>
+<rect x="713" y="247" width="124" height="58" rx="6" fill="rgb(205,226,251)"/>
+<text x="775" y="276" text-anchor="middle" font-size="17" fill="#1f1f1d">0.00</text>
+<text x="775" y="293" text-anchor="middle" font-size="11" fill="#1f1f1d">TP 0 · FN 4 · FP 0</text>
+<rect x="843" y="247" width="124" height="58" rx="6" fill="rgb(13,54,107)"/>
+<text x="905" y="276" text-anchor="middle" font-size="17" fill="#ffffff">1.00</text>
+<text x="905" y="293" text-anchor="middle" font-size="11" fill="#ffffff">TP 6 · FN 0 · FP 0</text>
+</svg>

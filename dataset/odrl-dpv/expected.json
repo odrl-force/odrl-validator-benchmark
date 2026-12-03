@@ -1,31 +1,451 @@
 [
-  {"id":"data-age","file":"data-age.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"data-data-source","file":"data-data-source.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"data-data","file":"data-data.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"data-gender","file":"data-gender.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"data-nationality","file":"data-nationality.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"data-personal-data","file":"data-personal-data.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"entities-actor","file":"entities-actor.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"entities-agent","file":"entities-agent.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"entities-entity","file":"entities-entity.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"entities-human-subject","file":"entities-human-subject.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"entities-legal-entity","file":"entities-legal-entity.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"entities-organisation","file":"entities-organisation.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"entities-party-collection","file":"entities-party-collection.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"entities-recipient","file":"entities-recipient.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"legal-gdpr-consent","file":"legal-gdpr-consent.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"location-location","file":"location-location.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"processing-action-refinement","file":"processing-action-refinement.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"processing-processing","file":"processing-processing.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"purpose-purpose","file":"purpose-purpose.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"rights-justifications-rights-justifications","file":"rights-justifications-rights-justifications.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"risk-risk","file":"risk-risk.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"risk-severity","file":"risk-severity.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"sector-sector","file":"sector-sector.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"status-status","file":"status-status.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"tech-tech-constraint","file":"tech-tech-constraint.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"tech-tech","file":"tech-tech.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"temporal-duration","file":"temporal-duration.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"temporal-frequency","file":"temporal-frequency.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"tom-tom","file":"tom-tom.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}}
+  {
+    "id": "data-age",
+    "file": "data-age.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "R101"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission whose assignee is a PartyCollection with a refinement on dpv-odrl:Age"
+  },
+  {
+    "id": "data-data-source",
+    "file": "data-data-source.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a constraint on dpv-odrl:DataSource"
+  },
+  {
+    "id": "data-data",
+    "file": "data-data.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the DPV action dpv-odrl:Use, the target is typed with a term of the profile"
+  },
+  {
+    "id": "data-gender",
+    "file": "data-gender.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "R101"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission whose assignee is a PartyCollection with a refinement on dpv-odrl:Gender"
+  },
+  {
+    "id": "data-nationality",
+    "file": "data-nationality.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "R101"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission whose assignee is a PartyCollection with a refinement on dpv-odrl:Nationality"
+  },
+  {
+    "id": "data-personal-data",
+    "file": "data-personal-data.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "R105"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission whose target is an AssetCollection with a refinement on dpv-odrl:PersonalData, and a constraint on dpv-odrl:Purpose"
+  },
+  {
+    "id": "entities-actor",
+    "file": "entities-actor.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "R101"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission whose assignee is a PartyCollection with a refinement on dpv-odrl:Actor, and a constraint on dpv-odrl:HumanInvolvement"
+  },
+  {
+    "id": "entities-agent",
+    "file": "entities-agent.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "R101"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission whose assignee is a PartyCollection with a refinement on dpv-odrl:Agent"
+  },
+  {
+    "id": "entities-entity",
+    "file": "entities-entity.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a constraint on dpv-odrl:Purpose"
+  },
+  {
+    "id": "entities-human-subject",
+    "file": "entities-human-subject.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "R101"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission whose assignee is a PartyCollection with a refinement on dpv-odrl:HumanSubject"
+  },
+  {
+    "id": "entities-legal-entity",
+    "file": "entities-legal-entity.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "R101"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission whose assignee is a PartyCollection with a refinement on dpv-odrl:LegalEntity"
+  },
+  {
+    "id": "entities-organisation",
+    "file": "entities-organisation.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "R101"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission whose assignee is a PartyCollection with a refinement on dpv-odrl:Organisation"
+  },
+  {
+    "id": "entities-party-collection",
+    "file": "entities-party-collection.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "R101"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission whose assignee is a PartyCollection with a refinement on dpv-odrl:Entity, and a constraint on dpv-odrl:Purpose"
+  },
+  {
+    "id": "entities-recipient",
+    "file": "entities-recipient.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the DPV action dpv-odrl:Transfer and a constraint on dpv-odrl:Recipient"
+  },
+  {
+    "id": "legal-gdpr-consent",
+    "file": "legal-gdpr-consent.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with constraints on dpv-odrl:Law and dpv-odrl:LegalBasis"
+  },
+  {
+    "id": "location-location",
+    "file": "location-location.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a constraint on dpv-odrl:Location"
+  },
+  {
+    "id": "processing-action-refinement",
+    "file": "processing-action-refinement.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the DPV action dpv-odrl:Use refined on dpv-odrl:Location"
+  },
+  {
+    "id": "processing-processing",
+    "file": "processing-processing.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the DPV action dpv-odrl:Anonymise"
+  },
+  {
+    "id": "purpose-purpose",
+    "file": "purpose-purpose.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a constraint on dpv-odrl:Purpose"
+  },
+  {
+    "id": "rights-justifications-rights-justifications",
+    "file": "rights-justifications-rights-justifications.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R10",
+      "R13",
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Agreement with an obligation to delete (dpv-odrl:Delete) and constraints on dpv-odrl:Right and dpv-odrl:Justification"
+  },
+  {
+    "id": "risk-risk",
+    "file": "risk-risk.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Prohibition with a constraint on dpv-odrl:Risk"
+  },
+  {
+    "id": "risk-severity",
+    "file": "risk-severity.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Prohibition with a constraint on dpv-odrl:Severity"
+  },
+  {
+    "id": "sector-sector",
+    "file": "sector-sector.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a constraint on dpv-odrl:Sector"
+  },
+  {
+    "id": "status-status",
+    "file": "status-status.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a constraint on dpv-odrl:Status"
+  },
+  {
+    "id": "tech-tech-constraint",
+    "file": "tech-tech-constraint.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a constraint on dpv-odrl:Technology"
+  },
+  {
+    "id": "tech-tech",
+    "file": "tech-tech.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the DPV action dpv-odrl:Use, the target is typed with a term of the profile"
+  },
+  {
+    "id": "temporal-duration",
+    "file": "temporal-duration.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a constraint on dpv-odrl:Duration"
+  },
+  {
+    "id": "temporal-frequency",
+    "file": "temporal-frequency.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a constraint on dpv-odrl:Frequency"
+  },
+  {
+    "id": "tom-tom",
+    "file": "tom-tom.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a constraint on dpv-odrl:TechnicalOrganisationalMeasure"
+  }
 ]

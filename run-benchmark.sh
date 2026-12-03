@@ -13,25 +13,31 @@ START=0
 start() { START=$(date +%s); }
 stop() { echo "$1,$(($(date +%s) - START)),$FILES" >> $TIMES; }
 
-echo "1/5 Preparing odrlapi (downloaded and built only the first time)"
+echo "1/6 Preparing odrlapi (downloaded and built only the first time)"
 sh validators/odrlapi/setup.sh
 
-echo "2/5 Installing odrl-validator and validating the dataset"
+echo "2/6 Installing odrl-validator and validating the dataset"
 npm install --silent --prefix validators/odrl-validator
 start
 node validators/odrl-validator/run.js > /dev/null
 stop odrl-validator
 
-echo "3/5 Installing the SHACL shapes of odrl-multi-agent-llm and validating the dataset"
+echo "3/6 Installing the SHACL shapes of odrl-multi-agent-llm and validating the dataset"
 sh validators/odrl-multi-agent-shacl/setup.sh
 start
 validators/odrl-multi-agent-shacl/.venv/bin/python validators/odrl-multi-agent-shacl/run.py > /dev/null
 stop odrl-multi-agent-shacl
 
-echo "4/5 Validating the dataset with odrlapi (about 15 minutes)"
+echo "4/6 Installing the SHACL shapes of AgentODRL and validating the dataset"
+sh validators/agentodrl-shacl/setup.sh
+start
+validators/agentodrl-shacl/.venv/bin/python validators/agentodrl-shacl/run.py > /dev/null
+stop agentodrl-shacl
+
+echo "5/6 Validating the dataset with odrlapi (about 10 minutes)"
 start
 sh validators/odrlapi/run.sh
 stop odrlapi
 
-echo "5/5 Comparing the results"
-node evaluation/compare.mjs
+echo "6/6 Comparing the results"
+node evaluation/evaluate.mjs
