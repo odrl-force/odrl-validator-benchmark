@@ -2,14 +2,19 @@
 // RQ1: does the validator tell valid and invalid policies apart?
 // RQ2: in which categories does it work well, and in which does it fail? (F1 score for each category)
 // Output in evaluation/results/: summary.md, errors.md, heatmap.svg and comparison.csv.
-// Usage: node evaluation/evaluate.mjs [folder ...]
+// Usage: node evaluation/evaluate.mjs [--out folder] [folder ...]
 // For example: node evaluation/evaluate.mjs odrlapi-samples. Without folders, it uses all of them.
-import { existsSync, readdirSync, readFileSync, writeFileSync } from 'fs';
-import { dirname, join } from 'path';
+// With --out, the output is saved in that folder instead of evaluation/results/.
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs';
+import { dirname, join, resolve } from 'path';
 
 const ROOT = join(import.meta.dirname, '..');
 const DATASET = join(ROOT, 'dataset');
 const RESULTS = join(import.meta.dirname, 'results');
+const args = process.argv.slice(2);
+const outIndex = args.indexOf('--out');
+const OUT = outIndex === -1 ? RESULTS : resolve(args.splice(outIndex, 2)[1]);
+mkdirSync(OUT, { recursive: true });
 const VALIDATORS = [ 'odrl-validator', 'odrlapi', 'odrl-multi-agent-shacl', 'agentodrl-shacl' ];
 
 // Reads a CSV file
@@ -23,7 +28,7 @@ function readCsv(path) {
 }
 
 // Reads the expected.json files
-const FOLDERS = process.argv.slice(2).map((f) => f.replace(/\/$/, ''));
+const FOLDERS = args.map((f) => f.replace(/\/$/, ''));
 const expected = [];
 for (const path of readdirSync(DATASET, { recursive: true }).filter((f) => f.endsWith('expected.json')).sort()) {
     const group = dirname(path);
@@ -217,17 +222,23 @@ const cellText = (c) => (f1(c) === null ? '–' : `${f1(c).toFixed(2)} (TP ${c.t
 for (const v of VALIDATORS) lines.push(`| ${v} | ${columns.map((c) => cellText(cells[v][c])).join(' | ')} |`);
 lines.push('', '![F1 score by category](heatmap.svg)');
 
-// Heatmap of RQ2: light blue is 0 and dark blue is 1.
-const RAMP = [ '#cde2fb', '#b7d3f6', '#9ec5f4', '#86b6ef', '#6da7ec', '#5598e7', '#3987e5', '#2a78d6', '#256abf', '#1c5cab', '#184f95', '#104281', '#0d366b' ];
+// Heatmap of RQ2: pastel colors from light (0) to darker (1). The text is white only on very dark colors.
+const RAMP = [ '#f3f8f6', '#e4f1ec', '#d3e9e1', '#c1e0d6', '#afd6ca', '#9dccbf', '#8bc2b4', '#79b7a8', '#69ac9d', '#5aa192' ];
 const rgb = (hex) => [ 1, 3, 5 ].map((i) => parseInt(hex.slice(i, i + 2), 16));
-function color(t) {
+function mix(t) {
     const x = Math.min(Math.max(t, 0), 1) * (RAMP.length - 1);
     const [ a, b ] = [ rgb(RAMP[Math.floor(x)]), rgb(RAMP[Math.ceil(x)]) ];
-    return `rgb(${a.map((value, i) => Math.round(value + (b[i] - value) * (x - Math.floor(x)))).join(',')})`;
+    return a.map((value, i) => Math.round(value + (b[i] - value) * (x - Math.floor(x))));
 }
-const LABEL = 190, W = 130, H = 64, GAP = 6, TOP = 52;
-const svg = [ `<svg xmlns="http://www.w3.org/2000/svg" width="${LABEL + columns.length * W}" height="${TOP + VALIDATORS.length * H}" font-family="Helvetica, Arial, sans-serif">`,
-    '<rect width="100%" height="100%" fill="#ffffff"/>' ];
+const color = (t) => `rgb(${mix(t).join(',')})`;
+const luminance = (c) => c.map((v) => v / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
+    .reduce((sum, v, i) => sum + v * [ 0.2126, 0.7152, 0.0722 ][i], 0);
+const inkOn = (t) => (luminance(mix(t)) < 0.15 ? '#ffffff' : '#1f2a28');
+const LABEL = 190, W = 130, H = 64, GAP = 6, TOP = 52, LEGEND = 56;
+const WIDTH = LABEL + columns.length * W, HEIGHT = TOP + VALIDATORS.length * H + LEGEND;
+const svg = [ `<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${HEIGHT}" font-family="Helvetica, Arial, sans-serif">`,
+    '<rect width="100%" height="100%" fill="#ffffff"/>',
+    `<defs><linearGradient id="ramp">${RAMP.map((c, i) => `<stop offset="${i / (RAMP.length - 1)}" stop-color="${c}"/>`).join('')}</linearGradient></defs>` ];
 columns.forEach((c, j) => {
     const x = LABEL + j * W + W / 2;
     const list = rows.filter((r) => columnOf(r) === c);
@@ -241,14 +252,22 @@ VALIDATORS.forEach((v, i) => {
     columns.forEach((c, j) => {
         const cell = cells[v][c];
         const score = f1(cell);
-        const fill = score === null ? '#f0efec' : color(score);
-        const ink = score === null ? '#7a7a75' : (score >= 0.6 ? '#ffffff' : '#1f1f1d');
+        const fill = score === null ? '#ffffff' : color(score);
+        const border = score === null ? ' stroke="#c8c8c3" stroke-dasharray="4 3"' : '';
+        const ink = score === null ? '#8a8a85' : inkOn(score);
         const x = LABEL + j * W;
-        svg.push(`<rect x="${x + GAP / 2}" y="${y + GAP / 2}" width="${W - GAP}" height="${H - GAP}" rx="6" fill="${fill}"/>`,
+        svg.push(`<rect x="${x + GAP / 2}" y="${y + GAP / 2}" width="${W - GAP}" height="${H - GAP}" rx="6" fill="${fill}"${border}/>`,
             `<text x="${x + W / 2}" y="${y + H / 2}" text-anchor="middle" font-size="17" fill="${ink}">${score === null ? '–' : score.toFixed(2)}</text>`,
             `<text x="${x + W / 2}" y="${y + H / 2 + 17}" text-anchor="middle" font-size="11" fill="${ink}">${score === null ? 'no policies' : `TP ${cell.tp} · FN ${cell.fn} · FP ${cell.fp}`}</text>`);
     });
 });
+// Legend: the colors from 0 to 1.
+const legendX = LABEL + GAP / 2, legendY = TOP + VALIDATORS.length * H + 18, legendW = 260;
+svg.push(`<text x="${LABEL - 12}" y="${legendY + 10}" text-anchor="end" font-size="12" fill="#5a5a55">F1 score</text>`,
+    `<rect x="${legendX}" y="${legendY}" width="${legendW}" height="12" rx="3" fill="url(#ramp)"/>`,
+    ...[ 0, 0.5, 1 ].map((t) => `<text x="${legendX + t * legendW}" y="${legendY + 28}" text-anchor="middle" font-size="11" fill="#5a5a55">${t}</text>`),
+    `<rect x="${legendX + legendW + 30}" y="${legendY}" width="18" height="12" rx="3" fill="#ffffff" stroke="#c8c8c3" stroke-dasharray="3 2"/>`,
+    `<text x="${legendX + legendW + 54}" y="${legendY + 10}" font-size="11" fill="#5a5a55">no policies</text>`);
 svg.push('</svg>');
 
 // errors.md: for each policy, the errors that each validator finds.
@@ -275,10 +294,10 @@ const header = [ 'group', 'file', 'category', 'expected', ...VALIDATORS, ...VALI
 const csvRows = rows.map((r) => [ r.e.group, r.e.file, r.e.category ?? '', r.e.expected.valid ? 'valid' : 'invalid',
     ...VALIDATORS.map((v) => r.v[v].verdict), ...VALIDATORS.map((v) => `${r.v[v].found.size}/${r.e.expected.validationResults.length}`) ].join(','));
 
-writeFileSync(join(RESULTS, 'summary.md'), lines.join('\n') + '\n');
-writeFileSync(join(RESULTS, 'errors.md'), errors.join('\n') + '\n');
-writeFileSync(join(RESULTS, 'heatmap.svg'), svg.join('\n') + '\n');
-writeFileSync(join(RESULTS, 'comparison.csv'), [ header.join(','), ...csvRows ].join('\n') + '\n');
+writeFileSync(join(OUT, 'summary.md'), lines.join('\n') + '\n');
+writeFileSync(join(OUT, 'errors.md'), errors.join('\n') + '\n');
+writeFileSync(join(OUT, 'heatmap.svg'), svg.join('\n') + '\n');
+writeFileSync(join(OUT, 'comparison.csv'), [ header.join(','), ...csvRows ].join('\n') + '\n');
 console.log(lines.join('\n'));
-console.log('\nDetails: evaluation/results/summary.md and evaluation/results/errors.md');
+console.log(`\nDetails: ${join(OUT, 'summary.md')} and ${join(OUT, 'errors.md')}`);
 if (!existsSync(join(RESULTS, 'times.csv'))) console.warn('No times.csv: run run-benchmark.sh to measure the time of each validator.');
