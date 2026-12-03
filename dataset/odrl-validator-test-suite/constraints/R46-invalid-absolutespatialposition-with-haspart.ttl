@@ -1,0 +1,20 @@
+@prefix : <http://example.com/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+# odrl:absoluteSpatialPosition only allows comparison operators, and here it is odrl:hasPart
+:policy1 a odrl:Set ;
+    odrl:permission :perm1 .
+
+:perm1 a odrl:Permission ;
+    odrl:assignee :alice ;
+    odrl:action odrl:use ;
+    odrl:target :file1 ;
+    odrl:constraint [
+        a odrl:Constraint ;
+        odrl:leftOperand odrl:absoluteSpatialPosition ;
+        odrl:operator odrl:hasPart ;
+        odrl:rightOperand "xywh=160,120,320,240"
+    ] .
+
+:alice a odrl:Party .
+:file1 a odrl:Asset .

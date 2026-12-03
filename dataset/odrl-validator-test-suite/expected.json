@@ -122,6 +122,91 @@
     "justification": "The target and the assignee are not typed as odrl:Asset and odrl:Party. This only gives warnings, so the policy is valid"
   },
   {
+    "id": "R45-invalid-absoluteposition-with-ispartof",
+    "file": "constraints/R45-invalid-absoluteposition-with-ispartof.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R45"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:absolutePosition"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:absolutePosition only allows eq, gt, gteq, lt, lteq and neq, and here it is odrl:isPartOf"
+  },
+  {
+    "id": "R46-invalid-absolutespatialposition-with-haspart",
+    "file": "constraints/R46-invalid-absolutespatialposition-with-haspart.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R46"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:absoluteSpatialPosition"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:absoluteSpatialPosition only allows comparison operators, and here it is odrl:hasPart"
+  },
+  {
+    "id": "R47-invalid-absolutetemporalposition-with-isanyof",
+    "file": "constraints/R47-invalid-absolutetemporalposition-with-isanyof.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R47"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:absoluteTemporalPosition"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:absoluteTemporalPosition only allows comparison operators, and here it is odrl:isAnyOf"
+  },
+  {
+    "id": "R48-invalid-absolutesize-with-isnoneof",
+    "file": "constraints/R48-invalid-absolutesize-with-isnoneof.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R48"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:absoluteSize"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:absoluteSize only allows comparison operators, and here it is odrl:isNoneOf"
+  },
+  {
+    "id": "R49-invalid-count-with-isallof",
+    "file": "constraints/R49-invalid-count-with-isallof.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R49"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:count"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:count only allows comparison operators, and here it is odrl:isAllOf"
+  },
+  {
     "id": "R51-invalid-datetime-with-isa",
     "file": "constraints/R51-invalid-datetime-with-isa.ttl",
     "category": "Constraint compatibility",
@@ -170,6 +255,312 @@
       "conflicts": []
     },
     "justification": "The rightOperand of odrl:dateTime is the string \"tomorrow\", not an xsd:date or xsd:dateTime"
+  },
+  {
+    "id": "R59-invalid-event-with-isa",
+    "file": "constraints/R59-invalid-event-with-isa.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R59"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:event"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:event only allows comparison operators, and here it is odrl:isA"
+  },
+  {
+    "id": "R61-invalid-fileformat-with-isallof",
+    "file": "constraints/R61-invalid-fileformat-with-isallof.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R61"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:fileFormat"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:fileFormat only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:isAllOf"
+  },
+  {
+    "id": "R63-invalid-industry-with-gt",
+    "file": "constraints/R63-invalid-industry-with-gt.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R63"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:industry"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:industry only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:gt"
+  },
+  {
+    "id": "R65-invalid-language-with-lteq",
+    "file": "constraints/R65-invalid-language-with-lteq.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R65"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:language"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:language only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:lteq"
+  },
+  {
+    "id": "R67-invalid-media-with-isallof",
+    "file": "constraints/R67-invalid-media-with-isallof.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R67"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:media"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:media only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:isAllOf"
+  },
+  {
+    "id": "R73-invalid-percentage-with-isanyof",
+    "file": "constraints/R73-invalid-percentage-with-isanyof.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R73"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:percentage"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:percentage only allows comparison operators, and here it is odrl:isAnyOf"
+  },
+  {
+    "id": "R75-invalid-product-with-lt",
+    "file": "constraints/R75-invalid-product-with-lt.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R75"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:product"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:product only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:lt"
+  },
+  {
+    "id": "R77-invalid-purpose-with-gt",
+    "file": "constraints/R77-invalid-purpose-with-gt.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R77"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:purpose"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:purpose only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:gt"
+  },
+  {
+    "id": "R79-invalid-recipient-with-gteq",
+    "file": "constraints/R79-invalid-recipient-with-gteq.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R79"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:recipient"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:recipient only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:gteq"
+  },
+  {
+    "id": "R81-invalid-relativeposition-with-isa",
+    "file": "constraints/R81-invalid-relativeposition-with-isa.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R81"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:relativePosition"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:relativePosition only allows comparison operators, and here it is odrl:isA"
+  },
+  {
+    "id": "R82-invalid-relativespatialposition-with-isnoneof",
+    "file": "constraints/R82-invalid-relativespatialposition-with-isnoneof.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R82"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:relativeSpatialPosition"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:relativeSpatialPosition only allows comparison operators, and here it is odrl:isNoneOf"
+  },
+  {
+    "id": "R83-invalid-relativetemporalposition-with-ispartof",
+    "file": "constraints/R83-invalid-relativetemporalposition-with-ispartof.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R83"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:relativeTemporalPosition"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:relativeTemporalPosition only allows comparison operators, and here it is odrl:isPartOf"
+  },
+  {
+    "id": "R84-invalid-relativesize-with-haspart",
+    "file": "constraints/R84-invalid-relativesize-with-haspart.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R84"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:relativeSize"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:relativeSize only allows comparison operators, and here it is odrl:hasPart"
+  },
+  {
+    "id": "R85-invalid-resolution-with-isallof",
+    "file": "constraints/R85-invalid-resolution-with-isallof.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R85"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:resolution"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:resolution only allows comparison operators, and here it is odrl:isAllOf"
+  },
+  {
+    "id": "R89-invalid-systemdevice-with-ispartof",
+    "file": "constraints/R89-invalid-systemdevice-with-ispartof.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R89"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:systemDevice"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:systemDevice only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:isPartOf"
+  },
+  {
+    "id": "R93-invalid-unitofcount-with-isanyof",
+    "file": "constraints/R93-invalid-unitofcount-with-isanyof.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R93"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:unitOfCount"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:unitOfCount only allows eq and neq, and here it is odrl:isAnyOf"
+  },
+  {
+    "id": "R95-invalid-version-with-lt",
+    "file": "constraints/R95-invalid-version-with-lt.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R95"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:version"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:version only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:lt"
+  },
+  {
+    "id": "R97-invalid-virtuallocation-with-haspart",
+    "file": "constraints/R97-invalid-virtuallocation-with-haspart.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R97"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:virtualLocation"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:virtualLocation only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:hasPart"
   },
   {
     "id": "R13-invalid-action-not-in-profile",

@@ -64,9 +64,32 @@ odrl-validator-test-suite,odrl-validator-test-suite/core/R11-invalid-rules-witho
 odrl-validator-test-suite,odrl-validator-test-suite/core/R11-valid-rules-with-action-and-target.ttl,Rule,valid,valid,valid,invalid,invalid,0/0,0/0,0/0,0/0
 odrl-validator-test-suite,odrl-validator-test-suite/core/R110-invalid-prohibition-typed-as-duty.ttl,Rule,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
 odrl-validator-test-suite,odrl-validator-test-suite/core/R16-valid-untyped-asset-and-party.ttl,Asset,valid,valid,valid,invalid,invalid,0/0,0/0,0/0,0/0
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R45-invalid-absoluteposition-with-ispartof.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R46-invalid-absolutespatialposition-with-haspart.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R47-invalid-absolutetemporalposition-with-isanyof.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R48-invalid-absolutesize-with-isnoneof.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R49-invalid-count-with-isallof.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
 odrl-validator-test-suite,odrl-validator-test-suite/constraints/R51-invalid-datetime-with-isa.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
 odrl-validator-test-suite,odrl-validator-test-suite/constraints/R51-valid-datetime-with-lt.ttl,Constraint compatibility,valid,valid,valid,invalid,invalid,0/0,0/0,0/0,0/0
 odrl-validator-test-suite,odrl-validator-test-suite/constraints/R52-invalid-datetime-not-a-date.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R59-invalid-event-with-isa.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R61-invalid-fileformat-with-isallof.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R63-invalid-industry-with-gt.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R65-invalid-language-with-lteq.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R67-invalid-media-with-isallof.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R73-invalid-percentage-with-isanyof.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R75-invalid-product-with-lt.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R77-invalid-purpose-with-gt.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R79-invalid-recipient-with-gteq.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R81-invalid-relativeposition-with-isa.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R82-invalid-relativespatialposition-with-isnoneof.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R83-invalid-relativetemporalposition-with-ispartof.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R84-invalid-relativesize-with-haspart.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R85-invalid-resolution-with-isallof.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R89-invalid-systemdevice-with-ispartof.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R93-invalid-unitofcount-with-isanyof.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R95-invalid-version-with-lt.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
+odrl-validator-test-suite,odrl-validator-test-suite/constraints/R97-invalid-virtuallocation-with-haspart.ttl,Constraint compatibility,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
 odrl-validator-test-suite,odrl-validator-test-suite/profiles/R13-invalid-action-not-in-profile.ttl,Profile,invalid,invalid,valid,invalid,invalid,1/1,0/1,0/1,0/1
 odrl-validator-test-suite,odrl-validator-test-suite/profiles/R32-invalid-tosl-action-without-profile.ttl,Profile,invalid,invalid,invalid,invalid,invalid,1/1,1/1,0/1,0/1
 odrl-validator-test-suite,odrl-validator-test-suite/profiles/R33-invalid-dpv-leftoperand-without-profile.ttl,Profile,invalid,invalid,invalid,invalid,invalid,1/1,1/1,0/1,0/1

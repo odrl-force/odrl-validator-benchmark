@@ -1,0 +1,20 @@
+@prefix : <http://example.com/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+# odrl:absolutePosition only allows eq, gt, gteq, lt, lteq and neq, and here it is odrl:isPartOf
+:policy1 a odrl:Set ;
+    odrl:permission :perm1 .
+
+:perm1 a odrl:Permission ;
+    odrl:assignee :alice ;
+    odrl:action odrl:use ;
+    odrl:target :file1 ;
+    odrl:constraint [
+        a odrl:Constraint ;
+        odrl:leftOperand odrl:absolutePosition ;
+        odrl:operator odrl:isPartOf ;
+        odrl:rightOperand "100,200"
+    ] .
+
+:alice a odrl:Party .
+:file1 a odrl:Asset .
