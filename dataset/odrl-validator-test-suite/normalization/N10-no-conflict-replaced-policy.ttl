@@ -1,0 +1,31 @@
+@prefix : <http://example.com/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+# policy1 is replaced by policy2, so only policy2 counts.
+# policy1 has a conflict, policy2 does not.
+
+:policy1 a odrl:Set ;
+    odrl:isReplacedBy :policy2 ;
+    odrl:permission :perm1 ;
+    odrl:prohibition :proh1 .
+
+:perm1 a odrl:Permission ;
+    odrl:assignee :alice ;
+    odrl:action odrl:read ;
+    odrl:target :file1 .
+
+:proh1 a odrl:Prohibition ;
+    odrl:assignee :alice ;
+    odrl:action odrl:read ;
+    odrl:target :file1 .
+
+:policy2 a odrl:Set ;
+    odrl:permission :perm2 .
+
+:perm2 a odrl:Permission ;
+    odrl:assignee :alice ;
+    odrl:action odrl:read ;
+    odrl:target :file1 .
+
+:alice a odrl:Party .
+:file1 a odrl:Asset .

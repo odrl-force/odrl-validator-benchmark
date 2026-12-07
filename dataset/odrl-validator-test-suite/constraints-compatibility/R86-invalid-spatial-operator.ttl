@@ -1,0 +1,20 @@
+@prefix : <http://example.com/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+# odrl:spatial
+# Allows eq, neq, isAnyOf and isNoneOf
+
+:policy1 a odrl:Policy ;
+    odrl:permission :perm1 .
+
+:perm1 a odrl:Permission ;
+    odrl:action odrl:use ;
+    odrl:target :file1 ;
+    odrl:constraint :constraint1 .
+
+:constraint1 a odrl:Constraint ;
+    odrl:leftOperand odrl:spatial ;
+    odrl:operator odrl:gt ;
+    odrl:rightOperand <http://dbpedia.org/resource/Spain> .
+
+:file1 a odrl:Asset .

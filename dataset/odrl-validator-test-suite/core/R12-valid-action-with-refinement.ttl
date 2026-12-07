@@ -1,0 +1,20 @@
+@prefix : <http://example.com/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+:policy1 a odrl:Set ;
+    odrl:permission :perm1 .
+
+:perm1 a odrl:Permission ;
+    odrl:action [
+        rdf:value odrl:print ;
+        odrl:refinement :constraint1
+    ] ;
+    odrl:target :file1 .
+
+:constraint1 a odrl:Constraint ;
+    odrl:leftOperand odrl:count ;
+    odrl:operator odrl:lteq ;
+    odrl:rightOperand 10 .
+
+:file1 a odrl:Asset .

@@ -1,7 +1,41 @@
 [
   {
-    "id": "R02-invalid-policy-without-rules",
-    "file": "core/R02-invalid-policy-without-rules.ttl",
+    "id": "R01-R02-R03-valid-policy-with-rules",
+    "file": "core/R01-R02-R03-valid-policy-with-rules.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R01",
+      "R02",
+      "R03"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "One policy identified by an IRI, with one permission. The document also has other triples (the title of the asset)"
+  },
+  {
+    "id": "R01-invalid-without-policy",
+    "file": "core/R01-invalid-without-policy.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R01"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "No policy"
+      ],
+      "conflicts": []
+    },
+    "justification": "The document has a permission and an asset, but no policy"
+  },
+  {
+    "id": "R02-invalid-without-rules",
+    "file": "core/R02-invalid-without-rules.ttl",
     "category": "Policy",
     "requirements": [
       "R02"
@@ -15,6 +49,324 @@
       "conflicts": []
     },
     "justification": "The policy has no permission, prohibition or obligation"
+  },
+  {
+    "id": "R03-invalid-policy-iri",
+    "file": "core/R03-invalid-policy-iri.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R03"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Policy without IRI"
+      ],
+      "conflicts": []
+    },
+    "justification": "The policy is a blank node, not an IRI"
+  },
+  {
+    "id": "R04-invalid-uid",
+    "file": "core/R04-invalid-uid.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R04"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Policy uid is not an IRI"
+      ],
+      "conflicts": []
+    },
+    "justification": "The uid of the policy is the literal \"policy1\", not an IRI"
+  },
+  {
+    "id": "R05-invalid-profile-iri",
+    "file": "core/R05-invalid-profile-iri.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R05"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Profile is not an IRI"
+      ],
+      "conflicts": []
+    },
+    "justification": "The profile of the policy is the literal \"tosl\", not an IRI"
+  },
+  {
+    "id": "R05-valid-profile-iri",
+    "file": "core/R05-valid-profile-iri.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R05"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The profile of the policy is the IRI of TOSL"
+  },
+  {
+    "id": "R06-invalid-inheritfrom",
+    "file": "core/R06-invalid-inheritfrom.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R06"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Parent policy not available"
+      ],
+      "conflicts": []
+    },
+    "justification": "The policy inherits from :policy0, but :policy0 does not exist"
+  },
+  {
+    "id": "R06-valid-inheritfrom",
+    "file": "core/R06-valid-inheritfrom.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R06"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The policy inherits from :policy0, and :policy0 is a policy of the same document"
+  },
+  {
+    "id": "R07-invalid-two-conflict-strategies",
+    "file": "core/R07-invalid-two-conflict-strategies.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R07"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Several conflict strategies"
+      ],
+      "conflicts": []
+    },
+    "justification": "The policy has two conflict strategies, odrl:perm and odrl:prohibit"
+  },
+  {
+    "id": "R07-valid-one-conflict-strategy",
+    "file": "core/R07-valid-one-conflict-strategy.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R07",
+      "R08"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The policy has one conflict strategy, odrl:prohibit"
+  },
+  {
+    "id": "R08-invalid-unknown-conflict-strategy",
+    "file": "core/R08-invalid-unknown-conflict-strategy.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R08"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Unknown conflict strategy"
+      ],
+      "conflicts": []
+    },
+    "justification": "The conflict strategy :prohibitionsAlwaysWins is not an ODRL value, and the policy has no profile"
+  },
+  {
+    "id": "R09-invalid-offer-without-assigner",
+    "file": "core/R09-invalid-offer-without-assigner.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R09"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Offer rule without assigner"
+      ],
+      "conflicts": []
+    },
+    "justification": "The policy is an Offer, but the permission has no assigner"
+  },
+  {
+    "id": "R10-invalid-agreement-without-assigner-and-assignee",
+    "file": "core/R10-invalid-agreement-without-assigner-and-assignee.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R10"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Agreement rule without assigner",
+        "Agreement rule without assignee"
+      ],
+      "conflicts": []
+    },
+    "justification": "The policy is an Agreement, but the permission has no assigner and no assignee"
+  },
+  {
+    "id": "R100-invalid-party-partof",
+    "file": "core/R100-invalid-party-partof.ttl",
+    "category": "Party",
+    "requirements": [
+      "R100"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Party partOf is not a PartyCollection"
+      ],
+      "conflicts": []
+    },
+    "justification": "The party is partOf :file2, which is an Asset, not a PartyCollection"
+  },
+  {
+    "id": "R101-invalid-party-collection-source",
+    "file": "core/R101-invalid-party-collection-source.ttl",
+    "category": "Party",
+    "requirements": [
+      "R101"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "PartyCollection source is not an IRI"
+      ],
+      "conflicts": []
+    },
+    "justification": "The source of the PartyCollection is the literal \"list of employees\", not an IRI"
+  },
+  {
+    "id": "R102-invalid-party-collection-refinement",
+    "file": "core/R102-invalid-party-collection-refinement.ttl",
+    "category": "Party",
+    "requirements": [
+      "R102"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "PartyCollection refinement is not a Constraint"
+      ],
+      "conflicts": []
+    },
+    "justification": "The refinement of the PartyCollection is the literal \"only managers\", not a Constraint or LogicalConstraint"
+  },
+  {
+    "id": "R103-invalid-asset-uid-literal",
+    "file": "core/R103-invalid-asset-uid-literal.ttl",
+    "category": "Asset",
+    "requirements": [
+      "R103"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Asset uid is not an IRI"
+      ],
+      "conflicts": []
+    },
+    "justification": "The uid of the asset is the literal \"file1\", not an IRI"
+  },
+  {
+    "id": "R104-invalid-asset-partof",
+    "file": "core/R104-invalid-asset-partof.ttl",
+    "category": "Asset",
+    "requirements": [
+      "R104"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Asset partOf is not an AssetCollection"
+      ],
+      "conflicts": []
+    },
+    "justification": "The asset is partOf :alice, which is a Party, not an AssetCollection"
+  },
+  {
+    "id": "R105-invalid-asset-collection-source",
+    "file": "core/R105-invalid-asset-collection-source.ttl",
+    "category": "Asset",
+    "requirements": [
+      "R105"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "AssetCollection source is not an IRI"
+      ],
+      "conflicts": []
+    },
+    "justification": "The source of the AssetCollection is the literal \"folder of reports\", not an IRI"
+  },
+  {
+    "id": "R106-invalid-asset-collection-refinement",
+    "file": "core/R106-invalid-asset-collection-refinement.ttl",
+    "category": "Asset",
+    "requirements": [
+      "R106"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "AssetCollection refinement is not a Constraint"
+      ],
+      "conflicts": []
+    },
+    "justification": "The refinement of the AssetCollection is the literal \"only the reports of 2026\", not a Constraint or LogicalConstraint"
+  },
+  {
+    "id": "R107-valid-offer",
+    "file": "core/R107-valid-offer.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R107",
+      "R09"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The policy is typed as odrl:Offer, and the permission has an assigner"
   },
   {
     "id": "R108-invalid-permission-typed-as-duty",
@@ -106,8 +458,157 @@
     "justification": "The prohibition is typed as odrl:Duty, not as odrl:Prohibition"
   },
   {
-    "id": "R16-valid-untyped-asset-and-party",
-    "file": "core/R16-valid-untyped-asset-and-party.ttl",
+    "id": "R111-invalid-policy-inherits-from-itself",
+    "file": "core/R111-invalid-policy-inherits-from-itself.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R111"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Circular inheritance"
+      ],
+      "conflicts": []
+    },
+    "justification": "The policy inherits from itself"
+  },
+  {
+    "id": "R112-invalid-rule-uid-literal",
+    "file": "core/R112-invalid-rule-uid-literal.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R112"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule uid is not an IRI"
+      ],
+      "conflicts": []
+    },
+    "justification": "The uid of the permission is the literal \"perm1\", not an IRI"
+  },
+  {
+    "id": "R114-invalid-refinement-literal",
+    "file": "core/R114-invalid-refinement-literal.ttl",
+    "category": "Action",
+    "requirements": [
+      "R114"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Action refinement is not a Constraint"
+      ],
+      "conflicts": []
+    },
+    "justification": "The refinement of the action is the literal \"only in black and white\", not a Constraint or LogicalConstraint"
+  },
+  {
+    "id": "R12-invalid-action-literal",
+    "file": "core/R12-invalid-action-literal.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R12"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Action is a literal"
+      ],
+      "conflicts": []
+    },
+    "justification": "The action is the literal \"print\", not an ODRL action"
+  },
+  {
+    "id": "R12-valid-action-with-refinement",
+    "file": "core/R12-valid-action-with-refinement.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R12",
+      "R34"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The action is a blank node with rdf:value odrl:print and a refinement"
+  },
+  {
+    "id": "R121-invalid-haspolicy-literal",
+    "file": "core/R121-invalid-haspolicy-literal.ttl",
+    "category": "Asset",
+    "requirements": [
+      "R121"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "hasPolicy is not a Policy IRI"
+      ],
+      "conflicts": []
+    },
+    "justification": "The asset hasPolicy the literal \"policy1\", not the IRI of a policy"
+  },
+  {
+    "id": "R14-valid-rule-with-two-targets",
+    "file": "core/R14-valid-rule-with-two-targets.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R14",
+      "N5"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The permission has two targets. Normalization (N5) splits it into two permissions with one target each"
+  },
+  {
+    "id": "R15-invalid-target-literal",
+    "file": "core/R15-invalid-target-literal.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R15"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Target is a literal"
+      ],
+      "conflicts": []
+    },
+    "justification": "The target is the literal \"report.pdf\", not an Asset or AssetCollection"
+  },
+  {
+    "id": "R15-valid-target-asset-collection",
+    "file": "core/R15-valid-target-asset-collection.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R15"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The target is an AssetCollection"
+  },
+  {
+    "id": "R16-valid-target-without-typed",
+    "file": "core/R16-valid-target-without-typed.ttl",
     "category": "Asset",
     "requirements": [
       "R16",
@@ -122,8 +623,331 @@
     "justification": "The target and the assignee are not typed as odrl:Asset and odrl:Party. This only gives warnings, so the policy is valid"
   },
   {
-    "id": "R45-invalid-absoluteposition-with-ispartof",
-    "file": "constraints/R45-invalid-absoluteposition-with-ispartof.ttl",
+    "id": "R17-valid-rule-with-two-assignees",
+    "file": "core/R17-valid-rule-with-two-assignees.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R17",
+      "N5"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The permission has two assignees. Normalization (N5) splits it into two permissions with one assignee each"
+  },
+  {
+    "id": "R18-invalid-assignee-literal",
+    "file": "core/R18-invalid-assignee-literal.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R18"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Party is a literal"
+      ],
+      "conflicts": []
+    },
+    "justification": "The assignee is the literal \"Alice\", not a Party or PartyCollection"
+  },
+  {
+    "id": "R21-invalid-assigner-literal",
+    "file": "core/R21-invalid-assigner-literal.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R21"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Party is a literal"
+      ],
+      "conflicts": []
+    },
+    "justification": "The assigner is the literal \"Alice\", not a Party or PartyCollection"
+  },
+  {
+    "id": "R23-invalid-constraint-literal",
+    "file": "core/R23-invalid-constraint-literal.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R23"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Constraint is a literal"
+      ],
+      "conflicts": []
+    },
+    "justification": "The constraint is the literal \"only until the end of 2026\", not a Constraint or LogicalConstraint"
+  },
+  {
+    "id": "R24-invalid-unknown-operator",
+    "file": "core/R24-invalid-unknown-operator.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R24",
+      "R42"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Unknown operator"
+      ],
+      "conflicts": []
+    },
+    "justification": "The operator :approximately is not an ODRL operator, and the policy has no profile"
+  },
+  {
+    "id": "R26-invalid-duty-shape",
+    "file": "core/R26-invalid-duty-shape.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R26"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule without action"
+      ],
+      "conflicts": []
+    },
+    "justification": "The duty of the permission has no action"
+  },
+  {
+    "id": "R28-invalid-remedy-shape",
+    "file": "core/R28-invalid-remedy-shape.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R28"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule without action"
+      ],
+      "conflicts": []
+    },
+    "justification": "The remedy of the prohibition has no action"
+  },
+  {
+    "id": "R29-invalid-remedy-with-consequence",
+    "file": "core/R29-invalid-remedy-with-consequence.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R29"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Remedy with consequence"
+      ],
+      "conflicts": []
+    },
+    "justification": "The remedy of the prohibition has a consequence"
+  },
+  {
+    "id": "R30-invalid-consequence-shape",
+    "file": "core/R30-invalid-consequence-shape.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R30"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule without action"
+      ],
+      "conflicts": []
+    },
+    "justification": "The consequence of the obligation has no action"
+  },
+  {
+    "id": "R31-invalid-asset-collection-refinement-without-source",
+    "file": "core/R31-invalid-asset-collection-refinement-without-source.ttl",
+    "category": "Asset",
+    "requirements": [
+      "R31"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Collection with refinement without source"
+      ],
+      "conflicts": []
+    },
+    "justification": "The AssetCollection has a refinement, but no source"
+  },
+  {
+    "id": "R34-invalid-action-refinement",
+    "file": "core/R34-invalid-action-refinement.ttl",
+    "category": "Action",
+    "requirements": [
+      "R34"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Action refinement without rdf:value"
+      ],
+      "conflicts": []
+    },
+    "justification": "The action is a blank node with a refinement, but without rdf:value"
+  },
+  {
+    "id": "R36-invalid-constraint-without-leftoperand",
+    "file": "core/R36-invalid-constraint-without-leftoperand.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R36"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Constraint without leftOperand"
+      ],
+      "conflicts": []
+    },
+    "justification": "The constraint has no leftOperand"
+  },
+  {
+    "id": "R37-invalid-constraint-operators",
+    "file": "core/R37-invalid-constraint-operators.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R37"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Several operators"
+      ],
+      "conflicts": []
+    },
+    "justification": "The constraint has two operators, odrl:gt and odrl:lt"
+  },
+  {
+    "id": "R38-invalid-constraint-rightoperand",
+    "file": "core/R38-invalid-constraint-rightoperand.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R38"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "rightOperand and rightOperandReference together"
+      ],
+      "conflicts": []
+    },
+    "justification": "The constraint has a rightOperand and a rightOperandReference"
+  },
+  {
+    "id": "R39-invalid-constraint-rightoperand",
+    "file": "core/R39-invalid-constraint-rightoperand.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R39"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "rightOperand is a blank node without value"
+      ],
+      "conflicts": []
+    },
+    "justification": "The rightOperand is a blank node, not a literal, an IRI, an odrl:RightOperand or a list"
+  },
+  {
+    "id": "R40-invalid-constraint-rightoperandreference",
+    "file": "core/R40-invalid-constraint-rightoperandreference.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R40"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "rightOperandReference is a literal"
+      ],
+      "conflicts": []
+    },
+    "justification": "The rightOperandReference is a literal, not an IRI"
+  },
+  {
+    "id": "R43-invalid-logical-constraint",
+    "file": "core/R43-invalid-logical-constraint.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R43"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Several logical operators"
+      ],
+      "conflicts": []
+    },
+    "justification": "The logical constraint has two logical operators, odrl:and and odrl:or"
+  },
+  {
+    "id": "R44-invalid-logical-constraint-list",
+    "file": "core/R44-invalid-logical-constraint-list.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R44"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Logical constraint operand is not a Constraint"
+      ],
+      "conflicts": []
+    },
+    "justification": "One element of the odrl:or list is the literal \"education\", not a Constraint"
+  },
+  {
+    "id": "R99-invalid-party-uid-literal",
+    "file": "core/R99-invalid-party-uid-literal.ttl",
+    "category": "Party",
+    "requirements": [
+      "R99"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Party uid is not an IRI"
+      ],
+      "conflicts": []
+    },
+    "justification": "The uid of the party is the literal \"alice\", not an IRI"
+  },
+  {
+    "id": "R45-invalid-absoluteposition-operator",
+    "file": "constraints-compatibility/R45-invalid-absoluteposition-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R45"
@@ -136,11 +960,11 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:absolutePosition only allows eq, gt, gteq, lt, lteq and neq, and here it is odrl:isPartOf"
+    "justification": "odrl:absolutePosition does not allow the operator odrl:isPartOf"
   },
   {
-    "id": "R46-invalid-absolutespatialposition-with-haspart",
-    "file": "constraints/R46-invalid-absolutespatialposition-with-haspart.ttl",
+    "id": "R46-invalid-absolutespatialposition-operator",
+    "file": "constraints-compatibility/R46-invalid-absolutespatialposition-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R46"
@@ -153,11 +977,11 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:absoluteSpatialPosition only allows comparison operators, and here it is odrl:hasPart"
+    "justification": "odrl:absoluteSpatialPosition does not allow the operator odrl:hasPart"
   },
   {
-    "id": "R47-invalid-absolutetemporalposition-with-isanyof",
-    "file": "constraints/R47-invalid-absolutetemporalposition-with-isanyof.ttl",
+    "id": "R47-invalid-absolutetemporalposition-operator",
+    "file": "constraints-compatibility/R47-invalid-absolutetemporalposition-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R47"
@@ -170,11 +994,11 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:absoluteTemporalPosition only allows comparison operators, and here it is odrl:isAnyOf"
+    "justification": "odrl:absoluteTemporalPosition does not allow the operator odrl:isAnyOf"
   },
   {
-    "id": "R48-invalid-absolutesize-with-isnoneof",
-    "file": "constraints/R48-invalid-absolutesize-with-isnoneof.ttl",
+    "id": "R48-invalid-absolutesize-operator",
+    "file": "constraints-compatibility/R48-invalid-absolutesize-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R48"
@@ -187,11 +1011,11 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:absoluteSize only allows comparison operators, and here it is odrl:isNoneOf"
+    "justification": "odrl:absoluteSize does not allow the operator odrl:isNoneOf"
   },
   {
-    "id": "R49-invalid-count-with-isallof",
-    "file": "constraints/R49-invalid-count-with-isallof.ttl",
+    "id": "R49-invalid-count-operator",
+    "file": "constraints-compatibility/R49-invalid-count-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R49"
@@ -204,11 +1028,28 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:count only allows comparison operators, and here it is odrl:isAllOf"
+    "justification": "odrl:count does not allow the operator odrl:isAllOf"
   },
   {
-    "id": "R51-invalid-datetime-with-isa",
-    "file": "constraints/R51-invalid-datetime-with-isa.ttl",
+    "id": "R50-invalid-count-rightoperand",
+    "file": "constraints-compatibility/R50-invalid-count-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R50"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Wrong rightOperand for odrl:count"
+      ],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:count is \"-4\"^^xsd:integer, but it must be a non-negative xsd:integer"
+  },
+  {
+    "id": "R51-invalid-datetime-operator",
+    "file": "constraints-compatibility/R51-invalid-datetime-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R51"
@@ -221,15 +1062,14 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:dateTime can only be used with comparison operators, and here it is odrl:isA"
+    "justification": "odrl:dateTime does not allow the operator odrl:isA"
   },
   {
-    "id": "R51-valid-datetime-with-lt",
-    "file": "constraints/R51-valid-datetime-with-lt.ttl",
+    "id": "R51-valid-datetime-operator",
+    "file": "constraints-compatibility/R51-valid-datetime-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
-      "R51",
-      "R52"
+      "R51"
     ],
     "originalLabel": null,
     "expected": {
@@ -237,11 +1077,11 @@
       "validationResults": [],
       "conflicts": []
     },
-    "justification": "odrl:dateTime with lt and an xsd:date"
+    "justification": "odrl:dateTime with odrl:lt, which is allowed, and the rightOperand \"2026-12-31\"^^xsd:date"
   },
   {
-    "id": "R52-invalid-datetime-not-a-date",
-    "file": "constraints/R52-invalid-datetime-not-a-date.ttl",
+    "id": "R52-invalid-datetime-rightoperand",
+    "file": "constraints-compatibility/R52-invalid-datetime-rightoperand.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R52"
@@ -254,11 +1094,111 @@
       ],
       "conflicts": []
     },
-    "justification": "The rightOperand of odrl:dateTime is the string \"tomorrow\", not an xsd:date or xsd:dateTime"
+    "justification": "The rightOperand of odrl:dateTime is \"tomorrow\", but it must be an xsd:date or xsd:dateTime"
   },
   {
-    "id": "R59-invalid-event-with-isa",
-    "file": "constraints/R59-invalid-event-with-isa.ttl",
+    "id": "R53-invalid-delayperiod-operator",
+    "file": "constraints-compatibility/R53-invalid-delayperiod-operator.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R53"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:delayPeriod"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:delayPeriod does not allow the operator odrl:lt"
+  },
+  {
+    "id": "R54-invalid-delayperiod-rightoperand",
+    "file": "constraints-compatibility/R54-invalid-delayperiod-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R54"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "rightOperand of odrl:delayPeriod is not a duration"
+      ],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:delayPeriod is \"30\"^^xsd:integer, but it must be an xsd:duration"
+  },
+  {
+    "id": "R55-invalid-deliveryChannel-operator",
+    "file": "constraints-compatibility/R55-invalid-deliveryChannel-operator.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R55"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:deliveryChannel"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:deliveryChannel does not allow the operator odrl:hasPart"
+  },
+  {
+    "id": "R56-warning-deliveryChannel-rightoperand",
+    "file": "constraints-compatibility/R56-warning-deliveryChannel-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R56"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:deliveryChannel is 1, which is not the expected type. This only gives a warning, so the policy is valid"
+  },
+  {
+    "id": "R57-invalid-elapsedTime-operator",
+    "file": "constraints-compatibility/R57-invalid-elapsedTime-operator.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R57"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:elapsedTime"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:elapsedTime does not allow the operator odrl:gt"
+  },
+  {
+    "id": "R58-invalid-elapsedTime-rightoperand",
+    "file": "constraints-compatibility/R58-invalid-elapsedTime-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R58"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "rightOperand of odrl:elapsedTime is not a duration"
+      ],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:elapsedTime is \"5\"^^xsd:double, but it must be an xsd:duration"
+  },
+  {
+    "id": "R59-invalid-event-operator",
+    "file": "constraints-compatibility/R59-invalid-event-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R59"
@@ -271,11 +1211,26 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:event only allows comparison operators, and here it is odrl:isA"
+    "justification": "odrl:event does not allow the operator odrl:isA"
   },
   {
-    "id": "R61-invalid-fileformat-with-isallof",
-    "file": "constraints/R61-invalid-fileformat-with-isallof.ttl",
+    "id": "R60-warning-event-rightoperand",
+    "file": "constraints-compatibility/R60-warning-event-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R60"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:event is 2020, which is not the expected type. This only gives a warning, so the policy is valid"
+  },
+  {
+    "id": "R61-invalid-fileformat-operator",
+    "file": "constraints-compatibility/R61-invalid-fileformat-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R61"
@@ -288,11 +1243,26 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:fileFormat only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:isAllOf"
+    "justification": "odrl:fileFormat does not allow the operator odrl:isAllOf"
   },
   {
-    "id": "R63-invalid-industry-with-gt",
-    "file": "constraints/R63-invalid-industry-with-gt.ttl",
+    "id": "R62-warning-fileformat-rightoperand",
+    "file": "constraints-compatibility/R62-warning-fileformat-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R62"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:fileFormat is 4, which is not the expected type. This only gives a warning, so the policy is valid"
+  },
+  {
+    "id": "R63-invalid-industry-operator",
+    "file": "constraints-compatibility/R63-invalid-industry-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R63"
@@ -305,11 +1275,26 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:industry only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:gt"
+    "justification": "odrl:industry does not allow the operator odrl:gt"
   },
   {
-    "id": "R65-invalid-language-with-lteq",
-    "file": "constraints/R65-invalid-language-with-lteq.ttl",
+    "id": "R64-warning-industry-rightoperand",
+    "file": "constraints-compatibility/R64-warning-industry-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R64"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:industry is 2, which is not the expected type. This only gives a warning, so the policy is valid"
+  },
+  {
+    "id": "R65-invalid-language-operator",
+    "file": "constraints-compatibility/R65-invalid-language-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R65"
@@ -322,11 +1307,26 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:language only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:lteq"
+    "justification": "odrl:language does not allow the operator odrl:lteq"
   },
   {
-    "id": "R67-invalid-media-with-isallof",
-    "file": "constraints/R67-invalid-media-with-isallof.ttl",
+    "id": "R66-warning-language-rightoperand",
+    "file": "constraints-compatibility/R66-warning-language-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R66"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:language is :spanish, which is not the expected type. This only gives a warning, so the policy is valid"
+  },
+  {
+    "id": "R67-invalid-media-operator",
+    "file": "constraints-compatibility/R67-invalid-media-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R67"
@@ -339,11 +1339,94 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:media only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:isAllOf"
+    "justification": "odrl:media does not allow the operator odrl:isAllOf"
   },
   {
-    "id": "R73-invalid-percentage-with-isanyof",
-    "file": "constraints/R73-invalid-percentage-with-isanyof.ttl",
+    "id": "R68-warning-media-rightoperand",
+    "file": "constraints-compatibility/R68-warning-media-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R68"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:media is :email, which is not the expected type. This only gives a warning, so the policy is valid"
+  },
+  {
+    "id": "R69-invalid-meteredtime-operator",
+    "file": "constraints-compatibility/R69-invalid-meteredtime-operator.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R69"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:meteredTime"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:meteredTime does not allow the operator odrl:gteq"
+  },
+  {
+    "id": "R70-invalid-meteredtime-rightoperand",
+    "file": "constraints-compatibility/R70-invalid-meteredtime-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R70"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "rightOperand of odrl:meteredTime is not a duration"
+      ],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:meteredTime is \"10 hours\", but it must be an xsd:duration"
+  },
+  {
+    "id": "R71-invalid-payAmount-operator",
+    "file": "constraints-compatibility/R71-invalid-payAmount-operator.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R71"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:payAmount"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:payAmount does not allow the operator odrl:isAnyOf"
+  },
+  {
+    "id": "R72-invalid-payamount-rightoperand",
+    "file": "constraints-compatibility/R72-invalid-payamount-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R72"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "rightOperand of odrl:payAmount is not a decimal"
+      ],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:payAmount is \"ten\", but it must be an xsd:decimal"
+  },
+  {
+    "id": "R73-invalid-percentage-operator",
+    "file": "constraints-compatibility/R73-invalid-percentage-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R73"
@@ -356,11 +1439,28 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:percentage only allows comparison operators, and here it is odrl:isAnyOf"
+    "justification": "odrl:percentage does not allow the operator odrl:isAnyOf"
   },
   {
-    "id": "R75-invalid-product-with-lt",
-    "file": "constraints/R75-invalid-product-with-lt.ttl",
+    "id": "R74-invalid-percentage-rightoperand",
+    "file": "constraints-compatibility/R74-invalid-percentage-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R74"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Wrong rightOperand for odrl:percentage"
+      ],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:percentage is \"150\"^^xsd:decimal, but it must be an xsd:decimal from 0 to 100"
+  },
+  {
+    "id": "R75-invalid-product-operator",
+    "file": "constraints-compatibility/R75-invalid-product-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R75"
@@ -373,11 +1473,26 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:product only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:lt"
+    "justification": "odrl:product does not allow the operator odrl:lt"
   },
   {
-    "id": "R77-invalid-purpose-with-gt",
-    "file": "constraints/R77-invalid-purpose-with-gt.ttl",
+    "id": "R76-warning-product-rightoperand",
+    "file": "constraints-compatibility/R76-warning-product-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R76"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:product is 42, which is not the expected type. This only gives a warning, so the policy is valid"
+  },
+  {
+    "id": "R77-invalid-purpose-operator",
+    "file": "constraints-compatibility/R77-invalid-purpose-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R77"
@@ -390,11 +1505,26 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:purpose only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:gt"
+    "justification": "odrl:purpose does not allow the operator odrl:gt"
   },
   {
-    "id": "R79-invalid-recipient-with-gteq",
-    "file": "constraints/R79-invalid-recipient-with-gteq.ttl",
+    "id": "R78-warning-purpose-rightoperand",
+    "file": "constraints-compatibility/R78-warning-purpose-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R78"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:purpose is true, which is not the expected type. This only gives a warning, so the policy is valid"
+  },
+  {
+    "id": "R79-invalid-recipient-operator",
+    "file": "constraints-compatibility/R79-invalid-recipient-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R79"
@@ -407,11 +1537,26 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:recipient only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:gteq"
+    "justification": "odrl:recipient does not allow the operator odrl:gteq"
   },
   {
-    "id": "R81-invalid-relativeposition-with-isa",
-    "file": "constraints/R81-invalid-relativeposition-with-isa.ttl",
+    "id": "R80-warning-recipient-rightoperand",
+    "file": "constraints-compatibility/R80-warning-recipient-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R80"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:recipient is 7, which is not the expected type. This only gives a warning, so the policy is valid"
+  },
+  {
+    "id": "R81-invalid-relativeposition-operator",
+    "file": "constraints-compatibility/R81-invalid-relativeposition-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R81"
@@ -424,11 +1569,11 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:relativePosition only allows comparison operators, and here it is odrl:isA"
+    "justification": "odrl:relativePosition does not allow the operator odrl:isA"
   },
   {
-    "id": "R82-invalid-relativespatialposition-with-isnoneof",
-    "file": "constraints/R82-invalid-relativespatialposition-with-isnoneof.ttl",
+    "id": "R82-invalid-relativespatialposition-operator",
+    "file": "constraints-compatibility/R82-invalid-relativespatialposition-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R82"
@@ -441,11 +1586,11 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:relativeSpatialPosition only allows comparison operators, and here it is odrl:isNoneOf"
+    "justification": "odrl:relativeSpatialPosition does not allow the operator odrl:isNoneOf"
   },
   {
-    "id": "R83-invalid-relativetemporalposition-with-ispartof",
-    "file": "constraints/R83-invalid-relativetemporalposition-with-ispartof.ttl",
+    "id": "R83-invalid-relativetemporalposition-operator",
+    "file": "constraints-compatibility/R83-invalid-relativetemporalposition-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R83"
@@ -458,11 +1603,11 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:relativeTemporalPosition only allows comparison operators, and here it is odrl:isPartOf"
+    "justification": "odrl:relativeTemporalPosition does not allow the operator odrl:isPartOf"
   },
   {
-    "id": "R84-invalid-relativesize-with-haspart",
-    "file": "constraints/R84-invalid-relativesize-with-haspart.ttl",
+    "id": "R84-invalid-relativesize-operator",
+    "file": "constraints-compatibility/R84-invalid-relativesize-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R84"
@@ -475,11 +1620,11 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:relativeSize only allows comparison operators, and here it is odrl:hasPart"
+    "justification": "odrl:relativeSize does not allow the operator odrl:hasPart"
   },
   {
-    "id": "R85-invalid-resolution-with-isallof",
-    "file": "constraints/R85-invalid-resolution-with-isallof.ttl",
+    "id": "R85-invalid-resolution-operator",
+    "file": "constraints-compatibility/R85-invalid-resolution-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R85"
@@ -492,11 +1637,62 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:resolution only allows comparison operators, and here it is odrl:isAllOf"
+    "justification": "odrl:resolution does not allow the operator odrl:isAllOf"
   },
   {
-    "id": "R89-invalid-systemdevice-with-ispartof",
-    "file": "constraints/R89-invalid-systemdevice-with-ispartof.ttl",
+    "id": "R86-invalid-spatial-operator",
+    "file": "constraints-compatibility/R86-invalid-spatial-operator.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R86"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:spatial"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:spatial does not allow the operator odrl:gt"
+  },
+  {
+    "id": "R87-invalid-spatial-rightoperand",
+    "file": "constraints-compatibility/R87-invalid-spatial-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R87"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "rightOperand of odrl:spatial is not an IRI"
+      ],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:spatial is \"Spain\", but it must be an IRI or a list of IRIs"
+  },
+  {
+    "id": "R88-invalid-spatialcoordinates-operator",
+    "file": "constraints-compatibility/R88-invalid-spatialcoordinates-operator.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R88"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:spatialCoordinates"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:spatialCoordinates does not allow the operator odrl:isA"
+  },
+  {
+    "id": "R89-invalid-systemdevice-operator",
+    "file": "constraints-compatibility/R89-invalid-systemdevice-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R89"
@@ -509,11 +1705,60 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:systemDevice only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:isPartOf"
+    "justification": "odrl:systemDevice does not allow the operator odrl:isPartOf"
   },
   {
-    "id": "R93-invalid-unitofcount-with-isanyof",
-    "file": "constraints/R93-invalid-unitofcount-with-isanyof.ttl",
+    "id": "R90-warning-systemdevice-rightoperand",
+    "file": "constraints-compatibility/R90-warning-systemdevice-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R90"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:systemDevice is 3, which is not the expected type. This only gives a warning, so the policy is valid"
+  },
+  {
+    "id": "R91-invalid-timeinterval-operator",
+    "file": "constraints-compatibility/R91-invalid-timeinterval-operator.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R91"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Operator not allowed for odrl:timeInterval"
+      ],
+      "conflicts": []
+    },
+    "justification": "odrl:timeInterval does not allow the operator odrl:lt"
+  },
+  {
+    "id": "R92-invalid-timeinterval-rightoperand",
+    "file": "constraints-compatibility/R92-invalid-timeinterval-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R92"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "rightOperand of odrl:timeInterval is not a duration"
+      ],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:timeInterval is \"2026-12-31T00:00:00\"^^xsd:dateTime, but it must be an xsd:duration"
+  },
+  {
+    "id": "R93-invalid-unitofcount-operator",
+    "file": "constraints-compatibility/R93-invalid-unitofcount-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R93"
@@ -526,11 +1771,26 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:unitOfCount only allows eq and neq, and here it is odrl:isAnyOf"
+    "justification": "odrl:unitOfCount does not allow the operator odrl:isAnyOf"
   },
   {
-    "id": "R95-invalid-version-with-lt",
-    "file": "constraints/R95-invalid-version-with-lt.ttl",
+    "id": "R94-warning-unitofcount-rightoperand",
+    "file": "constraints-compatibility/R94-warning-unitofcount-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R94"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:unitOfCount is <http://example.com/units/user>, which is not the expected type. This only gives a warning, so the policy is valid"
+  },
+  {
+    "id": "R95-invalid-version-operator",
+    "file": "constraints-compatibility/R95-invalid-version-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R95"
@@ -543,11 +1803,26 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:version only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:lt"
+    "justification": "odrl:version does not allow the operator odrl:lt"
   },
   {
-    "id": "R97-invalid-virtuallocation-with-haspart",
-    "file": "constraints/R97-invalid-virtuallocation-with-haspart.ttl",
+    "id": "R96-warning-version-rightoperand",
+    "file": "constraints-compatibility/R96-warning-version-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R96"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:version is 2.0, which is not the expected type. This only gives a warning, so the policy is valid"
+  },
+  {
+    "id": "R97-invalid-virtuallocation-operator",
+    "file": "constraints-compatibility/R97-invalid-virtuallocation-operator.ttl",
     "category": "Constraint compatibility",
     "requirements": [
       "R97"
@@ -560,7 +1835,186 @@
       ],
       "conflicts": []
     },
-    "justification": "odrl:virtualLocation only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:hasPart"
+    "justification": "odrl:virtualLocation does not allow the operator odrl:hasPart"
+  },
+  {
+    "id": "R98-warning-virtuallocation-rightoperand",
+    "file": "constraints-compatibility/R98-warning-virtuallocation-rightoperand.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R98"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:virtualLocation is <http://example.com/web>, which is not the expected type. This only gives a warning, so the policy is valid"
+  },
+  {
+    "id": "N1-valid-properties-outside-the-rules",
+    "file": "normalization/N1-valid-properties-outside-the-rules.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N1"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The assignee, assigner and target are given from outside the rule (assigneeOf, assignerOf, hasPolicy). After N1 the permission has them, so it has a target"
+  },
+  {
+    "id": "N2-valid-untyped-rules",
+    "file": "normalization/N2-valid-untyped-rules.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N2"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The permission and the duty have no rdf:type. N2 adds odrl:Permission and odrl:Duty from the property that links them to the policy"
+  },
+  {
+    "id": "N3-valid-inherited-rules",
+    "file": "normalization/N3-valid-inherited-rules.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N3"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The Offer inherits the prohibition of its parent policy. After N3 the prohibition is part of the Offer and has an assigner"
+  },
+  {
+    "id": "N4-valid-compact-policy",
+    "file": "normalization/N4-valid-compact-policy.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N4",
+      "R10"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The assigner, assignee and target are in the Agreement, not in the rules. After N4 every rule has them, so R10 is met"
+  },
+  {
+    "id": "N5-valid-compound-rule",
+    "file": "normalization/N5-valid-compound-rule.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N5"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "One permission with two assignees and two actions. After N5 there are four permissions with one assignee and one action each"
+  },
+  {
+    "id": "N6-conflict-included-action",
+    "file": "normalization/N6-conflict-included-action.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N6",
+      "I2"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": [
+        "Permission and prohibition with the same action, target and assignee"
+      ]
+    },
+    "justification": "odrl:print is included in odrl:use. After N6 the prohibition of use is also a prohibition of print, so it conflicts with the permission to print"
+  },
+  {
+    "id": "N7-conflict-implied-action",
+    "file": "normalization/N7-conflict-implied-action.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N7",
+      "I2"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": [
+        "Permission and prohibition with the same action, target and assignee"
+      ]
+    },
+    "justification": "odrl:move implies odrl:delete (declared in the file). After N7 the permission to move is also a permission to delete, so it conflicts with the prohibition to delete"
+  },
+  {
+    "id": "N8-conflict-asset-in-collection",
+    "file": "normalization/N8-conflict-asset-in-collection.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N8",
+      "I2"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": [
+        "Permission and prohibition with the same action, target and assignee"
+      ]
+    },
+    "justification": ":file1 is part of the AssetCollection :reports. After N8 the prohibition on :reports is also on :file1, so it conflicts with the permission on :file1"
+  },
+  {
+    "id": "N9-conflict-party-in-collection",
+    "file": "normalization/N9-conflict-party-in-collection.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N9",
+      "I2"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": [
+        "Permission and prohibition with the same action, target and assignee"
+      ]
+    },
+    "justification": ":alice is part of the PartyCollection :employees. After N9 the prohibition for :employees is also for :alice, so it conflicts with the permission for :alice"
+  },
+  {
+    "id": "N10-no-conflict-replaced-policy",
+    "file": "normalization/N10-no-conflict-replaced-policy.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N10",
+      "I2"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": ":policy1 has a conflict, but it is replaced by :policy2. After N10 only :policy2 counts, and it has no conflict"
   },
   {
     "id": "R13-invalid-action-not-in-profile",

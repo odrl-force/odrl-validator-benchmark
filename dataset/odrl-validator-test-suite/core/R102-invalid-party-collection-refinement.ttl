@@ -1,0 +1,16 @@
+@prefix : <http://example.com/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+:policy1 a odrl:Set ;
+    odrl:permission :perm1 .
+
+:perm1 a odrl:Permission ;
+    odrl:assignee :managers ;
+    odrl:action odrl:use ;
+    odrl:target :file1 .
+
+:file1 a odrl:Asset .
+
+:managers a odrl:PartyCollection ;
+    odrl:source :employees ;
+    odrl:refinement "only managers" .
