@@ -570,7 +570,7 @@ Expected errors: "Logical constraint operands are not a list"
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "A LogicalConstraint must contain one of odrl:and, odrl:or, odrl:xone, or odrl:andSequence." + "Value does not have shape <http://example.com/RdfListNodeShape>" | 1 of 1 | 0 |
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A LogicalConstraint must contain one of odrl:and, odrl:or, odrl:xone, or odrl:andSequence." + "Value does not have shape <http://example.com/RdfListNodeShape>" | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Logical constraint operands are not a list) | 0 |
 | odrl-multi-agent-shacl | "LogicalConstraint needs an and/or/xone/andSequence operand list" | 1 of 1 | 0 |
 | agentodrl-shacl | "Less than 1 values on <urn:uuid:0a12c9d5-8f0d-40bd-88f2-baa456117a22>->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <urn:uuid:3d48cff7-9266-4c6c-9069-418e8d8775da>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Logical constraint operands are not a list) | 9 |
@@ -635,7 +635,7 @@ Expected errors: "Logical constraint operands are not a list"
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "A LogicalConstraint must contain one of odrl:and, odrl:or, odrl:xone, or odrl:andSequence." + "Value does not have shape <http://example.com/RdfListNodeShape>" | 1 of 1 | 0 |
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A LogicalConstraint must contain one of odrl:and, odrl:or, odrl:xone, or odrl:andSequence." + "Value does not have shape <http://example.com/RdfListNodeShape>" | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Logical constraint operands are not a list) | 0 |
 | odrl-multi-agent-shacl | "LogicalConstraint needs an and/or/xone/andSequence operand list" | 1 of 1 | 0 |
 | agentodrl-shacl | "Less than 1 values on <urn:uuid:f5d5f6d7-ef4b-43bc-9838-b79aef793883>->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <urn:uuid:29b08c0a-97ea-41b1-b8e9-88400b1230cf>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Logical constraint operands are not a list) | 9 |
@@ -648,7 +648,7 @@ Expected errors: "Logical constraint operands are not a list"
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "A LogicalConstraint must contain one of odrl:and, odrl:or, odrl:xone, or odrl:andSequence." + "Value does not have shape <http://example.com/RdfListNodeShape>" | 1 of 1 | 0 |
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A LogicalConstraint must contain one of odrl:and, odrl:or, odrl:xone, or odrl:andSequence." + "Value does not have shape <http://example.com/RdfListNodeShape>" | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Logical constraint operands are not a list) | 0 |
 | odrl-multi-agent-shacl | "LogicalConstraint needs an and/or/xone/andSequence operand list" | 1 of 1 | 0 |
 | agentodrl-shacl | "Less than 1 values on <urn:uuid:38578227-70b7-4649-980d-661a57e91b72>->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <urn:uuid:cc4995de-9c5e-4e12-9039-698506f6ab1c>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Logical constraint operands are not a list) | 9 |
@@ -687,7 +687,7 @@ Expected errors: "Several rightOperands instead of a list"
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "A Constraint must declare exactly one odrl:rightOperand, given as a literal, an IRI, an odrl:RightOperand instance, or a list of these." | 1 of 1 | 0 |
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A Constraint must declare exactly one odrl:rightOperand, given as a literal, an IRI, an odrl:RightOperand instance, or a list of these." | 1 of 1 | 1 |
 | odrlapi | "Constraints must have exactly one leftoperand, operator and rightoperand (or rightoperandreference) and rightoperandrefrence must be a uri" | 1 of 1 | 0 |
 | odrl-multi-agent-shacl | "Constraint needs exactly one rightOperand or rightOperandReference" | 1 of 1 | 0 |
 | agentodrl-shacl | "Less than 1 values on <urn:uuid:79b34c79-b550-4ccf-9331-ef83c27f390f>->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <urn:uuid:b791d8a7-8e49-4428-be77-d4bb5aeffc20>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Several rightOperands instead of a list) | 6 |
@@ -713,7 +713,7 @@ Expected errors: "Several rightOperands instead of a list"
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "A Constraint must declare exactly one odrl:rightOperand, given as a literal, an IRI, an odrl:RightOperand instance, or a list of these." | 1 of 1 | 0 |
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A Constraint must declare exactly one odrl:rightOperand, given as a literal, an IRI, an odrl:RightOperand instance, or a list of these." | 1 of 1 | 1 |
 | odrlapi | "Constraints must have exactly one leftoperand, operator and rightoperand (or rightoperandreference) and rightoperandrefrence must be a uri" | 1 of 1 | 0 |
 | odrl-multi-agent-shacl | "Constraint needs exactly one rightOperand or rightOperandReference" | 1 of 1 | 0 |
 | agentodrl-shacl | "Less than 1 values on <urn:uuid:8b64ba6c-015b-41cf-9f06-2f942edcf1db>->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <urn:uuid:5ee1a7dd-ccba-49a4-92e8-6cc375509efd>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Several rightOperands instead of a list) | 6 |
@@ -757,7 +757,33 @@ Expected errors: none
 | odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | – | 2 |
 | agentodrl-shacl | "Less than 1 values on <urn:uuid:dccfa253-1a01-4ed6-926f-1f2f75d4df9d>->odrl:action" + "Less than 1 values on <urn:uuid:dccfa253-1a01-4ed6-926f-1f2f75d4df9d>->odrl:assigner" + "Less than 1 values on <urn:uuid:dccfa253-1a01-4ed6-926f-1f2f75d4df9d>->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <urn:uuid:e2dac584-cdb6-4160-a1c1-6ef368d19f8d>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 8 |
 
-## odrl-validator-test-suite/core/R02-invalid-policy-without-rules.ttl (invalid)
+## odrl-validator-test-suite/core/R01-R02-R03-valid-policy-with-rules.ttl (valid)
+
+One policy identified by an IRI, with one permission. The document also has other triples (the title of the asset)
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/core/R01-invalid-without-policy.ttl (invalid)
+
+The document has a permission and an asset, but no policy
+
+Expected errors: "No policy"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "No valid policy provided" | 1 of 1 | 0 |
+| odrlapi | "There is no policy, aggrement, offer or set" | 1 of 1 | 0 |
+| odrl-multi-agent-shacl | – | 0 of 1 (missing: No policy) | 0 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" | 0 of 1 (missing: No policy) | 4 |
+
+## odrl-validator-test-suite/core/R02-invalid-without-rules.ttl (invalid)
 
 The policy has no permission, prohibition or obligation
 
@@ -770,6 +796,253 @@ Expected errors: "Policy without rules"
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Policy must contain at least one rule" | 1 of 1 | 1 |
 | agentodrl-shacl | "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." | 1 of 1 | 6 |
 
+## odrl-validator-test-suite/core/R03-invalid-policy-iri.ttl (invalid)
+
+The policy is a blank node, not an IRI
+
+Expected errors: "Policy without IRI"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Policies must be identified by an IRI." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Policy without IRI) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 1 of 1 | 0 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on [ odrl:permission :perm1 ; rdf:type odrl:Set, rdfs:Resource ]->dc1:description" + "Less than 1 values on [ odrl:permission :perm1 ; rdf:type odrl:Set, rdfs:Resource ]->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 1 of 1 | 9 |
+
+## odrl-validator-test-suite/core/R04-invalid-uid.ttl (invalid)
+
+The uid of the policy is the literal "policy1", not an IRI
+
+Expected errors: "Policy uid is not an IRI"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "A Policy may have one uid, and it must be an IRI." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Policy uid is not an IRI) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 1 of 1 | 0 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Policy uid is not an IRI) | 9 |
+
+## odrl-validator-test-suite/core/R05-invalid-profile-iri.ttl (invalid)
+
+The profile of the policy is the literal "tosl", not an IRI
+
+Expected errors: "Profile is not an IRI"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Profile must be an IRI." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Profile is not an IRI) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Profile is not an IRI) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Profile is not an IRI) | 9 |
+
+## odrl-validator-test-suite/core/R05-valid-profile-iri.ttl (valid)
+
+The profile of the policy is the IRI of TOSL
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 9 |
+
+## odrl-validator-test-suite/core/R06-invalid-inheritfrom.ttl (invalid)
+
+The policy inherits from :policy0, but :policy0 does not exist
+
+Expected errors: "Parent policy not available"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "inheritFrom must reference an existing odrl:Policy." | 1 of 1 | 0 |
+| odrlapi | "inheritsFrom must be used pointing to an existing policy" | 1 of 1 | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Parent policy not available) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Parent policy not available) | 10 |
+
+## odrl-validator-test-suite/core/R06-valid-inheritfrom.ttl (valid)
+
+The policy inherits from :policy0, and :policy0 is a policy of the same document
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:assignee" + "Less than 1 values on :proh1->odrl:constraint" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy0->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "Less than 1 values on :policy0->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 15 |
+
+## odrl-validator-test-suite/core/R07-invalid-two-conflict-strategies.ttl (invalid)
+
+The policy has two conflict strategies, odrl:perm and odrl:prohibit
+
+Expected errors: "Several conflict strategies"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Conflict strategy must appear at most once and be a ConflictTerm: odrl:perm, odrl:prohibit, or odrl:invalid." | 1 of 1 | 0 |
+| odrlapi | "Undefined conflict strategy while the policy does not use a profile." | 0 of 1 (missing: Several conflict strategies) | 1 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Several conflict strategies) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Several conflict strategies) | 10 |
+
+## odrl-validator-test-suite/core/R07-valid-one-conflict-strategy.ttl (valid)
+
+The policy has one conflict strategy, odrl:prohibit
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | "Undefined conflict strategy while the policy does not use a profile." | – | 1 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/core/R08-invalid-unknown-conflict-strategy.ttl (invalid)
+
+The conflict strategy :prohibitionsAlwaysWins is not an ODRL value, and the policy has no profile
+
+Expected errors: "Unknown conflict strategy"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "The conflict strategy must be odrl:perm, odrl:prohibit or odrl:invalid, or a conflict term defined in a loaded profile." | 1 of 1 | 0 |
+| odrlapi | "Undefined conflict strategy while the policy does not use a profile." | 1 of 1 | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Unknown conflict strategy) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Unknown conflict strategy) | 10 |
+
+## odrl-validator-test-suite/core/R09-invalid-offer-without-assigner.ttl (invalid)
+
+The policy is an Offer, but the permission has no assigner
+
+Expected errors: "Offer rule without assigner"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "An Offer rule must have one assigner." | 1 of 1 | 0 |
+| odrlapi | "Rule in offer without assigner" | 1 of 1 | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Offer rule must identify an assigner" | 1 of 1 | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" | 1 of 1 | 3 |
+
+## odrl-validator-test-suite/core/R10-invalid-agreement-without-assigner-and-assignee.ttl (invalid)
+
+The policy is an Agreement, but the permission has no assigner and no assignee
+
+Expected errors: "Agreement rule without assigner", "Agreement rule without assignee"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "An Agreement rule must have one assigner." + "An Agreement rule must have one assignee." | 2 of 2 | 0 |
+| odrlapi | "Agreements must have an assigner and an assignee" + "Agreement must have an assigner and an assignee, either directly or on its rules" | 1 of 2 (missing: Agreement rule without assignee) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | 1 of 2 (missing: Agreement rule without assignee) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" | 2 of 2 | 2 |
+
+## odrl-validator-test-suite/core/R100-invalid-party-partof.ttl (invalid)
+
+The party is partOf :file2, which is an Asset, not a PartyCollection
+
+Expected errors: "Party partOf is not a PartyCollection"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Assignee should be a supported party or a blank node with rdf:value." + "A Party must be partOf a PartyCollection, not an Asset or AssetCollection." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Party partOf is not a PartyCollection) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Party partOf is not a PartyCollection) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file2->odrl:uid" + "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Party partOf is not a PartyCollection) | 11 |
+
+## odrl-validator-test-suite/core/R101-invalid-party-collection-source.ttl (invalid)
+
+The source of the PartyCollection is the literal "list of employees", not an IRI
+
+Expected errors: "PartyCollection source is not an IRI"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Assignee should be a supported party or a blank node with rdf:value." + "A PartyCollection may have one source, and it must be an IRI." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: PartyCollection source is not an IRI) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: PartyCollection source is not an IRI) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: PartyCollection source is not an IRI) | 9 |
+
+## odrl-validator-test-suite/core/R102-invalid-party-collection-refinement.ttl (invalid)
+
+The refinement of the PartyCollection is the literal "only managers", not a Constraint or LogicalConstraint
+
+Expected errors: "PartyCollection refinement is not a Constraint"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Assignee should be a supported party or a blank node with rdf:value." + "Each PartyCollection refinement must be a Constraint or LogicalConstraint." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: PartyCollection refinement is not a Constraint) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: PartyCollection refinement is not a Constraint) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: PartyCollection refinement is not a Constraint) | 9 |
+
+## odrl-validator-test-suite/core/R103-invalid-asset-uid-literal.ttl (invalid)
+
+The uid of the asset is the literal "file1", not an IRI
+
+Expected errors: "Asset uid is not an IRI"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Target should be a supported asset or a blank node with rdf:value." + "An Asset may have one uid, and it must be an IRI." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Asset uid is not an IRI) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Asset uid is not an IRI) | 1 |
+| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Asset uid is not an IRI) | 9 |
+
+## odrl-validator-test-suite/core/R104-invalid-asset-partof.ttl (invalid)
+
+The asset is partOf :alice, which is a Party, not an AssetCollection
+
+Expected errors: "Asset partOf is not an AssetCollection"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Target should be a supported asset or a blank node with rdf:value." + "An Asset must be partOf an AssetCollection, not a Party or PartyCollection." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Asset partOf is not an AssetCollection) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Asset partOf is not an AssetCollection) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Asset partOf is not an AssetCollection) | 11 |
+
+## odrl-validator-test-suite/core/R105-invalid-asset-collection-source.ttl (invalid)
+
+The source of the AssetCollection is the literal "folder of reports", not an IRI
+
+Expected errors: "AssetCollection source is not an IRI"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Target should be a supported asset or a blank node with rdf:value." + "An AssetCollection may have one source, and it must be an IRI." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: AssetCollection source is not an IRI) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: AssetCollection source is not an IRI) | 1 |
+| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: AssetCollection source is not an IRI) | 8 |
+
+## odrl-validator-test-suite/core/R106-invalid-asset-collection-refinement.ttl (invalid)
+
+The refinement of the AssetCollection is the literal "only the reports of 2026", not a Constraint or LogicalConstraint
+
+Expected errors: "AssetCollection refinement is not a Constraint"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Target should be a supported asset or a blank node with rdf:value." + "Each AssetCollection refinement must be a Constraint or LogicalConstraint." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: AssetCollection refinement is not a Constraint) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: AssetCollection refinement is not a Constraint) | 1 |
+| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: AssetCollection refinement is not a Constraint) | 8 |
+
+## odrl-validator-test-suite/core/R107-valid-offer.ttl (valid)
+
+The policy is typed as odrl:Offer, and the permission has an assigner
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" | – | 4 |
+
 ## odrl-validator-test-suite/core/R108-invalid-permission-typed-as-duty.ttl (invalid)
 
 The permission is typed as odrl:Duty, not as odrl:Permission
@@ -781,7 +1054,7 @@ Expected errors: "Permission is not typed as Permission"
 | odrl-validator | "A permission must be an odrl:Permission, not a Prohibition or Duty." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Permission is not typed as Permission) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Permission is not typed as Permission) | 1 |
-| agentodrl-shacl | "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Permission is not typed as Permission) | 9 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." | 0 of 1 (missing: Permission is not typed as Permission) | 9 |
 
 ## odrl-validator-test-suite/core/R109-invalid-obligation-typed-as-permission.ttl (invalid)
 
@@ -794,7 +1067,7 @@ Expected errors: "Obligation is not typed as Duty"
 | odrl-validator | "An obligation must be an odrl:Duty, not a Permission or Prohibition." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Obligation is not typed as Duty) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Obligation is not typed as Duty) | 1 |
-| agentodrl-shacl | "Less than 1 values on :obl1->odrl:assigner" + "Less than 1 values on :obl1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Obligation is not typed as Duty) | 11 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :obl1->odrl:assigner" + "Less than 1 values on :obl1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." | 0 of 1 (missing: Obligation is not typed as Duty) | 11 |
 
 ## odrl-validator-test-suite/core/R11-invalid-rules-without-action-and-target.ttl (invalid)
 
@@ -807,7 +1080,7 @@ Expected errors: "Rule without action", "Permission without target", "Prohibitio
 | odrl-validator | "A Permission must have one odrl:target." + "A Rule must have one action." + "A Prohibition must have one odrl:target." | 3 of 3 | 0 |
 | odrlapi | "Permissions must have at least one target" | 1 of 3 (missing: Rule without action, Prohibition without target) | 0 |
 | odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Permission must have at least one IRI target" + "Policy must have exactly one IRI uid" + "Prohibition must have at least one IRI action" + "Prohibition must have at least one IRI target" | 3 of 3 | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:action" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:target" + "Less than 1 values on :perm1->odrl:constraint" + "Less than 1 values on :proh1->odrl:action" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:assignee" + "Less than 1 values on :proh1->odrl:target" + "Less than 1 values on :proh1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 2 of 3 (missing: Prohibition without target) | 12 |
+| agentodrl-shacl | "Less than 1 values on :proh1->odrl:action" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:assignee" + "Less than 1 values on :proh1->odrl:target" + "Less than 1 values on :proh1->odrl:constraint" + "Less than 1 values on :perm1->odrl:action" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:target" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 2 of 3 (missing: Prohibition without target) | 12 |
 
 ## odrl-validator-test-suite/core/R11-valid-rules-with-action-and-target.ttl (valid)
 
@@ -820,7 +1093,7 @@ Expected errors: none
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:assignee" + "Less than 1 values on :proh1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :file2->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | – | 14 |
+| agentodrl-shacl | "Less than 1 values on :file2->odrl:uid" + "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:assignee" + "Less than 1 values on :proh1->odrl:constraint" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 14 |
 
 ## odrl-validator-test-suite/core/R110-invalid-prohibition-typed-as-duty.ttl (invalid)
 
@@ -833,9 +1106,126 @@ Expected errors: "Prohibition is not typed as Prohibition"
 | odrl-validator | "A prohibition must be an odrl:Prohibition, not a Permission or Duty." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Prohibition is not typed as Prohibition) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Prohibition is not typed as Prohibition) | 1 |
-| agentodrl-shacl | "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Prohibition is not typed as Prohibition) | 9 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." | 0 of 1 (missing: Prohibition is not typed as Prohibition) | 9 |
 
-## odrl-validator-test-suite/core/R16-valid-untyped-asset-and-party.ttl (valid)
+## odrl-validator-test-suite/core/R111-invalid-policy-inherits-from-itself.ttl (invalid)
+
+The policy inherits from itself
+
+Expected errors: "Circular inheritance"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Normalization step failed. Error: V24. No policy can inherit directly or indirectly from itself" | 1 of 1 | 0 |
+| odrlapi | "Policy inheritance graph cannot be cyclic!" | 1 of 1 | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Circular inheritance) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Circular inheritance) | 10 |
+
+## odrl-validator-test-suite/core/R112-invalid-rule-uid-literal.ttl (invalid)
+
+The uid of the permission is the literal "perm1", not an IRI
+
+Expected errors: "Rule uid is not an IRI"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "A Rule may have one uid, and it must be an IRI." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Rule uid is not an IRI) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Rule uid is not an IRI) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Rule uid is not an IRI) | 10 |
+
+## odrl-validator-test-suite/core/R114-invalid-refinement-literal.ttl (invalid)
+
+The refinement of the action is the literal "only in black and white", not a Constraint or LogicalConstraint
+
+Expected errors: "Action refinement is not a Constraint"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "An action with refinement must have a valid refinement." | 1 of 1 | 0 |
+| odrlapi | "Undefined action while the policy does not use a profile." | 0 of 1 (missing: Action refinement is not a Constraint) | 1 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | 0 of 1 (missing: Action refinement is not a Constraint) | 2 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Action refinement is not a Constraint) | 10 |
+
+## odrl-validator-test-suite/core/R12-invalid-action-literal.ttl (invalid)
+
+The action is the literal "print", not an ODRL action
+
+Expected errors: "Action is a literal"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Action should be a supported action or a blank node with rdf:value and odrl:refinement." + "Action is neither part of the ODRL Vocabulary nor typed as odrl:Action in a profile." + "An action refinement must have one rdf:value." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Action is a literal) | 0 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | 1 of 1 | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Action is a literal) | 10 |
+
+## odrl-validator-test-suite/core/R12-valid-action-with-refinement.ttl (valid)
+
+The action is a blank node with rdf:value odrl:print and a refinement
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | "Undefined action while the policy does not use a profile." | – | 1 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 11 |
+
+## odrl-validator-test-suite/core/R121-invalid-haspolicy-literal.ttl (invalid)
+
+The asset hasPolicy the literal "policy1", not the IRI of a policy
+
+Expected errors: "hasPolicy is not a Policy IRI"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | 0 of 1 (missing: hasPolicy is not a Policy IRI) | 0 |
+| odrlapi | – | 0 of 1 (missing: hasPolicy is not a Policy IRI) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: hasPolicy is not a Policy IRI) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: hasPolicy is not a Policy IRI) | 10 |
+
+## odrl-validator-test-suite/core/R14-valid-rule-with-two-targets.ttl (valid)
+
+The permission has two targets. Normalization (N5) splits it into two permissions with one target each
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file2->odrl:uid" + "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 11 |
+
+## odrl-validator-test-suite/core/R15-invalid-target-literal.ttl (invalid)
+
+The target is the literal "report.pdf", not an Asset or AssetCollection
+
+Expected errors: "Target is a literal"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Target should be a supported asset or a blank node with rdf:value." + "An asset must be an IRI or a blank node." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Target is a literal) | 0 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI target" + "Policy must have exactly one IRI uid" | 1 of 1 | 1 |
+| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Target is a literal) | 9 |
+
+## odrl-validator-test-suite/core/R15-valid-target-asset-collection.ttl (valid)
+
+The target is an AssetCollection
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 9 |
+
+## odrl-validator-test-suite/core/R16-valid-target-without-typed.ttl (valid)
 
 The target and the assignee are not typed as odrl:Asset and odrl:Party. This only gives warnings, so the policy is valid
 
@@ -846,89 +1236,11 @@ Expected errors: none
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+| agentodrl-shacl | "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:constraint" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
 
-## odrl-validator-test-suite/constraints/R45-invalid-absoluteposition-with-ispartof.ttl (invalid)
+## odrl-validator-test-suite/core/R17-valid-rule-with-two-assignees.ttl (valid)
 
-odrl:absolutePosition only allows eq, gt, gteq, lt, lteq and neq, and here it is odrl:isPartOf
-
-Expected errors: "Operator not allowed for odrl:absolutePosition"
-
-| Validator | Messages | Expected errors found | Other errors |
-|---|---|---|---|
-| odrl-validator | "odrl:absolutePosition is only compatible with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
-| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:absolutePosition) | 0 |
-| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:absolutePosition) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:absolutePosition) | 10 |
-
-## odrl-validator-test-suite/constraints/R46-invalid-absolutespatialposition-with-haspart.ttl (invalid)
-
-odrl:absoluteSpatialPosition only allows comparison operators, and here it is odrl:hasPart
-
-Expected errors: "Operator not allowed for odrl:absoluteSpatialPosition"
-
-| Validator | Messages | Expected errors found | Other errors |
-|---|---|---|---|
-| odrl-validator | "odrl:absoluteSpatialPosition is only compatible with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
-| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:absoluteSpatialPosition) | 0 |
-| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:absoluteSpatialPosition) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:absoluteSpatialPosition) | 10 |
-
-## odrl-validator-test-suite/constraints/R47-invalid-absolutetemporalposition-with-isanyof.ttl (invalid)
-
-odrl:absoluteTemporalPosition only allows comparison operators, and here it is odrl:isAnyOf
-
-Expected errors: "Operator not allowed for odrl:absoluteTemporalPosition"
-
-| Validator | Messages | Expected errors found | Other errors |
-|---|---|---|---|
-| odrl-validator | "odrl:absoluteTemporalPosition is only compatible with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
-| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:absoluteTemporalPosition) | 0 |
-| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:absoluteTemporalPosition) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:absoluteTemporalPosition) | 10 |
-
-## odrl-validator-test-suite/constraints/R48-invalid-absolutesize-with-isnoneof.ttl (invalid)
-
-odrl:absoluteSize only allows comparison operators, and here it is odrl:isNoneOf
-
-Expected errors: "Operator not allowed for odrl:absoluteSize"
-
-| Validator | Messages | Expected errors found | Other errors |
-|---|---|---|---|
-| odrl-validator | "odrl:absoluteSize is only compatible with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
-| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:absoluteSize) | 0 |
-| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:absoluteSize) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:absoluteSize) | 10 |
-
-## odrl-validator-test-suite/constraints/R49-invalid-count-with-isallof.ttl (invalid)
-
-odrl:count only allows comparison operators, and here it is odrl:isAllOf
-
-Expected errors: "Operator not allowed for odrl:count"
-
-| Validator | Messages | Expected errors found | Other errors |
-|---|---|---|---|
-| odrl-validator | "odrl:count is only compatible with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
-| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:count) | 0 |
-| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:count) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:count) | 10 |
-
-## odrl-validator-test-suite/constraints/R51-invalid-datetime-with-isa.ttl (invalid)
-
-odrl:dateTime can only be used with comparison operators, and here it is odrl:isA
-
-Expected errors: "Operator not allowed for odrl:dateTime"
-
-| Validator | Messages | Expected errors found | Other errors |
-|---|---|---|---|
-| odrl-validator | "odrl:dateTime must only be used with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
-| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:dateTime) | 0 |
-| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:dateTime) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:dateTime) | 10 |
-
-## odrl-validator-test-suite/constraints/R51-valid-datetime-with-lt.ttl (valid)
-
-odrl:dateTime with lt and an xsd:date
+The permission has two assignees. Normalization (N5) splits it into two permissions with one assignee each
 
 Expected errors: none
 
@@ -937,11 +1249,349 @@ Expected errors: none
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :file1->odrl:uid" | – | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :bob->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 11 |
 
-## odrl-validator-test-suite/constraints/R52-invalid-datetime-not-a-date.ttl (invalid)
+## odrl-validator-test-suite/core/R18-invalid-assignee-literal.ttl (invalid)
 
-The rightOperand of odrl:dateTime is the string "tomorrow", not an xsd:date or xsd:dateTime
+The assignee is the literal "Alice", not a Party or PartyCollection
+
+Expected errors: "Party is a literal"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Assignee should be a supported party or a blank node with rdf:value." + "A party must be an IRI or a blank node." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Party is a literal) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Party is a literal) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Party is a literal) | 9 |
+
+## odrl-validator-test-suite/core/R21-invalid-assigner-literal.ttl (invalid)
+
+The assigner is the literal "Alice", not a Party or PartyCollection
+
+Expected errors: "Party is a literal"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Assigner should be a supported party or a blank node with rdf:value." + "A party must be an IRI or a blank node." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Party is a literal) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Party is a literal) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Party is a literal) | 9 |
+
+## odrl-validator-test-suite/core/R23-invalid-constraint-literal.ttl (invalid)
+
+The constraint is the literal "only until the end of 2026", not a Constraint or LogicalConstraint
+
+Expected errors: "Constraint is a literal"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Constraint is a literal) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Constraint is a literal) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Constraint is a literal) | 13 |
+
+## odrl-validator-test-suite/core/R24-invalid-unknown-operator.ttl (invalid)
+
+The operator :approximately is not an ODRL operator, and the policy has no profile
+
+Expected errors: "Unknown operator"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "The operator should be a standard ODRL operators or typed as odrl:Operator in a profile." + "A constraint term (leftOperand/operator) outside the ODRL vocabulary requires a declared odrl:profile." + "odrl:count is only compatible with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 1 |
+| odrlapi | "Undefined operator while the policy does not use a profile." | 1 of 1 | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Unknown operator) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Unknown operator) | 10 |
+
+## odrl-validator-test-suite/core/R26-invalid-duty-shape.ttl (invalid)
+
+The duty of the permission has no action
+
+Expected errors: "Rule without action"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "A Rule must have one action." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Rule without action) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Duty must have at least one IRI action" | 1 of 1 | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Rule without action) | 10 |
+
+## odrl-validator-test-suite/core/R28-invalid-remedy-shape.ttl (invalid)
+
+The remedy of the prohibition has no action
+
+Expected errors: "Rule without action"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "A Rule must have one action." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Rule without action) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Duty must have at least one IRI action" | 1 of 1 | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:assignee" + "Less than 1 values on :proh1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Rule without action) | 10 |
+
+## odrl-validator-test-suite/core/R29-invalid-remedy-with-consequence.ttl (invalid)
+
+The remedy of the prohibition has a consequence
+
+Expected errors: "Remedy with consequence"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "A remedy must not have a consequence." | 1 of 1 | 0 |
+| odrlapi | "A remedy must not refer to a Duty that includes a consequence Duty." | 1 of 1 | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "A prohibition remedy must not have a consequence" | 1 of 1 | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:assignee" + "Less than 1 values on :proh1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Remedy with consequence) | 10 |
+
+## odrl-validator-test-suite/core/R30-invalid-consequence-shape.ttl (invalid)
+
+The consequence of the obligation has no action
+
+Expected errors: "Rule without action"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "A Rule must have one action." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Rule without action) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Duty must have at least one IRI action" | 1 of 1 | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." | 0 of 1 (missing: Rule without action) | 8 |
+
+## odrl-validator-test-suite/core/R31-invalid-asset-collection-refinement-without-source.ttl (invalid)
+
+The AssetCollection has a refinement, but no source
+
+Expected errors: "Collection with refinement without source"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "A collection with refinement must have one source." | 1 of 1 | 0 |
+| odrlapi | "The AssetCollection must have a odrl:source if using a refine." | 1 of 1 | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Collection with refinement without source) | 1 |
+| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "The Constraint's 'odrl:uid' property is missing or not an IRI." | 0 of 1 (missing: Collection with refinement without source) | 10 |
+
+## odrl-validator-test-suite/core/R34-invalid-action-refinement.ttl (invalid)
+
+The action is a blank node with a refinement, but without rdf:value
+
+Expected errors: "Action refinement without rdf:value"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "An action refinement must have one rdf:value." + "A collection with refinement must have one source." | 1 of 1 | 1 |
+| odrlapi | – | 0 of 1 (missing: Action refinement without rdf:value) | 0 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | 0 of 1 (missing: Action refinement without rdf:value) | 2 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "The Constraint's 'odrl:uid' property is missing or not an IRI." | 0 of 1 (missing: Action refinement without rdf:value) | 11 |
+
+## odrl-validator-test-suite/core/R36-invalid-constraint-without-leftoperand.ttl (invalid)
+
+The constraint has no leftOperand
+
+Expected errors: "Constraint without leftOperand"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A Constraint must have one odrl:leftOperand." | 1 of 1 | 0 |
+| odrlapi | "Constraints must have exactly one leftoperand." | 1 of 1 | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Constraint needs one IRI leftOperand" | 1 of 1 | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 1 of 1 | 10 |
+
+## odrl-validator-test-suite/core/R37-invalid-constraint-operators.ttl (invalid)
+
+The constraint has two operators, odrl:gt and odrl:lt
+
+Expected errors: "Several operators"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A Constraint must have one odrl:operator." | 1 of 1 | 0 |
+| odrlapi | "Constraints must have exactly one operator." | 0 of 1 (missing: Several operators) | 1 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Constraint needs one IRI operator" | 0 of 1 (missing: Several operators) | 2 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Several operators) | 10 |
+
+## odrl-validator-test-suite/core/R38-invalid-constraint-rightoperand.ttl (invalid)
+
+The constraint has a rightOperand and a rightOperandReference
+
+Expected errors: "rightOperand and rightOperandReference together"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A Constraint must have one of odrl:rightOperand or odrl:rightOperandReference (neither both nor none)." | 1 of 1 | 0 |
+| odrlapi | "Constraints must have exactly one leftoperand, operator and rightoperand (or rightoperandreference) and rightoperandrefrence must be a uri" | 0 of 1 (missing: rightOperand and rightOperandReference together) | 1 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Constraint needs exactly one rightOperand or rightOperandReference" | 0 of 1 (missing: rightOperand and rightOperandReference together) | 2 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: rightOperand and rightOperandReference together) | 10 |
+
+## odrl-validator-test-suite/core/R39-invalid-constraint-rightoperand.ttl (invalid)
+
+The rightOperand is a blank node, not a literal, an IRI, an odrl:RightOperand or a list
+
+Expected errors: "rightOperand is a blank node without value"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A Constraint must declare exactly one odrl:rightOperand, given as a literal, an IRI, an odrl:RightOperand instance, or a list of these." + "The rightOperand of odrl:count must be an xsd:integer, not negative and greather than 1." | 1 of 1 | 1 |
+| odrlapi | – | 0 of 1 (missing: rightOperand is a blank node without value) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: rightOperand is a blank node without value) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: rightOperand is a blank node without value) | 10 |
+
+## odrl-validator-test-suite/core/R40-invalid-constraint-rightoperandreference.ttl (invalid)
+
+The rightOperandReference is a literal, not an IRI
+
+Expected errors: "rightOperandReference is a literal"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A Constraint must declare exactly one odrl:rightOperandReference, given as an IRI or a list of IRIs." | 1 of 1 | 0 |
+| odrlapi | "Constraints must have exactly one leftoperand, operator and rightoperand (or rightoperandreference) and rightoperandrefrence must be a uri" | 1 of 1 | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Constraint needs exactly one rightOperand or rightOperandReference" | 0 of 1 (missing: rightOperandReference is a literal) | 2 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: rightOperandReference is a literal) | 11 |
+
+## odrl-validator-test-suite/core/R43-invalid-logical-constraint.ttl (invalid)
+
+The logical constraint has two logical operators, odrl:and and odrl:or
+
+Expected errors: "Several logical operators"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A LogicalConstraint must contain one of odrl:and, odrl:or, odrl:xone, or odrl:andSequence." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Several logical operators) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Several logical operators) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Several logical operators) | 13 |
+
+## odrl-validator-test-suite/core/R44-invalid-logical-constraint-list.ttl (invalid)
+
+One element of the odrl:or list is the literal "education", not a Constraint
+
+Expected errors: "Logical constraint operand is not a Constraint"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Logical constraint operand is not a Constraint) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Logical constraint operand is not a Constraint) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Logical constraint operand is not a Constraint) | 13 |
+
+## odrl-validator-test-suite/core/R99-invalid-party-uid-literal.ttl (invalid)
+
+The uid of the party is the literal "alice", not an IRI
+
+Expected errors: "Party uid is not an IRI"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "Assignee should be a supported party or a blank node with rdf:value." + "A Party may have one uid, and it must be an IRI." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Party uid is not an IRI) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Party uid is not an IRI) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Party uid is not an IRI) | 9 |
+
+## odrl-validator-test-suite/constraints-compatibility/R45-invalid-absoluteposition-operator.ttl (invalid)
+
+odrl:absolutePosition does not allow the operator odrl:isPartOf
+
+Expected errors: "Operator not allowed for odrl:absolutePosition"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "odrl:absolutePosition is only compatible with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:absolutePosition) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:absolutePosition) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:absolutePosition) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R46-invalid-absolutespatialposition-operator.ttl (invalid)
+
+odrl:absoluteSpatialPosition does not allow the operator odrl:hasPart
+
+Expected errors: "Operator not allowed for odrl:absoluteSpatialPosition"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "odrl:absoluteSpatialPosition is only compatible with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:absoluteSpatialPosition) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:absoluteSpatialPosition) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:absoluteSpatialPosition) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R47-invalid-absolutetemporalposition-operator.ttl (invalid)
+
+odrl:absoluteTemporalPosition does not allow the operator odrl:isAnyOf
+
+Expected errors: "Operator not allowed for odrl:absoluteTemporalPosition"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "odrl:absoluteTemporalPosition is only compatible with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:absoluteTemporalPosition) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:absoluteTemporalPosition) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:absoluteTemporalPosition) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R48-invalid-absolutesize-operator.ttl (invalid)
+
+odrl:absoluteSize does not allow the operator odrl:isNoneOf
+
+Expected errors: "Operator not allowed for odrl:absoluteSize"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "odrl:absoluteSize is only compatible with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:absoluteSize) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:absoluteSize) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:absoluteSize) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R49-invalid-count-operator.ttl (invalid)
+
+odrl:count does not allow the operator odrl:isAllOf
+
+Expected errors: "Operator not allowed for odrl:count"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "odrl:count is only compatible with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:count) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:count) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:count) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R50-invalid-count-rightoperand.ttl (invalid)
+
+The rightOperand of odrl:count is "-4"^^xsd:integer, but it must be a non-negative xsd:integer
+
+Expected errors: "Wrong rightOperand for odrl:count"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "The rightOperand of odrl:count must be an xsd:integer, not negative and greather than 1." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Wrong rightOperand for odrl:count) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Wrong rightOperand for odrl:count) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Wrong rightOperand for odrl:count) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R51-invalid-datetime-operator.ttl (invalid)
+
+odrl:dateTime does not allow the operator odrl:isA
+
+Expected errors: "Operator not allowed for odrl:dateTime"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "odrl:dateTime must only be used with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:dateTime) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:dateTime) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:dateTime) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R51-valid-datetime-operator.ttl (valid)
+
+odrl:dateTime with odrl:lt, which is allowed, and the rightOperand "2026-12-31"^^xsd:date
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R52-invalid-datetime-rightoperand.ttl (invalid)
+
+The rightOperand of odrl:dateTime is "tomorrow", but it must be an xsd:date or xsd:dateTime
 
 Expected errors: "Wrong rightOperand datatype for odrl:dateTime"
 
@@ -950,11 +1600,89 @@ Expected errors: "Wrong rightOperand datatype for odrl:dateTime"
 | odrl-validator | "The rightOperand of odrl:dateTime must be an xsd:date or xsd:dateTime." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Wrong rightOperand datatype for odrl:dateTime) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Wrong rightOperand datatype for odrl:dateTime) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Wrong rightOperand datatype for odrl:dateTime) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Wrong rightOperand datatype for odrl:dateTime) | 10 |
 
-## odrl-validator-test-suite/constraints/R59-invalid-event-with-isa.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R53-invalid-delayperiod-operator.ttl (invalid)
 
-odrl:event only allows comparison operators, and here it is odrl:isA
+odrl:delayPeriod does not allow the operator odrl:lt
+
+Expected errors: "Operator not allowed for odrl:delayPeriod"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "odrl:delayPeriod must only be used with odrl:eq, odrl:gt or odrl:gteq." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:delayPeriod) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:delayPeriod) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:delayPeriod) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R54-invalid-delayperiod-rightoperand.ttl (invalid)
+
+The rightOperand of odrl:delayPeriod is "30"^^xsd:integer, but it must be an xsd:duration
+
+Expected errors: "rightOperand of odrl:delayPeriod is not a duration"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "The rightOperand of odrl:delayPeriod must be an xsd:duration." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: rightOperand of odrl:delayPeriod is not a duration) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: rightOperand of odrl:delayPeriod is not a duration) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: rightOperand of odrl:delayPeriod is not a duration) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R55-invalid-deliveryChannel-operator.ttl (invalid)
+
+odrl:deliveryChannel does not allow the operator odrl:hasPart
+
+Expected errors: "Operator not allowed for odrl:deliveryChannel"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "odrl:deliveryChannel must only be used with odrl:eq, odrl:neq, odrl:isAllOf, odrl:isAnyOf or odrl:isNoneOf." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:deliveryChannel) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:deliveryChannel) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:deliveryChannel) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R56-warning-deliveryChannel-rightoperand.ttl (valid)
+
+The rightOperand of odrl:deliveryChannel is 1, which is not the expected type. This only gives a warning, so the policy is valid
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R57-invalid-elapsedTime-operator.ttl (invalid)
+
+odrl:elapsedTime does not allow the operator odrl:gt
+
+Expected errors: "Operator not allowed for odrl:elapsedTime"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "odrl:elapsedTime must only be used with odrl:eq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:elapsedTime) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:elapsedTime) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:elapsedTime) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R58-invalid-elapsedTime-rightoperand.ttl (invalid)
+
+The rightOperand of odrl:elapsedTime is "5"^^xsd:double, but it must be an xsd:duration
+
+Expected errors: "rightOperand of odrl:elapsedTime is not a duration"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "The rightOperand of odrl:elapsedTime must be an xsd:duration." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: rightOperand of odrl:elapsedTime is not a duration) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: rightOperand of odrl:elapsedTime is not a duration) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: rightOperand of odrl:elapsedTime is not a duration) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R59-invalid-event-operator.ttl (invalid)
+
+odrl:event does not allow the operator odrl:isA
 
 Expected errors: "Operator not allowed for odrl:event"
 
@@ -963,11 +1691,24 @@ Expected errors: "Operator not allowed for odrl:event"
 | odrl-validator | "odrl:event must only be used with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:event) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:event) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:event) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:event) | 10 |
 
-## odrl-validator-test-suite/constraints/R61-invalid-fileformat-with-isallof.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R60-warning-event-rightoperand.ttl (valid)
 
-odrl:fileFormat only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:isAllOf
+The rightOperand of odrl:event is 2020, which is not the expected type. This only gives a warning, so the policy is valid
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R61-invalid-fileformat-operator.ttl (invalid)
+
+odrl:fileFormat does not allow the operator odrl:isAllOf
 
 Expected errors: "Operator not allowed for odrl:fileFormat"
 
@@ -976,11 +1717,24 @@ Expected errors: "Operator not allowed for odrl:fileFormat"
 | odrl-validator | "odrl:fileFormat must only be used with odrl:eq, odrl:neq, odrl:isA, odrl:isAnyOf or odrl:isNoneOf." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:fileFormat) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:fileFormat) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:fileFormat) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:fileFormat) | 10 |
 
-## odrl-validator-test-suite/constraints/R63-invalid-industry-with-gt.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R62-warning-fileformat-rightoperand.ttl (valid)
 
-odrl:industry only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:gt
+The rightOperand of odrl:fileFormat is 4, which is not the expected type. This only gives a warning, so the policy is valid
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R63-invalid-industry-operator.ttl (invalid)
+
+odrl:industry does not allow the operator odrl:gt
 
 Expected errors: "Operator not allowed for odrl:industry"
 
@@ -989,11 +1743,24 @@ Expected errors: "Operator not allowed for odrl:industry"
 | odrl-validator | "odrl:industry must only be used with odrl:eq, odrl:neq, odrl:isA, odrl:isAnyOf or odrl:isNoneOf." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:industry) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:industry) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:industry) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:industry) | 10 |
 
-## odrl-validator-test-suite/constraints/R65-invalid-language-with-lteq.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R64-warning-industry-rightoperand.ttl (valid)
 
-odrl:language only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:lteq
+The rightOperand of odrl:industry is 2, which is not the expected type. This only gives a warning, so the policy is valid
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R65-invalid-language-operator.ttl (invalid)
+
+odrl:language does not allow the operator odrl:lteq
 
 Expected errors: "Operator not allowed for odrl:language"
 
@@ -1002,11 +1769,24 @@ Expected errors: "Operator not allowed for odrl:language"
 | odrl-validator | "odrl:language must only be used with odrl:eq, odrl:neq, odrl:isAnyOf or odrl:isNoneOf." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:language) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:language) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:language) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:language) | 10 |
 
-## odrl-validator-test-suite/constraints/R67-invalid-media-with-isallof.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R66-warning-language-rightoperand.ttl (valid)
 
-odrl:media only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:isAllOf
+The rightOperand of odrl:language is :spanish, which is not the expected type. This only gives a warning, so the policy is valid
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R67-invalid-media-operator.ttl (invalid)
+
+odrl:media does not allow the operator odrl:isAllOf
 
 Expected errors: "Operator not allowed for odrl:media"
 
@@ -1015,11 +1795,76 @@ Expected errors: "Operator not allowed for odrl:media"
 | odrl-validator | "odrl:media must only be used with odrl:eq, odrl:neq, odrl:isAnyOf or odrl:isNoneOf." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:media) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:media) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:media) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:media) | 10 |
 
-## odrl-validator-test-suite/constraints/R73-invalid-percentage-with-isanyof.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R68-warning-media-rightoperand.ttl (valid)
 
-odrl:percentage only allows comparison operators, and here it is odrl:isAnyOf
+The rightOperand of odrl:media is :email, which is not the expected type. This only gives a warning, so the policy is valid
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R69-invalid-meteredtime-operator.ttl (invalid)
+
+odrl:meteredTime does not allow the operator odrl:gteq
+
+Expected errors: "Operator not allowed for odrl:meteredTime"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "odrl:meteredTime must only be used with odrl:eq, odrl:lt or odrl:lteq." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:meteredTime) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:meteredTime) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:meteredTime) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R70-invalid-meteredtime-rightoperand.ttl (invalid)
+
+The rightOperand of odrl:meteredTime is "10 hours", but it must be an xsd:duration
+
+Expected errors: "rightOperand of odrl:meteredTime is not a duration"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "The rightOperand of odrl:meteredTime must be an xsd:duration." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: rightOperand of odrl:meteredTime is not a duration) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: rightOperand of odrl:meteredTime is not a duration) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: rightOperand of odrl:meteredTime is not a duration) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R71-invalid-payAmount-operator.ttl (invalid)
+
+odrl:payAmount does not allow the operator odrl:isAnyOf
+
+Expected errors: "Operator not allowed for odrl:payAmount"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "odrl:payAmount must only be used with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:payAmount) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:payAmount) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:payAmount) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R72-invalid-payamount-rightoperand.ttl (invalid)
+
+The rightOperand of odrl:payAmount is "ten", but it must be an xsd:decimal
+
+Expected errors: "rightOperand of odrl:payAmount is not a decimal"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "The rightOperand of odrl:payAmount must be an xsd:decimal." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: rightOperand of odrl:payAmount is not a decimal) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: rightOperand of odrl:payAmount is not a decimal) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: rightOperand of odrl:payAmount is not a decimal) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R73-invalid-percentage-operator.ttl (invalid)
+
+odrl:percentage does not allow the operator odrl:isAnyOf
 
 Expected errors: "Operator not allowed for odrl:percentage"
 
@@ -1028,11 +1873,24 @@ Expected errors: "Operator not allowed for odrl:percentage"
 | odrl-validator | "odrl:percentage must only be used with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:percentage) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:percentage) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:percentage) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:percentage) | 10 |
 
-## odrl-validator-test-suite/constraints/R75-invalid-product-with-lt.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R74-invalid-percentage-rightoperand.ttl (invalid)
 
-odrl:product only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:lt
+The rightOperand of odrl:percentage is "150"^^xsd:decimal, but it must be an xsd:decimal from 0 to 100
+
+Expected errors: "Wrong rightOperand for odrl:percentage"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "The rightOperand of odrl:percentage must be an xsd:decimal from 0 to 100." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Wrong rightOperand for odrl:percentage) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Wrong rightOperand for odrl:percentage) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Wrong rightOperand for odrl:percentage) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R75-invalid-product-operator.ttl (invalid)
+
+odrl:product does not allow the operator odrl:lt
 
 Expected errors: "Operator not allowed for odrl:product"
 
@@ -1041,11 +1899,24 @@ Expected errors: "Operator not allowed for odrl:product"
 | odrl-validator | "odrl:product must only be used with odrl:eq, odrl:neq, odrl:isA, odrl:isAnyOf or odrl:isNoneOf." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:product) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:product) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:product) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:product) | 10 |
 
-## odrl-validator-test-suite/constraints/R77-invalid-purpose-with-gt.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R76-warning-product-rightoperand.ttl (valid)
 
-odrl:purpose only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:gt
+The rightOperand of odrl:product is 42, which is not the expected type. This only gives a warning, so the policy is valid
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R77-invalid-purpose-operator.ttl (invalid)
+
+odrl:purpose does not allow the operator odrl:gt
 
 Expected errors: "Operator not allowed for odrl:purpose"
 
@@ -1054,11 +1925,24 @@ Expected errors: "Operator not allowed for odrl:purpose"
 | odrl-validator | "odrl:purpose must only be used with odrl:eq, odrl:neq, odrl:isA, odrl:isAnyOf or odrl:isNoneOf." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:purpose) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:purpose) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:purpose) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:purpose) | 10 |
 
-## odrl-validator-test-suite/constraints/R79-invalid-recipient-with-gteq.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R78-warning-purpose-rightoperand.ttl (valid)
 
-odrl:recipient only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:gteq
+The rightOperand of odrl:purpose is true, which is not the expected type. This only gives a warning, so the policy is valid
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R79-invalid-recipient-operator.ttl (invalid)
+
+odrl:recipient does not allow the operator odrl:gteq
 
 Expected errors: "Operator not allowed for odrl:recipient"
 
@@ -1067,11 +1951,24 @@ Expected errors: "Operator not allowed for odrl:recipient"
 | odrl-validator | "odrl:recipient must only be used with odrl:eq, odrl:neq, odrl:isA, odrl:isAnyOf or odrl:isNoneOf." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:recipient) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:recipient) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:recipient) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:recipient) | 10 |
 
-## odrl-validator-test-suite/constraints/R81-invalid-relativeposition-with-isa.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R80-warning-recipient-rightoperand.ttl (valid)
 
-odrl:relativePosition only allows comparison operators, and here it is odrl:isA
+The rightOperand of odrl:recipient is 7, which is not the expected type. This only gives a warning, so the policy is valid
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R81-invalid-relativeposition-operator.ttl (invalid)
+
+odrl:relativePosition does not allow the operator odrl:isA
 
 Expected errors: "Operator not allowed for odrl:relativePosition"
 
@@ -1080,11 +1977,11 @@ Expected errors: "Operator not allowed for odrl:relativePosition"
 | odrl-validator | "odrl:relativePosition must only be used with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:relativePosition) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:relativePosition) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:relativePosition) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:relativePosition) | 10 |
 
-## odrl-validator-test-suite/constraints/R82-invalid-relativespatialposition-with-isnoneof.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R82-invalid-relativespatialposition-operator.ttl (invalid)
 
-odrl:relativeSpatialPosition only allows comparison operators, and here it is odrl:isNoneOf
+odrl:relativeSpatialPosition does not allow the operator odrl:isNoneOf
 
 Expected errors: "Operator not allowed for odrl:relativeSpatialPosition"
 
@@ -1093,11 +1990,11 @@ Expected errors: "Operator not allowed for odrl:relativeSpatialPosition"
 | odrl-validator | "odrl:relativeSpatialPosition must only be used with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:relativeSpatialPosition) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:relativeSpatialPosition) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:relativeSpatialPosition) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:relativeSpatialPosition) | 10 |
 
-## odrl-validator-test-suite/constraints/R83-invalid-relativetemporalposition-with-ispartof.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R83-invalid-relativetemporalposition-operator.ttl (invalid)
 
-odrl:relativeTemporalPosition only allows comparison operators, and here it is odrl:isPartOf
+odrl:relativeTemporalPosition does not allow the operator odrl:isPartOf
 
 Expected errors: "Operator not allowed for odrl:relativeTemporalPosition"
 
@@ -1106,11 +2003,11 @@ Expected errors: "Operator not allowed for odrl:relativeTemporalPosition"
 | odrl-validator | "odrl:relativeTemporalPosition must only be used with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:relativeTemporalPosition) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:relativeTemporalPosition) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:relativeTemporalPosition) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:relativeTemporalPosition) | 10 |
 
-## odrl-validator-test-suite/constraints/R84-invalid-relativesize-with-haspart.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R84-invalid-relativesize-operator.ttl (invalid)
 
-odrl:relativeSize only allows comparison operators, and here it is odrl:hasPart
+odrl:relativeSize does not allow the operator odrl:hasPart
 
 Expected errors: "Operator not allowed for odrl:relativeSize"
 
@@ -1119,11 +2016,11 @@ Expected errors: "Operator not allowed for odrl:relativeSize"
 | odrl-validator | "odrl:relativeSize must only be used with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:relativeSize) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:relativeSize) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:relativeSize) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:relativeSize) | 10 |
 
-## odrl-validator-test-suite/constraints/R85-invalid-resolution-with-isallof.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R85-invalid-resolution-operator.ttl (invalid)
 
-odrl:resolution only allows comparison operators, and here it is odrl:isAllOf
+odrl:resolution does not allow the operator odrl:isAllOf
 
 Expected errors: "Operator not allowed for odrl:resolution"
 
@@ -1132,11 +2029,50 @@ Expected errors: "Operator not allowed for odrl:resolution"
 | odrl-validator | "odrl:resolution must only be used with comparison operators odrl:eq, odrl:gt, odrl:gteq, odrl:lt, odrl:lteq or odrl:neq." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:resolution) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:resolution) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:resolution) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:resolution) | 10 |
 
-## odrl-validator-test-suite/constraints/R89-invalid-systemdevice-with-ispartof.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R86-invalid-spatial-operator.ttl (invalid)
 
-odrl:systemDevice only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:isPartOf
+odrl:spatial does not allow the operator odrl:gt
+
+Expected errors: "Operator not allowed for odrl:spatial"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "odrl:spatial must only be used with odrl:eq, odrl:neq, odrl:isAnyOf or odrl:isNoneOf." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:spatial) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:spatial) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:spatial) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R87-invalid-spatial-rightoperand.ttl (invalid)
+
+The rightOperand of odrl:spatial is "Spain", but it must be an IRI or a list of IRIs
+
+Expected errors: "rightOperand of odrl:spatial is not an IRI"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "The rightOperand of odrl:spatial must be an IRI or a list of IRIs." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: rightOperand of odrl:spatial is not an IRI) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: rightOperand of odrl:spatial is not an IRI) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: rightOperand of odrl:spatial is not an IRI) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R88-invalid-spatialcoordinates-operator.ttl (invalid)
+
+odrl:spatialCoordinates does not allow the operator odrl:isA
+
+Expected errors: "Operator not allowed for odrl:spatialCoordinates"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "odrl:spatialCoordinates must only be used with odrl:eq or odrl:neq." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:spatialCoordinates) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:spatialCoordinates) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:spatialCoordinates) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R89-invalid-systemdevice-operator.ttl (invalid)
+
+odrl:systemDevice does not allow the operator odrl:isPartOf
 
 Expected errors: "Operator not allowed for odrl:systemDevice"
 
@@ -1145,11 +2081,50 @@ Expected errors: "Operator not allowed for odrl:systemDevice"
 | odrl-validator | "odrl:systemDevice must only be used with odrl:eq, odrl:neq, odrl:isAnyOf or odrl:isNoneOf." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:systemDevice) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:systemDevice) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:systemDevice) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:systemDevice) | 10 |
 
-## odrl-validator-test-suite/constraints/R93-invalid-unitofcount-with-isanyof.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R90-warning-systemdevice-rightoperand.ttl (valid)
 
-odrl:unitOfCount only allows eq and neq, and here it is odrl:isAnyOf
+The rightOperand of odrl:systemDevice is 3, which is not the expected type. This only gives a warning, so the policy is valid
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R91-invalid-timeinterval-operator.ttl (invalid)
+
+odrl:timeInterval does not allow the operator odrl:lt
+
+Expected errors: "Operator not allowed for odrl:timeInterval"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "odrl:timeInterval must only be used with odrl:eq." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:timeInterval) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:timeInterval) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:timeInterval) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R92-invalid-timeinterval-rightoperand.ttl (invalid)
+
+The rightOperand of odrl:timeInterval is "2026-12-31T00:00:00"^^xsd:dateTime, but it must be an xsd:duration
+
+Expected errors: "rightOperand of odrl:timeInterval is not a duration"
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | "The rightOperand of odrl:timeInterval must be an xsd:duration." | 1 of 1 | 0 |
+| odrlapi | – | 0 of 1 (missing: rightOperand of odrl:timeInterval is not a duration) | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: rightOperand of odrl:timeInterval is not a duration) | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: rightOperand of odrl:timeInterval is not a duration) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R93-invalid-unitofcount-operator.ttl (invalid)
+
+odrl:unitOfCount does not allow the operator odrl:isAnyOf
 
 Expected errors: "Operator not allowed for odrl:unitOfCount"
 
@@ -1158,11 +2133,24 @@ Expected errors: "Operator not allowed for odrl:unitOfCount"
 | odrl-validator | "odrl:unitOfCount must only be used with odrl:eq or odrl:neq." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:unitOfCount) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:unitOfCount) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:unitOfCount) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:unitOfCount) | 10 |
 
-## odrl-validator-test-suite/constraints/R95-invalid-version-with-lt.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R94-warning-unitofcount-rightoperand.ttl (valid)
 
-odrl:version only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:lt
+The rightOperand of odrl:unitOfCount is <http://example.com/units/user>, which is not the expected type. This only gives a warning, so the policy is valid
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R95-invalid-version-operator.ttl (invalid)
+
+odrl:version does not allow the operator odrl:lt
 
 Expected errors: "Operator not allowed for odrl:version"
 
@@ -1171,11 +2159,24 @@ Expected errors: "Operator not allowed for odrl:version"
 | odrl-validator | "odrl:version must only be used with odrl:eq, odrl:neq, odrl:isAnyOf or odrl:isNoneOf." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:version) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:version) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:version) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:version) | 10 |
 
-## odrl-validator-test-suite/constraints/R97-invalid-virtuallocation-with-haspart.ttl (invalid)
+## odrl-validator-test-suite/constraints-compatibility/R96-warning-version-rightoperand.ttl (valid)
 
-odrl:virtualLocation only allows eq, neq, isAnyOf and isNoneOf, and here it is odrl:hasPart
+The rightOperand of odrl:version is 2.0, which is not the expected type. This only gives a warning, so the policy is valid
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R97-invalid-virtuallocation-operator.ttl (invalid)
+
+odrl:virtualLocation does not allow the operator odrl:hasPart
 
 Expected errors: "Operator not allowed for odrl:virtualLocation"
 
@@ -1184,7 +2185,150 @@ Expected errors: "Operator not allowed for odrl:virtualLocation"
 | odrl-validator | "odrl:virtualLocation must only be used with odrl:eq, odrl:neq, odrl:isAnyOf or odrl:isNoneOf." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Operator not allowed for odrl:virtualLocation) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Operator not allowed for odrl:virtualLocation) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Operator not allowed for odrl:virtualLocation) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Operator not allowed for odrl:virtualLocation) | 10 |
+
+## odrl-validator-test-suite/constraints-compatibility/R98-warning-virtuallocation-rightoperand.ttl (valid)
+
+The rightOperand of odrl:virtualLocation is <http://example.com/web>, which is not the expected type. This only gives a warning, so the policy is valid
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+
+## odrl-validator-test-suite/normalization/N1-valid-properties-outside-the-rules.ttl (valid)
+
+The assignee, assigner and target are given from outside the rule (assigneeOf, assignerOf, hasPolicy). After N1 the permission has them, so it has a target
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI target" + "Policy must have exactly one IRI uid" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :bob->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:target" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 13 |
+
+## odrl-validator-test-suite/normalization/N2-valid-untyped-rules.ttl (valid)
+
+The permission and the duty have no rdf:type. N2 adds odrl:Permission and odrl:Duty from the property that links them to the policy
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." | – | 8 |
+
+## odrl-validator-test-suite/normalization/N3-valid-inherited-rules.ttl (valid)
+
+The Offer inherits the prohibition of its parent policy. After N3 the prohibition is part of the Offer and has an assigner
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Offer rule must identify an assigner" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:assignee" + "Less than 1 values on :proh1->odrl:constraint" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:assignee" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy0->dc1:description" + "Less than 1 values on :policy0->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 14 |
+
+## odrl-validator-test-suite/normalization/N4-valid-compact-policy.ttl (valid)
+
+The assigner, assignee and target are in the Agreement, not in the rules. After N4 every rule has them, so R10 is met
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :bob->odrl:uid" + "Less than 1 values on :alice->odrl:uid" | – | 3 |
+
+## odrl-validator-test-suite/normalization/N5-valid-compound-rule.ttl (valid)
+
+One permission with two assignees and two actions. After N5 there are four permissions with one assignee and one action each
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :bob->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 11 |
+
+## odrl-validator-test-suite/normalization/N6-conflict-included-action.ttl (valid)
+
+odrl:print is included in odrl:use. After N6 the prohibition of use is also a prohibition of print, so it conflicts with the permission to print
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:constraint" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 12 |
+
+## odrl-validator-test-suite/normalization/N7-conflict-implied-action.ttl (valid)
+
+odrl:move implies odrl:delete (declared in the file). After N7 the permission to move is also a permission to delete, so it conflicts with the prohibition to delete
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:constraint" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 12 |
+
+## odrl-validator-test-suite/normalization/N8-conflict-asset-in-collection.ttl (valid)
+
+:file1 is part of the AssetCollection :reports. After N8 the prohibition on :reports is also on :file1, so it conflicts with the permission on :file1
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | "Permissions must have at least one target" | – | 1 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:constraint" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 12 |
+
+## odrl-validator-test-suite/normalization/N9-conflict-party-in-collection.ttl (valid)
+
+:alice is part of the PartyCollection :employees. After N9 the prohibition for :employees is also for :alice, so it conflicts with the permission for :alice
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:constraint" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 12 |
+
+## odrl-validator-test-suite/normalization/N10-no-conflict-replaced-policy.ttl (valid)
+
+:policy1 has a conflict, but it is replaced by :policy2. After N10 only :policy2 counts, and it has no conflict
+
+Expected errors: none
+
+| Validator | Messages | Expected errors found | Other errors |
+|---|---|---|---|
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:constraint" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm2->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "Less than 1 values on :perm2->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy2->dc1:description" + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy2->dc1:creator" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 16 |
 
 ## odrl-validator-test-suite/profiles/R13-invalid-action-not-in-profile.ttl (invalid)
 
@@ -1197,7 +2341,7 @@ Expected errors: "Unknown action"
 | odrl-validator | "Action is neither part of the ODRL Vocabulary nor typed as odrl:Action in a profile." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Unknown action) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Unknown action) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Unknown action) | 9 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Unknown action) | 9 |
 
 ## odrl-validator-test-suite/profiles/R32-invalid-tosl-action-without-profile.ttl (invalid)
 
@@ -1210,7 +2354,7 @@ Expected errors: "Unknown action"
 | odrl-validator | "Action is neither part of the ODRL Vocabulary nor typed as odrl:Action in a profile." + "An action outside the ODRL vocabulary requires a declared odrl:profile." | 1 of 1 | 0 |
 | odrlapi | "Undefined action while the policy does not use a profile." | 1 of 1 | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Unknown action) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :agreement->odrl:uid" | 0 of 1 (missing: Unknown action) | 10 |
+| agentodrl-shacl | "Less than 1 values on :agreement->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Unknown action) | 10 |
 
 ## odrl-validator-test-suite/profiles/R33-invalid-dpv-leftoperand-without-profile.ttl (invalid)
 
@@ -1223,7 +2367,7 @@ Expected errors: "Unknown leftOperand"
 | odrl-validator | "The constraint leftOperand should be part of the ODRL vocabulary or typed as odrl:LeftOperand in a profile." + "A constraint term (leftOperand/operator) outside the ODRL vocabulary requires a declared odrl:profile." | 1 of 1 | 0 |
 | odrlapi | "Undefined left operand while the policy does not use a profile." | 1 of 1 | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Unknown leftOperand) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Unknown leftOperand) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Unknown leftOperand) | 10 |
 
 ## odrl-validator-test-suite/profiles/R33-valid-tosl-leftoperand-with-profile.ttl (valid)
 
@@ -1236,7 +2380,7 @@ Expected errors: none
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | – | 9 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 9 |
 
 ## odrl-validator-test-suite/profiles/R41-invalid-leftoperand-not-in-profile.ttl (invalid)
 
@@ -1247,9 +2391,9 @@ Expected errors: "Unknown leftOperand"
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
 | odrl-validator | "The constraint leftOperand should be part of the ODRL vocabulary or typed as odrl:LeftOperand in a profile." + "A constraint term (leftOperand/operator) outside the ODRL vocabulary requires a declared odrl:profile." | 1 of 1 | 0 |
-| odrlapi | – | 0 of 1 (missing: Unknown leftOperand) | 0 |
+| odrlapi | "Undefined left operand while the policy does not use a profile." | 1 of 1 | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Unknown leftOperand) | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | 0 of 1 (missing: Unknown leftOperand) | 10 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | 0 of 1 (missing: Unknown leftOperand) | 10 |
 
 ## odrl-validator-test-suite/conflicts/I1-conflict-duty-and-prohibition.ttl (valid)
 
@@ -1262,7 +2406,7 @@ Expected errors: none
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | – | 12 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:constraint" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 12 |
 
 ## odrl-validator-test-suite/conflicts/I2-conflict-permission-and-prohibition.ttl (valid)
 
@@ -1275,7 +2419,7 @@ Expected errors: none
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | – | 12 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:constraint" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 12 |
 
 ## odrl-validator-test-suite/conflicts/I2-no-conflict-different-assignee.ttl (valid)
 
@@ -1288,7 +2432,7 @@ Expected errors: none
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
-| agentodrl-shacl | "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "Less than 1 values on :bob->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :file1->odrl:uid" | – | 13 |
+| agentodrl-shacl | "Less than 1 values on :file1->odrl:uid" + "Less than 1 values on :proh1->odrl:assigner" + "Less than 1 values on :proh1->odrl:constraint" + "Less than 1 values on :bob->odrl:uid" + "Less than 1 values on :alice->odrl:uid" + "Less than 1 values on :perm1->odrl:assigner" + "Less than 1 values on :perm1->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on :policy1->dc1:description" + "Less than 1 values on :policy1->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 13 |
 
 ## odrl-validator-test-suite/conflicts/I3-conflict-purpose-with-two-values.ttl (valid)
 
@@ -1391,7 +2535,7 @@ Expected errors: "Offer rule without assigner"
 |---|---|---|---|
 | odrl-validator | "An Offer rule must have one assigner." | 1 of 1 | 0 |
 | odrlapi | "Rule in offer without assigner" | 1 of 1 | 0 |
-| odrl-multi-agent-shacl | "Every Offer rule must identify an assigner" + "Policy must have exactly one IRI uid" | 1 of 1 | 1 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Offer rule must identify an assigner" | 1 of 1 | 1 |
 | agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assignee" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" | 1 of 1 | 2 |
 
 ## odrlapi-samples/sample007.ttl (valid)
@@ -1417,7 +2561,7 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
 | agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assignee" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" | – | 3 |
 
 ## odrlapi-samples/sample009.ttl (valid)
@@ -1430,7 +2574,7 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
 | agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assigner ex:Bob ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assignee" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assigner ex:Bob ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" | – | 2 |
 
 ## odrlapi-samples/sample010.ttl (valid)
@@ -1443,7 +2587,7 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
 | agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assignee [ rdf:type rdfs:Resource ] ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assignee [ rdf:type rdfs:Resource ] ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" | – | 2 |
 
 ## odrlapi-samples/sample011.ttl (invalid)
@@ -1456,7 +2600,7 @@ Expected errors: "Agreement rule without assigner"
 |---|---|---|---|
 | odrl-validator | "An Agreement rule must have one assigner." | 1 of 1 | 0 |
 | odrlapi | "Agreements must have an assigner and an assignee" + "Agreement must have an assigner and an assignee, either directly or on its rules" | 1 of 1 | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | 1 of 1 | 1 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | 1 of 1 | 1 |
 | agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assignee ex:Alice ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assignee ex:Alice ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" | 1 of 1 | 1 |
 
 ## odrlapi-samples/sample012.ttl (valid)
@@ -1469,8 +2613,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assignee [ rdf:type rdfs:Resource ] ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assignee [ rdf:type rdfs:Resource ] ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" + "Less than 1 values on <http://odrlapi.appspot.com/samples/party000>->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on <http://odrlapi.appspot.com/samples/party000>->odrl:uid" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assignee [ rdf:type rdfs:Resource ] ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assignee [ rdf:type rdfs:Resource ] ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" | – | 3 |
 
 ## odrlapi-samples/sample013.ttl (valid)
 
@@ -1482,8 +2626,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assigner ex:Alice ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assignee" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assigner ex:Alice ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" + "Less than 1 values on <http://odrlapi.appspot.com/samples/party000>->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on <http://odrlapi.appspot.com/samples/party000>->odrl:uid" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assigner ex:Alice ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assignee" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assigner ex:Alice ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" | – | 3 |
 
 ## odrlapi-samples/sample014.ttl (invalid)
 
@@ -1495,7 +2639,7 @@ Expected errors: "Agreement rule without assignee"
 |---|---|---|---|
 | odrl-validator | "An Agreement rule must have one assignee." | 1 of 1 | 0 |
 | odrlapi | "Agreements must have an assigner and an assignee" + "Agreement must have an assigner and an assignee, either directly or on its rules" | 1 of 1 | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | 1 of 1 | 1 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | 1 of 1 | 1 |
 | agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assigner ex:Bob ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assignee" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assigner ex:Bob ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" | 1 of 1 | 1 |
 
 ## odrlapi-samples/sample015.ttl (valid)
@@ -1522,7 +2666,7 @@ Expected errors: none
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
-| agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assignee" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" + "Less than 1 values on [ odrl:action odrl:modify ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:modify ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:assignee" + "Less than 1 values on [ odrl:action odrl:modify ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample016>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample016>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 12 |
+| agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:modify ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:modify ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:assignee" + "Less than 1 values on [ odrl:action odrl:modify ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:constraint" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assignee" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample016>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample016>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 12 |
 
 ## odrlapi-samples/sample017.ttl (valid)
 
@@ -1547,7 +2691,7 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Offer rule must identify an assigner" + "Policy must have exactly one IRI uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Offer rule must identify an assigner" | – | 2 |
 | agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assignee" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" | – | 3 |
 
 ## odrlapi-samples/sample019.ttl (invalid)
@@ -1560,8 +2704,8 @@ Expected errors: "Agreement rule without assignee"
 |---|---|---|---|
 | odrl-validator | "An Agreement rule must have one assignee." | 1 of 1 | 0 |
 | odrlapi | "Agreements must have an assigner and an assignee" + "Agreement must have an assigner and an assignee, either directly or on its rules" | 1 of 1 | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | 1 of 1 | 1 |
-| agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assignee [ rdf:type rdfs:Resource ] ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assignee [ rdf:type rdfs:Resource ] ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" + "Less than 1 values on [ odrl:action odrl:modify ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:modify ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:assignee" + "Less than 1 values on [ odrl:action odrl:modify ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:constraint" | 1 of 1 | 4 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | 1 of 1 | 1 |
+| agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:modify ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:modify ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:assignee" + "Less than 1 values on [ odrl:action odrl:modify ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:constraint" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assignee [ rdf:type rdfs:Resource ] ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:reproduce ; odrl:assignee [ rdf:type rdfs:Resource ] ; odrl:target <http://example.com/asset:9898> ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" | 1 of 1 | 4 |
 
 ## odrlapi-samples/sample020.ttl (invalid)
 
@@ -1636,9 +2780,9 @@ Expected errors: "leftOperand is a literal", "Logical constraint operands are no
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "The constraint leftOperand should be part of the ODRL vocabulary or typed as odrl:LeftOperand in a profile." + "A LogicalConstraint must contain one of odrl:and, odrl:or, odrl:xone, or odrl:andSequence." + "Value does not have shape <http://example.com/RdfListNodeShape>" | 2 of 2 | 0 |
+| odrl-validator | "The constraint leftOperand should be part of the ODRL vocabulary or typed as odrl:LeftOperand in a profile." + "A LogicalConstraint must contain one of odrl:and, odrl:or, odrl:xone, or odrl:andSequence." + "Value does not have shape <http://example.com/RdfListNodeShape>" + "An action with refinement must have a valid refinement." | 2 of 2 | 1 |
 | odrlapi | – | 0 of 2 (missing: leftOperand is a literal, Logical constraint operands are not a list) | 0 |
-| odrl-multi-agent-shacl | "Constraint needs one IRI leftOperand" + "Policy must have exactly one IRI uid" | 1 of 2 (missing: Logical constraint operands are not a list) | 1 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Constraint needs one IRI leftOperand" | 1 of 2 (missing: Logical constraint operands are not a list) | 1 |
 | agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." | 0 of 2 (missing: leftOperand is a literal, Logical constraint operands are not a list) | 1 |
 
 ## odrlapi-samples/sample025.ttl (invalid)
@@ -1675,7 +2819,7 @@ Expected errors: "Constraint without leftOperand"
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "A Constraint must have one odrl:leftOperand." | 1 of 1 | 0 |
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A Constraint must have one odrl:leftOperand." | 1 of 1 | 0 |
 | odrlapi | "Constraints must have exactly one leftoperand." | 1 of 1 | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Constraint without leftOperand) | 1 |
 | agentodrl-shacl | – | 0 of 1 (missing: Constraint without leftOperand) | 0 |
@@ -1688,9 +2832,9 @@ Expected errors: "Constraint without leftOperand"
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "A Constraint must have one odrl:leftOperand." | 1 of 1 | 0 |
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A Constraint must have one odrl:leftOperand." | 1 of 1 | 0 |
 | odrlapi | "Constraints must have exactly one leftoperand." | 1 of 1 | 0 |
-| odrl-multi-agent-shacl | "Constraint needs one IRI leftOperand" + "Policy must have exactly one IRI uid" | 1 of 1 | 1 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Constraint needs one IRI leftOperand" | 1 of 1 | 1 |
 | agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." | 1 of 1 | 1 |
 
 ## odrlapi-samples/sample029.ttl (invalid)
@@ -1701,9 +2845,9 @@ Expected errors: "Constraint with two leftOperands", "Unknown leftOperand", "Wro
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "The constraint leftOperand should be part of the ODRL vocabulary or typed as odrl:LeftOperand in a profile." + "A Constraint must have one odrl:leftOperand." + "The rightOperand of odrl:dateTime must be an xsd:date or xsd:dateTime." | 3 of 3 | 0 |
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "The constraint leftOperand should be part of the ODRL vocabulary or typed as odrl:LeftOperand in a profile." + "A Constraint must have one odrl:leftOperand." + "The rightOperand of odrl:dateTime must be an xsd:date or xsd:dateTime." | 3 of 3 | 0 |
 | odrlapi | "Constraints must have exactly one leftoperand." | 1 of 3 (missing: Unknown leftOperand, Wrong rightOperand datatype for odrl:dateTime) | 0 |
-| odrl-multi-agent-shacl | "Constraint needs one IRI leftOperand" + "Policy must have exactly one IRI uid" | 1 of 3 (missing: Unknown leftOperand, Wrong rightOperand datatype for odrl:dateTime) | 1 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Constraint needs one IRI leftOperand" | 1 of 3 (missing: Unknown leftOperand, Wrong rightOperand datatype for odrl:dateTime) | 1 |
 | agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." | 0 of 3 (missing: Constraint with two leftOperands, Unknown leftOperand, Wrong rightOperand datatype for odrl:dateTime) | 1 |
 
 ## odrlapi-samples/sample030.ttl (invalid)
@@ -1714,9 +2858,9 @@ Expected errors: "Constraint without operator", "Wrong rightOperand datatype for
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "A Constraint must have one odrl:operator." + "The rightOperand of odrl:dateTime must be an xsd:date or xsd:dateTime." | 2 of 2 | 0 |
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A Constraint must have one odrl:operator." + "The rightOperand of odrl:dateTime must be an xsd:date or xsd:dateTime." | 2 of 2 | 0 |
 | odrlapi | "Constraints must have exactly one operator." | 1 of 2 (missing: Wrong rightOperand datatype for odrl:dateTime) | 0 |
-| odrl-multi-agent-shacl | "Constraint needs one IRI operator" + "Policy must have exactly one IRI uid" | 1 of 2 (missing: Wrong rightOperand datatype for odrl:dateTime) | 1 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Constraint needs one IRI operator" | 1 of 2 (missing: Wrong rightOperand datatype for odrl:dateTime) | 1 |
 | agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." | 1 of 2 (missing: Wrong rightOperand datatype for odrl:dateTime) | 1 |
 
 ## odrlapi-samples/sample031.ttl (invalid)
@@ -1779,7 +2923,7 @@ Expected errors: "Action is a literal"
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "Action should be a supported action or a blank node with rdf:value and odrl:refinement." + "Action is neither part of the ODRL Vocabulary nor typed as odrl:Action in a profile." | 1 of 1 | 0 |
+| odrl-validator | "Action should be a supported action or a blank node with rdf:value and odrl:refinement." + "Action is neither part of the ODRL Vocabulary nor typed as odrl:Action in a profile." + "An action refinement must have one rdf:value." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: Action is a literal) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Action is a literal) | 1 |
 | agentodrl-shacl | "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample034>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample034>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." | 0 of 1 (missing: Action is a literal) | 7 |
@@ -1883,7 +3027,7 @@ Expected errors: "Constraint without rightOperand"
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "A Constraint must have one of odrl:rightOperand or odrl:rightOperandReference (neither both nor none)." | 1 of 1 | 0 |
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A Constraint must have one of odrl:rightOperand or odrl:rightOperandReference (neither both nor none)." | 1 of 1 | 0 |
 | odrlapi | "Constraints must have exactly one leftoperand, operator and rightoperand (or rightoperandreference) and rightoperandrefrence must be a uri" | 1 of 1 | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Constraint without rightOperand) | 1 |
 | agentodrl-shacl | – | 0 of 1 (missing: Constraint without rightOperand) | 0 |
@@ -1909,7 +3053,7 @@ Expected errors: "rightOperandReference is a literal"
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "A Constraint must declare exactly one odrl:rightOperandReference, given as an IRI or a list of IRIs." | 1 of 1 | 0 |
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A Constraint must declare exactly one odrl:rightOperandReference, given as an IRI or a list of IRIs." | 1 of 1 | 0 |
 | odrlapi | "Constraints must have exactly one leftoperand, operator and rightoperand (or rightoperandreference) and rightoperandrefrence must be a uri" | 1 of 1 | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: rightOperandReference is a literal) | 1 |
 | agentodrl-shacl | – | 0 of 1 (missing: rightOperandReference is a literal) | 0 |
@@ -1924,7 +3068,7 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
 | agentodrl-shacl | "The 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample045>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample045>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." | – | 6 |
 
 ## odrlapi-samples/sample046.ttl (valid)
@@ -1938,7 +3082,7 @@ Expected errors: none
 | odrl-validator | – | – | 0 |
 | odrlapi | "Permissions must have at least one target" | – | 1 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
-| agentodrl-shacl | "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyB>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyD>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyE>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyA>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyF>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyC>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyB>->dc1:creator" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyD>->dc1:creator" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyE>->dc1:creator" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyA>->dc1:creator" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyF>->dc1:creator" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyC>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." | – | 17 |
+| agentodrl-shacl | "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyA>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyC>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyE>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyD>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyF>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyB>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyA>->dc1:creator" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyC>->dc1:creator" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyE>->dc1:creator" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyD>->dc1:creator" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyF>->dc1:creator" + "Less than 1 values on <http://odrlapi.appspot.com/samples/policyB>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." | – | 17 |
 
 ## odrlapi-samples/sample047.ttl (invalid)
 
@@ -1951,7 +3095,7 @@ Expected errors: "Circular inheritance"
 | odrl-validator | "Normalization step failed. Error: V24. No policy can inherit directly or indirectly from itself" | 1 of 1 | 0 |
 | odrlapi | "Policy inheritance graph cannot be cyclic!" | 1 of 1 | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 1 (missing: Circular inheritance) | 1 |
-| agentodrl-shacl | "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample047>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample047b>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample047>->dc1:creator" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample047b>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." | 0 of 1 (missing: Circular inheritance) | 9 |
+| agentodrl-shacl | "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample047b>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample047>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample047b>->dc1:creator" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample047>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." | 0 of 1 (missing: Circular inheritance) | 9 |
 
 ## odrlapi-samples/sample048.ttl (invalid)
 
@@ -2026,10 +3170,10 @@ Expected errors: "Constraint without leftOperand, operator and rightOperand", "l
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "The constraint leftOperand should be part of the ODRL vocabulary or typed as odrl:LeftOperand in a profile." | 1 of 2 (missing: Constraint without leftOperand, operator and rightOperand) | 0 |
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "The constraint leftOperand should be part of the ODRL vocabulary or typed as odrl:LeftOperand in a profile." | 1 of 2 (missing: Constraint without leftOperand, operator and rightOperand) | 1 |
 | odrlapi | – | 0 of 2 (missing: Constraint without leftOperand, operator and rightOperand, leftOperand is a literal) | 0 |
-| odrl-multi-agent-shacl | "Constraint needs one IRI leftOperand" + "Policy must have exactly one IRI uid" | 1 of 2 (missing: Constraint without leftOperand, operator and rightOperand) | 1 |
-| agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample053>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample053>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." | 0 of 2 (missing: Constraint without leftOperand, operator and rightOperand, leftOperand is a literal) | 7 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Constraint needs one IRI leftOperand" | 1 of 2 (missing: Constraint without leftOperand, operator and rightOperand) | 1 |
+| agentodrl-shacl | "The 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample053>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample053>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." + "At least one of 'odrl:permission', 'odrl:prohibition', or 'odrl:obligation' is required for this Policy." + "The Constraint's 'odrl:uid' property is missing or not an IRI." | 0 of 2 (missing: Constraint without leftOperand, operator and rightOperand, leftOperand is a literal) | 7 |
 
 ## odrlapi-samples/sample054.ttl (invalid)
 
@@ -2041,7 +3185,7 @@ Expected errors: "Logical constraint operand is not a Constraint", "leftOperand 
 |---|---|---|---|
 | odrl-validator | "The constraint leftOperand should be part of the ODRL vocabulary or typed as odrl:LeftOperand in a profile." + "A LogicalConstraint must contain one of odrl:and, odrl:or, odrl:xone, or odrl:andSequence." + "Each value in a logical constraint must be a Constraint." + "A Constraint must have one odrl:leftOperand." + "A Constraint must have one odrl:operator." + "A Constraint must have one of odrl:rightOperand or odrl:rightOperandReference (neither both nor none)." | 2 of 2 | 3 |
 | odrlapi | "All of the operand values must be unique Constraint instances." | 1 of 2 (missing: leftOperand is a literal) | 0 |
-| odrl-multi-agent-shacl | "Constraint needs one IRI leftOperand" + "Policy must have exactly one IRI uid" | 1 of 2 (missing: Logical constraint operand is not a Constraint) | 1 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Constraint needs one IRI leftOperand" | 1 of 2 (missing: Logical constraint operand is not a Constraint) | 1 |
 | agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." | 0 of 2 (missing: Logical constraint operand is not a Constraint, leftOperand is a literal) | 1 |
 
 ## odrlapi-samples/sample055.ttl (invalid)
@@ -2249,7 +3393,7 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
 | agentodrl-shacl | – | – | 0 |
 
 ## odrlapi-samples/sample069.ttl (invalid)
@@ -2260,9 +3404,9 @@ Expected errors: "Constraint without rightOperand"
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "A Constraint must have one of odrl:rightOperand or odrl:rightOperandReference (neither both nor none)." | 1 of 1 | 0 |
+| odrl-validator | "A Constraint must have one of odrl:rightOperand or odrl:rightOperandReference (neither both nor none)." + "An action with refinement must have a valid refinement." | 1 of 1 | 1 |
 | odrlapi | "Constraints must have exactly one leftoperand, operator and rightoperand (or rightoperandreference) and rightoperandrefrence must be a uri" | 1 of 1 | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | 0 of 1 (missing: Constraint without rightOperand) | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | 0 of 1 (missing: Constraint without rightOperand) | 2 |
 | agentodrl-shacl | – | 0 of 1 (missing: Constraint without rightOperand) | 0 |
 
 ## odrlapi-samples/sample070.ttl (invalid)
@@ -2340,7 +3484,7 @@ Expected errors: "Remedy with consequence", "Unknown property in a rule", "Wrong
 |---|---|---|---|
 | odrl-validator | "A remedy must not have a consequence." + "A rule must be typed as odrl:Permission, odrl:Prohibition or odrl:Duty." + "The rightOperand of odrl:dateTime must be an xsd:date or xsd:dateTime." | 3 of 3 | 0 |
 | odrlapi | "A remedy must not refer to a Duty that includes a consequence Duty." | 1 of 3 (missing: Unknown property in a rule, Wrong rightOperand datatype for odrl:dateTime) | 0 |
-| odrl-multi-agent-shacl | "A prohibition remedy must not have a consequence" + "Policy must have exactly one IRI uid" | 1 of 3 (missing: Unknown property in a rule, Wrong rightOperand datatype for odrl:dateTime) | 1 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "A prohibition remedy must not have a consequence" | 1 of 3 (missing: Unknown property in a rule, Wrong rightOperand datatype for odrl:dateTime) | 1 |
 | agentodrl-shacl | – | 0 of 3 (missing: Remedy with consequence, Unknown property in a rule, Wrong rightOperand datatype for odrl:dateTime) | 0 |
 
 ## odrlapi-samples/sample074.ttl (invalid)
@@ -2390,7 +3534,7 @@ Expected errors: "rightOperand is a blank node without value", "Wrong rightOpera
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | "A Constraint must declare exactly one odrl:rightOperand, given as a literal, an IRI, an odrl:RightOperand instance, or a list of these." + "The rightOperand of odrl:dateTime must be an xsd:date or xsd:dateTime." | 2 of 2 | 0 |
+| odrl-validator | "Each constraint must conform to ODRL constraint or ODRL logical constraint." + "A Constraint must declare exactly one odrl:rightOperand, given as a literal, an IRI, an odrl:RightOperand instance, or a list of these." + "The rightOperand of odrl:dateTime must be an xsd:date or xsd:dateTime." | 2 of 2 | 0 |
 | odrlapi | – | 0 of 2 (missing: rightOperand is a blank node without value, Wrong rightOperand datatype for odrl:dateTime) | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | 0 of 2 (missing: rightOperand is a blank node without value, Wrong rightOperand datatype for odrl:dateTime) | 1 |
 | agentodrl-shacl | – | 0 of 2 (missing: rightOperand is a blank node without value, Wrong rightOperand datatype for odrl:dateTime) | 0 |
@@ -2419,7 +3563,7 @@ Expected errors: none
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
-| agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:use ; odrl:assignee ex:Bob ; odrl:target ex:PartA ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:use ; odrl:assignee ex:Bob ; odrl:target ex:PartA ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" + "Less than 1 values on [ odrl:action odrl:print ; odrl:assignee ex:Bob ; odrl:target ex:PartB ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:print ; odrl:assignee ex:Bob ; odrl:target ex:PartB ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample078>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample078>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+| agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:print ; odrl:assignee ex:Bob ; odrl:target ex:PartB ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:print ; odrl:assignee ex:Bob ; odrl:target ex:PartB ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:constraint" + "Less than 1 values on [ odrl:action odrl:use ; odrl:assignee ex:Bob ; odrl:target ex:PartA ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:use ; odrl:assignee ex:Bob ; odrl:target ex:PartA ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample078>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample078>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
 
 ## odrlapi-samples/sample079.ttl (valid)
 
@@ -2432,7 +3576,7 @@ Expected errors: none
 | odrl-validator | – | – | 0 |
 | odrlapi | "Undefined action while the policy does not use a profile." | – | 1 |
 | odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" | – | 1 |
-| agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:share ; odrl:assignee ex:Bob ; odrl:target ex:PartA ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:share ; odrl:assignee ex:Bob ; odrl:target ex:PartA ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" + "Less than 1 values on [ odrl:action odrl:move ; odrl:assignee ex:Bob ; odrl:target ex:PartB ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:move ; odrl:assignee ex:Bob ; odrl:target ex:PartB ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample079>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample079>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
+| agentodrl-shacl | "Less than 1 values on [ odrl:action odrl:move ; odrl:assignee ex:Bob ; odrl:target ex:PartB ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:move ; odrl:assignee ex:Bob ; odrl:target ex:PartB ; rdf:type odrl:Prohibition, rdfs:Resource ]->odrl:constraint" + "Less than 1 values on [ odrl:action odrl:share ; odrl:assignee ex:Bob ; odrl:target ex:PartA ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:assigner" + "Less than 1 values on [ odrl:action odrl:share ; odrl:assignee ex:Bob ; odrl:target ex:PartA ; rdf:type odrl:Permission, rdfs:Resource ]->odrl:constraint" + "The 'odrl:uid' property is missing or not an IRI." + "The 'odrl:profile' property is missing or not an IRI." + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample079>->dc1:description" + "Less than 1 values on <http://odrlapi.appspot.com/samples/sample079>->dc1:creator" + "The 'dc:issued' property must have exactly one value of datatype xsd:dateTime." + "The 'dc:title' property must have exactly one value of datatype xsd:string." | – | 10 |
 
 ## odrlapi-samples/sample080.ttl (valid)
 
@@ -2483,8 +3627,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | "Policies must be identified by an IRI." + "A rule must be typed as odrl:Permission, odrl:Prohibition or odrl:Duty." | – | 2 |
 | odrlapi | "Agreements must have an assigner and an assignee" + "Agreement must have an assigner and an assignee, either directly or on its rules" + "Permissions must have at least one target" | – | 3 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Duty must have at least one IRI action" + "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | – | 4 |
-| agentodrl-shacl | "Less than 1 values on :permission06->odrl:assigner" + "Less than 1 values on :permission04->odrl:assigner" + "Less than 1 values on :permission03->odrl:assigner" + "Less than 1 values on :permission07->odrl:assigner" + "Less than 1 values on :permission13->odrl:assigner" + "Less than 1 values on :permission11->odrl:assigner" + "Less than 1 values on :permission02->odrl:assigner" + "Less than 1 values on :permission01->odrl:assigner" + "Less than 1 values on :permission05->odrl:assigner" + "Less than 1 values on :permission12->odrl:assigner" + "Less than 1 values on :permission09->odrl:assigner" + "Less than 1 values on :permission08->odrl:assigner" + "Less than 1 values on :permission10->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "Less than 1 values on :permission03->odrl:constraint" + "Less than 1 values on :permission07->odrl:constraint" + "Less than 1 values on :permission13->odrl:constraint" + "Less than 1 values on :permission11->odrl:constraint" + "Less than 1 values on :permission02->odrl:constraint" + "Less than 1 values on :permission01->odrl:constraint" + "Less than 1 values on :permission12->odrl:constraint" + "Less than 1 values on :permission09->odrl:constraint" + "Less than 1 values on :permission10->odrl:constraint" + "Less than 1 values on :prohibition02->odrl:assigner" + "Less than 1 values on :prohibition01->odrl:assigner" + "Less than 1 values on :prohibition02->odrl:constraint" + "Less than 1 values on :prohibition01->odrl:constraint" + "Less than 1 values on :asset02->odrl:uid" + "Less than 1 values on :asset03->odrl:uid" + "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :asset01->odrl:uid" + "Less than 1 values on :advertising->odrl:uid" + "Less than 1 values on :modificationsInAgreement->odrl:uid" + "Less than 1 values on :apiNewAgreement->odrl:uid" | – | 37 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" + "Duty must have at least one IRI action" | – | 4 |
+| agentodrl-shacl | "Less than 1 values on :asset01->odrl:uid" + "Less than 1 values on :modificationsInAgreement->odrl:uid" + "Less than 1 values on :asset02->odrl:uid" + "Less than 1 values on :apiNewAgreement->odrl:uid" + "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :asset03->odrl:uid" + "Less than 1 values on :advertising->odrl:uid" + "Less than 1 values on :prohibition01->odrl:assigner" + "Less than 1 values on :prohibition02->odrl:assigner" + "Less than 1 values on :prohibition01->odrl:constraint" + "Less than 1 values on :prohibition02->odrl:constraint" + "Less than 1 values on :permission06->odrl:assigner" + "Less than 1 values on :permission08->odrl:assigner" + "Less than 1 values on :permission02->odrl:assigner" + "Less than 1 values on :permission03->odrl:assigner" + "Less than 1 values on :permission12->odrl:assigner" + "Less than 1 values on :permission11->odrl:assigner" + "Less than 1 values on :permission05->odrl:assigner" + "Less than 1 values on :permission01->odrl:assigner" + "Less than 1 values on :permission07->odrl:assigner" + "Less than 1 values on :permission10->odrl:assigner" + "Less than 1 values on :permission04->odrl:assigner" + "Less than 1 values on :permission09->odrl:assigner" + "Less than 1 values on :permission13->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :permission02->odrl:constraint" + "Less than 1 values on :permission03->odrl:constraint" + "Less than 1 values on :permission12->odrl:constraint" + "Less than 1 values on :permission11->odrl:constraint" + "Less than 1 values on :permission01->odrl:constraint" + "Less than 1 values on :permission07->odrl:constraint" + "Less than 1 values on :permission10->odrl:constraint" + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "Less than 1 values on :permission09->odrl:constraint" + "Less than 1 values on :permission13->odrl:constraint" | – | 37 |
 
 ## tosl/tosl-elsevier/elsevier_01_permission01.ttl (valid)
 
@@ -2496,8 +3640,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission01->odrl:assigner" + "Less than 1 values on :permission01->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission01->odrl:assigner" + "Less than 1 values on :permission01->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-elsevier/elsevier_02_permission02.ttl (valid)
 
@@ -2509,8 +3653,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | "A rule must be typed as odrl:Permission, odrl:Prohibition or odrl:Duty." | – | 1 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission02->odrl:assigner" + "Less than 1 values on :permission02->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :modificationsInAgreement->odrl:uid" + "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :apiNewAgreement->odrl:uid" | – | 6 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :apiNewAgreement->odrl:uid" + "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :modificationsInAgreement->odrl:uid" + "Less than 1 values on :permission02->odrl:assigner" + "Less than 1 values on :permission02->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 6 |
 
 ## tosl/tosl-elsevier/elsevier_03_permission03.ttl (valid)
 
@@ -2522,8 +3666,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | – | 3 |
-| agentodrl-shacl | "Less than 1 values on :permission03->odrl:assigner" + "Less than 1 values on :permission03->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 3 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission03->odrl:assigner" + "Less than 1 values on :permission03->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-elsevier/elsevier_04_permission04.ttl (valid)
 
@@ -2535,8 +3679,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission04->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "Less than 1 values on :agreement01->odrl:uid" | – | 6 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission04->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." | – | 6 |
 
 ## tosl/tosl-elsevier/elsevier_05_permission05.ttl (valid)
 
@@ -2548,8 +3692,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | "Agreements must have an assigner and an assignee" + "Agreement must have an assigner and an assignee, either directly or on its rules" + "Permissions must have at least one target" | – | 3 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission05->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission05->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 3 |
 
 ## tosl/tosl-elsevier/elsevier_06_permission06.ttl (valid)
 
@@ -2561,8 +3705,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission06->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission06->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 3 |
 
 ## tosl/tosl-elsevier/elsevier_07_permission07.ttl (valid)
 
@@ -2574,8 +3718,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | – | 3 |
-| agentodrl-shacl | "Less than 1 values on :permission07->odrl:assigner" + "Less than 1 values on :permission07->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 3 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission07->odrl:assigner" + "Less than 1 values on :permission07->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-elsevier/elsevier_08_permission08.ttl (valid)
 
@@ -2587,8 +3731,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission08->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission08->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 3 |
 
 ## tosl/tosl-elsevier/elsevier_09_permission09.ttl (valid)
 
@@ -2600,8 +3744,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | – | 3 |
-| agentodrl-shacl | "Less than 1 values on :permission09->odrl:assigner" + "Less than 1 values on :permission09->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 3 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission09->odrl:assigner" + "Less than 1 values on :permission09->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-elsevier/elsevier_10_prohibition01.ttl (valid)
 
@@ -2613,8 +3757,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :prohibition01->odrl:assigner" + "Less than 1 values on :prohibition01->odrl:constraint" + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :prohibition01->odrl:assigner" + "Less than 1 values on :prohibition01->odrl:constraint" | – | 3 |
 
 ## tosl/tosl-elsevier/elsevier_11_liability01.ttl (valid)
 
@@ -2626,8 +3770,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission01->odrl:assigner" + "Less than 1 values on :permission01->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission01->odrl:assigner" + "Less than 1 values on :permission01->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-elsevier/elsevier_12_permission10.ttl (valid)
 
@@ -2639,8 +3783,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Duty must have at least one IRI action" + "Policy must have exactly one IRI uid" | – | 3 |
-| agentodrl-shacl | "Less than 1 values on :permission10->odrl:assigner" + "Less than 1 values on :permission10->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :asset02->odrl:uid" + "Less than 1 values on :asset01->odrl:uid" + "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :asset03->odrl:uid" | – | 7 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" + "Duty must have at least one IRI action" | – | 3 |
+| agentodrl-shacl | "Less than 1 values on :asset01->odrl:uid" + "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :asset03->odrl:uid" + "Less than 1 values on :asset02->odrl:uid" + "Less than 1 values on :permission10->odrl:assigner" + "Less than 1 values on :permission10->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 7 |
 
 ## tosl/tosl-elsevier/elsevier_13_permission11.ttl (valid)
 
@@ -2652,8 +3796,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Duty must have at least one IRI action" + "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | – | 4 |
-| agentodrl-shacl | "Less than 1 values on :permission11->odrl:assigner" + "Less than 1 values on :permission11->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :advertising->odrl:uid" + "Less than 1 values on :agreement01->odrl:uid" | – | 5 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" + "Duty must have at least one IRI action" | – | 4 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :advertising->odrl:uid" + "Less than 1 values on :permission11->odrl:assigner" + "Less than 1 values on :permission11->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 5 |
 
 ## tosl/tosl-elsevier/elsevier_14_prohibition02.ttl (valid)
 
@@ -2665,8 +3809,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :prohibition02->odrl:assigner" + "Less than 1 values on :prohibition02->odrl:constraint" + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :prohibition02->odrl:assigner" + "Less than 1 values on :prohibition02->odrl:constraint" | – | 3 |
 
 ## tosl/tosl-elsevier/elsevier_15_permission12.ttl (valid)
 
@@ -2678,8 +3822,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission12->odrl:assigner" + "Less than 1 values on :permission13->odrl:assigner" + "Less than 1 values on :permission12->odrl:constraint" + "Less than 1 values on :permission13->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 6 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission12->odrl:assigner" + "Less than 1 values on :permission13->odrl:assigner" + "Less than 1 values on :permission12->odrl:constraint" + "Less than 1 values on :permission13->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 6 |
 
 ## tosl/tosl-elsevier/elsevier_16_litigation01.ttl (valid)
 
@@ -2691,8 +3835,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | "Policies must be identified by an IRI." | – | 1 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission01->odrl:assigner" + "Less than 1 values on :permission01->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission01->odrl:assigner" + "Less than 1 values on :permission01->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-openai/Europe_terms_of_use_2024.ttl (invalid)
 
@@ -2704,8 +3848,8 @@ Expected errors: "Unknown leftOperand", "rightOperand of odrl:spatial is not an 
 |---|---|---|---|
 | odrl-validator | "Policies must be identified by an IRI." + "The rightOperand of odrl:spatial must be an IRI or a list of IRIs." + "The constraint leftOperand should be part of the ODRL vocabulary or typed as odrl:LeftOperand in a profile." | 2 of 2 | 1 |
 | odrlapi | – | 0 of 2 (missing: Unknown leftOperand, rightOperand of odrl:spatial is not an IRI) | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | 0 of 2 (missing: Unknown leftOperand, rightOperand of odrl:spatial is not an IRI) | 3 |
-| agentodrl-shacl | "Less than 1 values on :permission06->odrl:assigner" + "Less than 1 values on :permission03->odrl:assigner" + "Less than 1 values on :permission13->odrl:assigner" + "Less than 1 values on :permission18->odrl:assigner" + "Less than 1 values on :permission02->odrl:assigner" + "Less than 1 values on :permission01->odrl:assigner" + "Less than 1 values on :permission16->odrl:assigner" + "Less than 1 values on :permission23->odrl:assigner" + "Less than 1 values on :permission24->odrl:assigner" + "Less than 1 values on :permission08->odrl:assigner" + "Less than 1 values on :permission09->odrl:assigner" + "Less than 1 values on :permission15->odrl:assigner" + "Less than 1 values on :permission25->odrl:assigner" + "Less than 1 values on :permission10->odrl:assigner" + "Less than 1 values on :permission14->odrl:assigner" + "Less than 1 values on :permission20->odrl:assigner" + "Less than 1 values on :permission04->odrl:assigner" + "Less than 1 values on :permission17->odrl:assigner" + "Less than 1 values on :permission22->odrl:assigner" + "Less than 1 values on :permission07->odrl:assigner" + "Less than 1 values on :permission11->odrl:assigner" + "Less than 1 values on :permission05->odrl:assigner" + "Less than 1 values on :permission21->odrl:assigner" + "Less than 1 values on :permission19->odrl:assigner" + "Less than 1 values on :permission26->odrl:assigner" + "Less than 1 values on :permission12->odrl:assigner" + "Less than 1 values on :permission06->odrl:constraint" + "Less than 1 values on :permission03->odrl:constraint" + "Less than 1 values on :permission13->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :permission02->odrl:constraint" + "Less than 1 values on :permission01->odrl:constraint" + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "Less than 1 values on :permission08->odrl:constraint" + "Less than 1 values on :permission09->odrl:constraint" + "Less than 1 values on :permission15->odrl:constraint" + "Less than 1 values on :permission25->odrl:constraint" + "Less than 1 values on :permission10->odrl:constraint" + "Less than 1 values on :permission04->odrl:constraint" + "Less than 1 values on :permission22->odrl:constraint" + "Less than 1 values on :permission07->odrl:constraint" + "Less than 1 values on :permission05->odrl:constraint" + "Less than 1 values on :prohibition02->odrl:assigner" + "Less than 1 values on :prohibition03->odrl:assigner" + "Less than 1 values on :prohibition01->odrl:assigner" + "Less than 1 values on :prohibition02->odrl:constraint" + "Less than 1 values on :prohibition01->odrl:constraint" + "Less than 1 values on :disputeResolution->odrl:uid" + "Less than 1 values on :infringIPRight->odrl:uid" + "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :serviceCredits->odrl:uid" | 0 of 2 (missing: Unknown leftOperand, rightOperand of odrl:spatial is not an IRI) | 53 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | 0 of 2 (missing: Unknown leftOperand, rightOperand of odrl:spatial is not an IRI) | 3 |
+| agentodrl-shacl | "Less than 1 values on :disputeResolution->odrl:uid" + "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :serviceCredits->odrl:uid" + "Less than 1 values on :infringIPRight->odrl:uid" + "Less than 1 values on :prohibition01->odrl:assigner" + "Less than 1 values on :prohibition03->odrl:assigner" + "Less than 1 values on :prohibition02->odrl:assigner" + "Less than 1 values on :prohibition01->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "Less than 1 values on :prohibition02->odrl:constraint" + "Less than 1 values on :permission12->odrl:assigner" + "Less than 1 values on :permission18->odrl:assigner" + "Less than 1 values on :permission03->odrl:assigner" + "Less than 1 values on :permission20->odrl:assigner" + "Less than 1 values on :permission11->odrl:assigner" + "Less than 1 values on :permission26->odrl:assigner" + "Less than 1 values on :permission01->odrl:assigner" + "Less than 1 values on :permission07->odrl:assigner" + "Less than 1 values on :permission16->odrl:assigner" + "Less than 1 values on :permission24->odrl:assigner" + "Less than 1 values on :permission09->odrl:assigner" + "Less than 1 values on :permission13->odrl:assigner" + "Less than 1 values on :permission06->odrl:assigner" + "Less than 1 values on :permission14->odrl:assigner" + "Less than 1 values on :permission08->odrl:assigner" + "Less than 1 values on :permission02->odrl:assigner" + "Less than 1 values on :permission25->odrl:assigner" + "Less than 1 values on :permission15->odrl:assigner" + "Less than 1 values on :permission22->odrl:assigner" + "Less than 1 values on :permission05->odrl:assigner" + "Less than 1 values on :permission17->odrl:assigner" + "Less than 1 values on :permission23->odrl:assigner" + "Less than 1 values on :permission10->odrl:assigner" + "Less than 1 values on :permission21->odrl:assigner" + "Less than 1 values on :permission19->odrl:assigner" + "Less than 1 values on :permission04->odrl:assigner" + "Less than 1 values on :permission03->odrl:constraint" + "Less than 1 values on :permission01->odrl:constraint" + "Less than 1 values on :permission07->odrl:constraint" + "Less than 1 values on :permission09->odrl:constraint" + "Less than 1 values on :permission13->odrl:constraint" + "Less than 1 values on :permission06->odrl:constraint" + "Less than 1 values on :permission08->odrl:constraint" + "Less than 1 values on :permission02->odrl:constraint" + "Less than 1 values on :permission25->odrl:constraint" + "Less than 1 values on :permission15->odrl:constraint" + "Less than 1 values on :permission22->odrl:constraint" + "Less than 1 values on :permission05->odrl:constraint" + "Less than 1 values on :permission10->odrl:constraint" + "Less than 1 values on :permission04->odrl:constraint" | 0 of 2 (missing: Unknown leftOperand, rightOperand of odrl:spatial is not an IRI) | 53 |
 
 ## tosl/tosl-openai/openai_01_obligation01.ttl (valid)
 
@@ -2717,8 +3861,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 2 |
 
 ## tosl/tosl-openai/openai_02_permission01.ttl (valid)
 
@@ -2730,8 +3874,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | – | 3 |
-| agentodrl-shacl | "Less than 1 values on :permission01->odrl:assigner" + "Less than 1 values on :permission01->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 3 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission01->odrl:assigner" + "Less than 1 values on :permission01->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-openai/openai_03_prohibition01.ttl (valid)
 
@@ -2743,8 +3887,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :prohibition01->odrl:assigner" + "Less than 1 values on :prohibition01->odrl:constraint" + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :prohibition01->odrl:assigner" + "Less than 1 values on :prohibition01->odrl:constraint" | – | 3 |
 
 ## tosl/tosl-openai/openai_04_permission02.ttl (valid)
 
@@ -2756,8 +3900,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | "Permissions must have at least one target" | – | 1 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission02->odrl:assigner" + "Less than 1 values on :permission02->odrl:constraint" + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission02->odrl:assigner" + "Less than 1 values on :permission02->odrl:constraint" | – | 3 |
 
 ## tosl/tosl-openai/openai_05_permission03.ttl (valid)
 
@@ -2769,8 +3913,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission03->odrl:assigner" + "Less than 1 values on :permission03->odrl:constraint" + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission03->odrl:assigner" + "Less than 1 values on :permission03->odrl:constraint" | – | 3 |
 
 ## tosl/tosl-openai/openai_06_permission04.ttl (valid)
 
@@ -2782,8 +3926,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission04->odrl:assigner" + "Less than 1 values on :permission04->odrl:constraint" + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission04->odrl:assigner" + "Less than 1 values on :permission04->odrl:constraint" | – | 3 |
 
 ## tosl/tosl-openai/openai_07_liability01.ttl (valid)
 
@@ -2795,8 +3939,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 2 |
 
 ## tosl/tosl-openai/openai_08_permission05.ttl (valid)
 
@@ -2808,8 +3952,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | – | 3 |
-| agentodrl-shacl | "Less than 1 values on :permission05->odrl:assigner" + "Less than 1 values on :permission05->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 3 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission05->odrl:assigner" + "Less than 1 values on :permission05->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-openai/openai_09_permission06.ttl (valid)
 
@@ -2821,8 +3965,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | – | 3 |
-| agentodrl-shacl | "Less than 1 values on :permission06->odrl:assigner" + "Less than 1 values on :permission06->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 3 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission06->odrl:assigner" + "Less than 1 values on :permission06->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-openai/openai_10_permission07.ttl (valid)
 
@@ -2834,8 +3978,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | – | 3 |
-| agentodrl-shacl | "Less than 1 values on :permission07->odrl:assigner" + "Less than 1 values on :permission07->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 3 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission07->odrl:assigner" + "Less than 1 values on :permission07->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-openai/openai_11_liability02.ttl (valid)
 
@@ -2847,8 +3991,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 2 |
 
 ## tosl/tosl-openai/openai_12_permission08.ttl (valid)
 
@@ -2860,8 +4004,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | – | 3 |
-| agentodrl-shacl | "Less than 1 values on :permission08->odrl:assigner" + "Less than 1 values on :permission08->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 3 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission08->odrl:assigner" + "Less than 1 values on :permission08->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-openai/openai_13_permission09.ttl (valid)
 
@@ -2873,8 +4017,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" | – | 3 |
-| agentodrl-shacl | "Less than 1 values on :permission09->odrl:assigner" + "Less than 1 values on :permission09->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Permission must have at least one IRI action" + "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 3 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission09->odrl:assigner" + "Less than 1 values on :permission09->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-openai/openai_14_permission10.ttl (valid)
 
@@ -2886,8 +4030,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission10->odrl:assigner" + "Less than 1 values on :permission10->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission10->odrl:assigner" + "Less than 1 values on :permission10->odrl:constraint" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-openai/openai_15_permission11.ttl (valid)
 
@@ -2899,8 +4043,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission11->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :serviceCredits->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :serviceCredits->odrl:uid" + "Less than 1 values on :permission11->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-openai/openai_16_permission12.ttl (valid)
 
@@ -2912,8 +4056,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission12->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission12->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 3 |
 
 ## tosl/tosl-openai/openai_17_permission13.ttl (valid)
 
@@ -2925,8 +4069,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission13->odrl:assigner" + "Less than 1 values on :permission13->odrl:constraint" + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission13->odrl:assigner" + "Less than 1 values on :permission13->odrl:constraint" | – | 3 |
 
 ## tosl/tosl-openai/openai_18_permission14.ttl (valid)
 
@@ -2938,8 +4082,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission14->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission14->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 3 |
 
 ## tosl/tosl-openai/openai_19_permission15.ttl (valid)
 
@@ -2951,8 +4095,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission15->odrl:assigner" + "Less than 1 values on :permission15->odrl:constraint" + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission15->odrl:assigner" + "Less than 1 values on :permission15->odrl:constraint" | – | 3 |
 
 ## tosl/tosl-openai/openai_20_permission16.ttl (valid)
 
@@ -2964,8 +4108,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission16->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "Less than 1 values on :agreement01->odrl:uid" | – | 6 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission16->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." | – | 6 |
 
 ## tosl/tosl-openai/openai_21_permission17.ttl (valid)
 
@@ -2977,8 +4121,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission17->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission17->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 3 |
 
 ## tosl/tosl-openai/openai_22_permission18.ttl (valid)
 
@@ -2990,8 +4134,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission18->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission18->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 3 |
 
 ## tosl/tosl-openai/openai_23_permission19.ttl (valid)
 
@@ -3003,21 +4147,21 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission19->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission19->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 3 |
 
-## tosl/tosl-openai/openai_24_permission20.ttl (invalid)
+## tosl/tosl-openai/openai_24_permission20.ttl (valid)
 
-:hasPaidAccount is typed as odrl:LeftOperand in the policy, but it is not in the TOSL profile
+Termination clause. The policy declares :hasPaidAccount as odrl:LeftOperand itself; it is not in the TOSL profile. The ODRL Information Model does not forbid a local declaration, so the policy is valid
 
-Expected errors: "Unknown leftOperand"
+Expected errors: none
 
 | Validator | Messages | Expected errors found | Other errors |
 |---|---|---|---|
-| odrl-validator | – | 0 of 1 (missing: Unknown leftOperand) | 0 |
-| odrlapi | – | 0 of 1 (missing: Unknown leftOperand) | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | 0 of 1 (missing: Unknown leftOperand) | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission20->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "Less than 1 values on :agreement01->odrl:uid" | 0 of 1 (missing: Unknown leftOperand) | 6 |
+| odrl-validator | – | – | 0 |
+| odrlapi | – | – | 0 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission20->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." | – | 6 |
 
 ## tosl/tosl-openai/openai_25_permission21.ttl (valid)
 
@@ -3029,8 +4173,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission21->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission21->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 3 |
 
 ## tosl/tosl-openai/openai_26_permission22.ttl (valid)
 
@@ -3042,8 +4186,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission22->odrl:assigner" + "Less than 1 values on :permission22->odrl:constraint" + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission22->odrl:assigner" + "Less than 1 values on :permission22->odrl:constraint" | – | 3 |
 
 ## tosl/tosl-openai/openai_27_liability03.ttl (valid)
 
@@ -3055,8 +4199,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 2 |
 
 ## tosl/tosl-openai/openai_28_liability04.ttl (valid)
 
@@ -3068,8 +4212,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | "Policies must be identified by an IRI." | – | 1 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 2 |
 
 ## tosl/tosl-openai/openai_29_liability05.ttl (valid)
 
@@ -3081,8 +4225,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | "Policies must be identified by an IRI." | – | 1 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 2 |
 
 ## tosl/tosl-openai/openai_30_permission23.ttl (valid)
 
@@ -3094,8 +4238,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission23->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :disputeResolution->odrl:uid" + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :disputeResolution->odrl:uid" + "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission23->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-openai/openai_31_litigation01.ttl (valid)
 
@@ -3107,8 +4251,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | "Policies must be identified by an IRI." | – | 1 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 2 |
 
 ## tosl/tosl-openai/openai_32_litigation02.ttl (valid)
 
@@ -3120,8 +4264,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | "Policies must be identified by an IRI." | – | 1 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 2 |
 
 ## tosl/tosl-openai/openai_33_permission24.ttl (valid)
 
@@ -3133,8 +4277,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission24->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :infringIPRight->odrl:uid" + "Less than 1 values on :agreement01->odrl:uid" | – | 4 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :infringIPRight->odrl:uid" + "Less than 1 values on :permission24->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 4 |
 
 ## tosl/tosl-openai/openai_34_prohibition02.ttl (valid)
 
@@ -3146,8 +4290,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :prohibition02->odrl:assigner" + "Less than 1 values on :prohibition02->odrl:constraint" + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :prohibition02->odrl:assigner" + "Less than 1 values on :prohibition02->odrl:constraint" | – | 3 |
 
 ## tosl/tosl-openai/openai_35_permission25.ttl (valid)
 
@@ -3159,8 +4303,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission25->odrl:assigner" + "Less than 1 values on :permission25->odrl:constraint" + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission25->odrl:assigner" + "Less than 1 values on :permission25->odrl:constraint" | – | 3 |
 
 ## tosl/tosl-openai/openai_36_permission26.ttl (valid)
 
@@ -3172,8 +4316,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | "Agreements must have an assigner and an assignee" + "Agreement must have an assigner and an assignee, either directly or on its rules" | – | 2 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "Less than 1 values on :permission26->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 3 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :permission26->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 3 |
 
 ## tosl/tosl-openai/openai_37_prohibition03.ttl (invalid)
 
@@ -3185,8 +4329,8 @@ Expected errors: "rightOperand of odrl:spatial is not an IRI"
 |---|---|---|---|
 | odrl-validator | "The rightOperand of odrl:spatial must be an IRI or a list of IRIs." | 1 of 1 | 0 |
 | odrlapi | – | 0 of 1 (missing: rightOperand of odrl:spatial is not an IRI) | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | 0 of 1 (missing: rightOperand of odrl:spatial is not an IRI) | 2 |
-| agentodrl-shacl | "Less than 1 values on :prohibition03->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." + "Less than 1 values on :agreement01->odrl:uid" | 0 of 1 (missing: rightOperand of odrl:spatial is not an IRI) | 6 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | 0 of 1 (missing: rightOperand of odrl:spatial is not an IRI) | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "Less than 1 values on :prohibition03->odrl:assigner" + "The Constraint's 'odrl:uid' property is missing or not an IRI." + "The Constraint must have at least one 'odrl:leftOperand' of type 'odrl:Operand'." + "The Constraint must have at least one 'odrl:operator' of type 'odrl:Operator'." + "The Constraint must have at least one 'odrl:rightOperand' of type 'rdfs:Literal'." | 0 of 1 (missing: rightOperand of odrl:spatial is not an IRI) | 6 |
 
 ## tosl/tosl-openai/openai_38_liability06.ttl (valid)
 
@@ -3198,8 +4342,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | "Policies must be identified by an IRI." | – | 1 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 2 |
 
 ## tosl/tosl-openai/openai_39_obligation02.ttl (valid)
 
@@ -3211,8 +4355,8 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | – | – | 0 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 2 |
 
 ## tosl/tosl-openai/openai_40_litigation03.ttl (valid)
 
@@ -3224,6 +4368,6 @@ Expected errors: none
 |---|---|---|---|
 | odrl-validator | "Policies must be identified by an IRI." | – | 1 |
 | odrlapi | – | – | 0 |
-| odrl-multi-agent-shacl | "Every Agreement rule must identify assigner and assignee" + "Policy must have exactly one IRI uid" | – | 2 |
-| agentodrl-shacl | "The Constraint's 'odrl:uid' property is missing or not an IRI." + "Less than 1 values on :agreement01->odrl:uid" | – | 2 |
+| odrl-multi-agent-shacl | "Policy must have exactly one IRI uid" + "Every Agreement rule must identify assigner and assignee" | – | 2 |
+| agentodrl-shacl | "Less than 1 values on :agreement01->odrl:uid" + "The Constraint's 'odrl:uid' property is missing or not an IRI." | – | 2 |
 

@@ -61,39 +61,127 @@ odrl-validator-test-suite/conflicts/I1-conflict-duty-and-prohibition.ttl,false,1
 odrl-validator-test-suite/conflicts/I2-conflict-permission-and-prohibition.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrl-validator-test-suite/conflicts/I2-no-conflict-different-assignee.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrl-validator-test-suite/conflicts/I3-conflict-purpose-with-two-values.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R45-invalid-absoluteposition-with-ispartof.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R46-invalid-absolutespatialposition-with-haspart.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R47-invalid-absolutetemporalposition-with-isanyof.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R48-invalid-absolutesize-with-isnoneof.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R49-invalid-count-with-isallof.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R51-invalid-datetime-with-isa.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R51-valid-datetime-with-lt.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R52-invalid-datetime-not-a-date.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R59-invalid-event-with-isa.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R61-invalid-fileformat-with-isallof.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R63-invalid-industry-with-gt.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R65-invalid-language-with-lteq.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R67-invalid-media-with-isallof.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R73-invalid-percentage-with-isanyof.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R75-invalid-product-with-lt.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R77-invalid-purpose-with-gt.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R79-invalid-recipient-with-gteq.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R81-invalid-relativeposition-with-isa.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R82-invalid-relativespatialposition-with-isnoneof.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R83-invalid-relativetemporalposition-with-ispartof.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R84-invalid-relativesize-with-haspart.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R85-invalid-resolution-with-isallof.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R89-invalid-systemdevice-with-ispartof.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R93-invalid-unitofcount-with-isanyof.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R95-invalid-version-with-lt.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/constraints/R97-invalid-virtuallocation-with-haspart.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/core/R02-invalid-policy-without-rules.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Policy must contain at least one rule
+odrl-validator-test-suite/constraints-compatibility/R45-invalid-absoluteposition-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R46-invalid-absolutespatialposition-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R47-invalid-absolutetemporalposition-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R48-invalid-absolutesize-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R49-invalid-count-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R50-invalid-count-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R51-invalid-datetime-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R51-valid-datetime-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R52-invalid-datetime-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R53-invalid-delayperiod-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R54-invalid-delayperiod-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R55-invalid-deliveryChannel-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R56-warning-deliveryChannel-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R57-invalid-elapsedTime-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R58-invalid-elapsedTime-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R59-invalid-event-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R60-warning-event-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R61-invalid-fileformat-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R62-warning-fileformat-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R63-invalid-industry-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R64-warning-industry-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R65-invalid-language-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R66-warning-language-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R67-invalid-media-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R68-warning-media-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R69-invalid-meteredtime-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R70-invalid-meteredtime-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R71-invalid-payAmount-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R72-invalid-payamount-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R73-invalid-percentage-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R74-invalid-percentage-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R75-invalid-product-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R76-warning-product-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R77-invalid-purpose-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R78-warning-purpose-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R79-invalid-recipient-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R80-warning-recipient-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R81-invalid-relativeposition-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R82-invalid-relativespatialposition-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R83-invalid-relativetemporalposition-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R84-invalid-relativesize-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R85-invalid-resolution-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R86-invalid-spatial-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R87-invalid-spatial-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R88-invalid-spatialcoordinates-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R89-invalid-systemdevice-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R90-warning-systemdevice-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R91-invalid-timeinterval-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R92-invalid-timeinterval-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R93-invalid-unitofcount-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R94-warning-unitofcount-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R95-invalid-version-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R96-warning-version-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R97-invalid-virtuallocation-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/constraints-compatibility/R98-warning-virtuallocation-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R01-R02-R03-valid-policy-with-rules.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R01-invalid-without-policy.ttl,true,0,0,0,
+odrl-validator-test-suite/core/R02-invalid-without-rules.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Policy must contain at least one rule
+odrl-validator-test-suite/core/R03-invalid-policy-iri.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R04-invalid-uid.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R05-invalid-profile-iri.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R05-valid-profile-iri.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R06-invalid-inheritfrom.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R06-valid-inheritfrom.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R07-invalid-two-conflict-strategies.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R07-valid-one-conflict-strategy.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R08-invalid-unknown-conflict-strategy.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R09-invalid-offer-without-assigner.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Offer rule must identify an assigner
+odrl-validator-test-suite/core/R10-invalid-agreement-without-assigner-and-assignee.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+odrl-validator-test-suite/core/R100-invalid-party-partof.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R101-invalid-party-collection-source.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R102-invalid-party-collection-refinement.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R103-invalid-asset-uid-literal.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R104-invalid-asset-partof.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R105-invalid-asset-collection-source.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R106-invalid-asset-collection-refinement.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R107-valid-offer.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrl-validator-test-suite/core/R108-invalid-permission-typed-as-duty.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrl-validator-test-suite/core/R109-invalid-obligation-typed-as-permission.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrl-validator-test-suite/core/R11-invalid-rules-without-action-and-target.ttl,false,5,0,0,Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI target | Violation: Policy must have exactly one IRI uid | Violation: Prohibition must have at least one IRI action | Violation: Prohibition must have at least one IRI target
 odrl-validator-test-suite/core/R11-valid-rules-with-action-and-target.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrl-validator-test-suite/core/R110-invalid-prohibition-typed-as-duty.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrl-validator-test-suite/core/R16-valid-untyped-asset-and-party.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R111-invalid-policy-inherits-from-itself.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R112-invalid-rule-uid-literal.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R114-invalid-refinement-literal.ttl,false,2,0,0,Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R12-invalid-action-literal.ttl,false,2,0,0,Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R12-valid-action-with-refinement.ttl,false,2,0,0,Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R121-invalid-haspolicy-literal.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R14-valid-rule-with-two-targets.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R15-invalid-target-literal.ttl,false,2,0,0,Violation: Permission must have at least one IRI target | Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R15-valid-target-asset-collection.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R16-valid-target-without-typed.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R17-valid-rule-with-two-assignees.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R18-invalid-assignee-literal.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R21-invalid-assigner-literal.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R23-invalid-constraint-literal.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R24-invalid-unknown-operator.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R26-invalid-duty-shape.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Duty must have at least one IRI action
+odrl-validator-test-suite/core/R28-invalid-remedy-shape.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Duty must have at least one IRI action
+odrl-validator-test-suite/core/R29-invalid-remedy-with-consequence.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: A prohibition remedy must not have a consequence
+odrl-validator-test-suite/core/R30-invalid-consequence-shape.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Duty must have at least one IRI action
+odrl-validator-test-suite/core/R31-invalid-asset-collection-refinement-without-source.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R34-invalid-action-refinement.ttl,false,2,0,0,Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R36-invalid-constraint-without-leftoperand.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Constraint needs one IRI leftOperand
+odrl-validator-test-suite/core/R37-invalid-constraint-operators.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Constraint needs one IRI operator
+odrl-validator-test-suite/core/R38-invalid-constraint-rightoperand.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Constraint needs exactly one rightOperand or rightOperandReference
+odrl-validator-test-suite/core/R39-invalid-constraint-rightoperand.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R40-invalid-constraint-rightoperandreference.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Constraint needs exactly one rightOperand or rightOperandReference
+odrl-validator-test-suite/core/R43-invalid-logical-constraint.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R44-invalid-logical-constraint-list.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/core/R99-invalid-party-uid-literal.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/normalization/N1-valid-properties-outside-the-rules.ttl,false,2,0,0,Violation: Permission must have at least one IRI target | Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/normalization/N10-no-conflict-replaced-policy.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/normalization/N2-valid-untyped-rules.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/normalization/N3-valid-inherited-rules.ttl,false,3,0,0,Violation: Policy must have exactly one IRI uid | Violation: Policy must have exactly one IRI uid | Violation: Every Offer rule must identify an assigner
+odrl-validator-test-suite/normalization/N4-valid-compact-policy.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+odrl-validator-test-suite/normalization/N5-valid-compound-rule.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/normalization/N6-conflict-included-action.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/normalization/N7-conflict-implied-action.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/normalization/N8-conflict-asset-in-collection.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
+odrl-validator-test-suite/normalization/N9-conflict-party-in-collection.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrl-validator-test-suite/profiles/R13-invalid-action-not-in-profile.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrl-validator-test-suite/profiles/R32-invalid-tosl-action-without-profile.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrl-validator-test-suite/profiles/R33-invalid-dpv-leftoperand-without-profile.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
@@ -105,32 +193,32 @@ odrlapi-samples/sample002.ttl,false,2,0,0,Violation: Policy must have exactly on
 odrlapi-samples/sample003.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample004.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample005.ttl,false,2,0,0,Violation: Permission must have at least one IRI target | Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample006.ttl,false,2,0,0,Violation: Every Offer rule must identify an assigner | Violation: Policy must have exactly one IRI uid
+odrlapi-samples/sample006.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Offer rule must identify an assigner
 odrlapi-samples/sample007.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample008.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample009.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample010.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample011.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample012.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample013.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample014.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
+odrlapi-samples/sample008.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+odrlapi-samples/sample009.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+odrlapi-samples/sample010.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+odrlapi-samples/sample011.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+odrlapi-samples/sample012.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+odrlapi-samples/sample013.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+odrlapi-samples/sample014.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
 odrlapi-samples/sample015.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample016.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample017.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample018.ttl,false,2,0,0,Violation: Every Offer rule must identify an assigner | Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample019.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
+odrlapi-samples/sample018.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Offer rule must identify an assigner
+odrlapi-samples/sample019.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
 odrlapi-samples/sample020.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample021-fixed.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample021.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample022.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample023.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample024.ttl,false,3,0,0,Violation: Constraint needs one IRI leftOperand | Violation: Constraint needs one IRI leftOperand | Violation: Policy must have exactly one IRI uid
+odrlapi-samples/sample024.ttl,false,3,0,0,Violation: Policy must have exactly one IRI uid | Violation: Constraint needs one IRI leftOperand | Violation: Constraint needs one IRI leftOperand
 odrlapi-samples/sample025.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample026.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample027.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample028.ttl,false,2,0,0,Violation: Constraint needs one IRI leftOperand | Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample029.ttl,false,2,0,0,Violation: Constraint needs one IRI leftOperand | Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample030.ttl,false,2,0,0,Violation: Constraint needs one IRI operator | Violation: Policy must have exactly one IRI uid
+odrlapi-samples/sample028.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Constraint needs one IRI leftOperand
+odrlapi-samples/sample029.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Constraint needs one IRI leftOperand
+odrlapi-samples/sample030.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Constraint needs one IRI operator
 odrlapi-samples/sample031.ttl,false,2,0,0,Violation: Permission must have at least one IRI target | Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample032-fixed.ttl,false,2,0,0,Violation: Permission must have at least one IRI target | Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample032.ttl,false,1,0,0,"Error: at line 16 of <>: Bad syntax (EOF found when expected verb in property list) at ^ in: ""...b'rl:hasPolicy <http://odrlapi.appspot.com/samples/sample031>;'^b'\n\n'"""
@@ -146,7 +234,7 @@ odrlapi-samples/sample041.ttl,false,1,0,0,Violation: Policy must have exactly on
 odrlapi-samples/sample042.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample043.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample044.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample045.ttl,false,3,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid | Violation: Policy must have exactly one IRI uid
+odrlapi-samples/sample045.ttl,false,3,0,0,Violation: Policy must have exactly one IRI uid | Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
 odrlapi-samples/sample046.ttl,false,6,0,0,Violation: Policy must have exactly one IRI uid | Violation: Policy must have exactly one IRI uid | Violation: Policy must have exactly one IRI uid | Violation: Policy must have exactly one IRI uid | Violation: Policy must have exactly one IRI uid | Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample047.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample048.ttl,false,3,0,0,Violation: Policy must have exactly one IRI uid | Violation: Policy must have exactly one IRI uid | Violation: Policy must have exactly one IRI uid
@@ -154,8 +242,8 @@ odrlapi-samples/sample049.ttl,false,1,0,0,Violation: Policy must have exactly on
 odrlapi-samples/sample050.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample051.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample052.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample053.ttl,false,2,0,0,Violation: Constraint needs one IRI leftOperand | Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample054.ttl,false,2,0,0,Violation: Constraint needs one IRI leftOperand | Violation: Policy must have exactly one IRI uid
+odrlapi-samples/sample053.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Constraint needs one IRI leftOperand
+odrlapi-samples/sample054.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Constraint needs one IRI leftOperand
 odrlapi-samples/sample055.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample056.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample057.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
@@ -171,14 +259,14 @@ odrlapi-samples/sample064.ttl,false,1,0,0,Violation: Policy must have exactly on
 odrlapi-samples/sample065.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample066.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample067.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample068.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample069.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
+odrlapi-samples/sample068.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+odrlapi-samples/sample069.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
 odrlapi-samples/sample070-fixed.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample070.ttl,false,1,0,0,"Error: at line 15 of <>: Bad syntax (EOF found after object) at ^ in: ""b'@prefix odrl: <http://www.w3.org/ns/odrl/2/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix dct: <http://purl.org/dc/terms/> .\n\n#valid. Example 27 in the IM\n<http://odrlapi.appspot.com/samples/sample070>\n a odrl:Policy ;\n dct:source <http://w3c.github.io/poe/model/> ;\n odrl:profile <http://example.com/odrl:profile:20> ;\n odrl:permission [\n odrl:target <http://example.com/music/1999.mp3>, <http://example.com/music/PurpleRain.mp3> ;\n odrl:assigner <http://example.com/org/sony-music> ;\n odrl:action odrl:play, odrl:stream\n ]'^b''..."""
 odrlapi-samples/sample071-fixed.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample071.ttl,false,1,0,0,"Error: at line 16 of <>: Bad syntax (EOF found after object) at ^ in: ""b'@prefix odrl: <http://www.w3.org/ns/odrl/2/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix dct: <http://purl.org/dc/terms/> .\n\n#valid. Modified example 27 in the IM.\n<http://odrlapi.appspot.com/samples/sample071>\n a odrl:Policy ;\n dct:source ""victor"" ;\n odrl:profile <http://example.com/odrl:profile:20> ;\n odrl:permission [\n odrl:target <http://example.com/music/1999.mp3>, <http://example.com/music/PurpleRain.mp3> ;\n odrl:assigner <http://example.com/org/sony-music> ;\n odrl:action odrl:play, odrl:stream, odrl:print\n ]\n'^b''..."""
 odrlapi-samples/sample072.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-odrlapi-samples/sample073.ttl,false,2,0,0,Violation: A prohibition remedy must not have a consequence | Violation: Policy must have exactly one IRI uid
+odrlapi-samples/sample073.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: A prohibition remedy must not have a consequence
 odrlapi-samples/sample074.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample075.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample076-fixed.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
@@ -189,61 +277,61 @@ odrlapi-samples/sample079.ttl,false,1,0,0,Violation: Policy must have exactly on
 odrlapi-samples/sample080.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample081.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
 odrlapi-samples/sample082.ttl,false,1,0,0,Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/API_Service_Agreement_2017.ttl,false,8,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Duty must have at least one IRI action | Violation: Duty must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_01_permission01.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_02_permission02.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_03_permission03.ttl,false,3,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_04_permission04.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_05_permission05.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_06_permission06.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_07_permission07.ttl,false,3,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_08_permission08.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_09_permission09.ttl,false,3,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_10_prohibition01.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_11_liability01.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_12_permission10.ttl,false,3,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Duty must have at least one IRI action | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_13_permission11.ttl,false,4,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Duty must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_14_prohibition02.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_15_permission12.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-elsevier/elsevier_16_litigation01.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/Europe_terms_of_use_2024.ttl,false,8,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_01_obligation01.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_02_permission01.ttl,false,3,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_03_prohibition01.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_04_permission02.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_05_permission03.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_06_permission04.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_07_liability01.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_08_permission05.ttl,false,3,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_09_permission06.ttl,false,3,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_10_permission07.ttl,false,3,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_11_liability02.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_12_permission08.ttl,false,3,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_13_permission09.ttl,false,3,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_14_permission10.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_15_permission11.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_16_permission12.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_17_permission13.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_18_permission14.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_19_permission15.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_20_permission16.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_21_permission17.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_22_permission18.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_23_permission19.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_24_permission20.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_25_permission21.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_26_permission22.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_27_liability03.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_28_liability04.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_29_liability05.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_30_permission23.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_31_litigation01.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_32_litigation02.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_33_permission24.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_34_prohibition02.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_35_permission25.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_36_permission26.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_37_prohibition03.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_38_liability06.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_39_obligation02.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
-tosl/tosl-openai/openai_40_litigation03.ttl,false,2,0,0,Violation: Every Agreement rule must identify assigner and assignee | Violation: Policy must have exactly one IRI uid
+tosl/tosl-elsevier/API_Service_Agreement_2017.ttl,false,8,0,0,Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee | Violation: Duty must have at least one IRI action | Violation: Duty must have at least one IRI action
+tosl/tosl-elsevier/elsevier_01_permission01.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-elsevier/elsevier_02_permission02.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-elsevier/elsevier_03_permission03.ttl,false,3,0,0,Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-elsevier/elsevier_04_permission04.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-elsevier/elsevier_05_permission05.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-elsevier/elsevier_06_permission06.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-elsevier/elsevier_07_permission07.ttl,false,3,0,0,Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-elsevier/elsevier_08_permission08.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-elsevier/elsevier_09_permission09.ttl,false,3,0,0,Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-elsevier/elsevier_10_prohibition01.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-elsevier/elsevier_11_liability01.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-elsevier/elsevier_12_permission10.ttl,false,3,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee | Violation: Duty must have at least one IRI action
+tosl/tosl-elsevier/elsevier_13_permission11.ttl,false,4,0,0,Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee | Violation: Duty must have at least one IRI action
+tosl/tosl-elsevier/elsevier_14_prohibition02.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-elsevier/elsevier_15_permission12.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-elsevier/elsevier_16_litigation01.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/Europe_terms_of_use_2024.ttl,false,8,0,0,Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_01_obligation01.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_02_permission01.ttl,false,3,0,0,Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_03_prohibition01.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_04_permission02.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_05_permission03.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_06_permission04.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_07_liability01.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_08_permission05.ttl,false,3,0,0,Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_09_permission06.ttl,false,3,0,0,Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_10_permission07.ttl,false,3,0,0,Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_11_liability02.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_12_permission08.ttl,false,3,0,0,Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_13_permission09.ttl,false,3,0,0,Violation: Permission must have at least one IRI action | Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_14_permission10.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_15_permission11.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_16_permission12.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_17_permission13.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_18_permission14.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_19_permission15.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_20_permission16.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_21_permission17.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_22_permission18.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_23_permission19.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_24_permission20.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_25_permission21.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_26_permission22.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_27_liability03.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_28_liability04.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_29_liability05.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_30_permission23.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_31_litigation01.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_32_litigation02.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_33_permission24.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_34_prohibition02.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_35_permission25.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_36_permission26.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_37_prohibition03.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_38_liability06.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_39_obligation02.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee
+tosl/tosl-openai/openai_40_litigation03.ttl,false,2,0,0,Violation: Policy must have exactly one IRI uid | Violation: Every Agreement rule must identify assigner and assignee

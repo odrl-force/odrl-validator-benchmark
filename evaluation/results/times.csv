@@ -1,4 +1,5 @@
 validator,seconds,files
-odrl-validator,14,206
-odrl-multi-agent-shacl,4,206
-odrlapi,618,206
+odrl-validator,24,336
+odrl-multi-agent-shacl,6,336
+agentodrl-shacl,8,336
+odrlapi,1045,336

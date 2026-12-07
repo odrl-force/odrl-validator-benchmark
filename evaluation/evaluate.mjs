@@ -4,7 +4,7 @@
 // Output in evaluation/results/: summary.md, errors.md, heatmap.svg and comparison.csv.
 // Usage: node evaluation/evaluate.mjs [--out folder] [folder ...]
 // For example: node evaluation/evaluate.mjs odrlapi-samples. Without folders, it uses all of them.
-// With --out, the output is saved in that folder instead of evaluation/results/.
+
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs';
 import { dirname, join, resolve } from 'path';
 
@@ -27,7 +27,10 @@ function readCsv(path) {
     });
 }
 
-// Reads the expected.json files
+// STEP 0: 
+// Reads the expected.json files from dataset folder
+// Reads the results .csv per validator 
+
 const FOLDERS = args.map((f) => f.replace(/\/$/, ''));
 const expected = [];
 for (const path of readdirSync(DATASET, { recursive: true }).filter((f) => f.endsWith('expected.json')).sort()) {
@@ -43,34 +46,34 @@ for (const path of readdirSync(DATASET, { recursive: true }).filter((f) => f.end
     }
 }
 const groups = [ ...new Set(expected.map((e) => e.group)) ];
-
-// What each validator said about each file (from its CSV).
 const results = Object.fromEntries(VALIDATORS.map((v) => [ v, Object.fromEntries(readCsv(join(RESULTS, `${v}.csv`)).map((r) => [ r.file, r ])) ]));
 
+// STEP 1:
 // Invalid means at least one violation. Warnings and conflicts do not count.
+
 const verdict = (v, file) => (results[v][file]?.valid === 'true' ? 'valid' : 'invalid');
-// Did the validator find a conflict? Only odrl-validator finds conflicts.
+// conflicts.
 const reportsConflict = (v, file) => Number(results[v][file]?.conflicts) > 0;
 
-// The error messages of a policy, without warnings and without repeated messages.
+// STEP 2:
+// The error messages of a policy
 const messages = (v, file) => [ ...new Set(allMessages(v, file)) ];
 function allMessages(v, file) {
     const r = results[v][file];
     if (!r) return [];
     if (v === 'odrlapi') {
-        // odrlapi: the messages are separated by '\n', and they only count when it says "not valid".
         if (r.valid === 'true') return [];
         return r.text.split('\\n').map((m) => m.trim().replace(/^(not valid\.\s*)?(warning\.\s*)?/i, '')).filter(Boolean);
     }
     return r.messages.split(' | ').filter((m) => /^(Violation|Error): /.test(m)).map((m) => m.replace(/^(Violation|Error): /, ''));
 }
 
-// translation.json maps each message to our errors. A rule has `errors` (any of them) or `skip` (the message is ignored).
+// translation.json maps each message to our errors. 
 const translation = JSON.parse(readFileSync(join(import.meta.dirname, 'translation.json'), 'utf8'));
 const translate = (v, m) => translation[v].find((rule) => new RegExp(rule.message).test(m));
 const knownErrors = new Set(Object.values(translation).flat().flatMap((rule) => rule.errors ?? []));
 
-// For each policy and validator: the expected errors that it found, and the other errors that it gave.
+// For each policy and validator: errors found and other
 const rows = expected.map((e) => {
     const row = { e, v: {} };
     for (const v of VALIDATORS) {
@@ -112,14 +115,17 @@ if (untranslated.length) console.warn(`Messages with no translation in translati
 const ratio = (a, b) => (b === 0 ? '–' : (a / b).toFixed(2));
 const isInvalid = (r) => !r.e.expected.valid;
 
+
+// STEP 3: validation categories 
 // The categories of expected.json are grouped in these columns.
-const COLUMNS = { Policy: 'Core', Rule: 'Core', Action: 'Core', Party: 'Core', Asset: 'Core', Normalization: 'Normalization',
-    Constraint: 'Constraints', 'Constraint compatibility': 'Constraints', Profile: 'Profiles', Inconsistency: 'Conflicts', Syntax: 'Syntax' };
+const COLUMNS = { Policy: 'Core', Rule: 'Core', Action: 'Core', Constraint: 'Core', Party: 'Core', Asset: 'Core', Normalization: 'Normalization',
+    'Constraint compatibility': 'Constraints', Profile: 'Profiles', Inconsistency: 'Conflicts', Syntax: 'Syntax' };
 const columnOf = (r) => COLUMNS[r.e.category] ?? 'No category';
 const columns = [ 'Core', 'Normalization', 'Constraints', 'Profiles', 'Conflicts', 'Syntax' ];
 if (rows.some((r) => columnOf(r) === 'No category')) columns.push('No category');
 
-// Dataset section: how many policies, errors and requirements, and a table by folder and category.
+// STEP 4:
+// Summary.md contextualization
 const invalidCount = rows.filter(isInvalid).length;
 const validCount = rows.length - invalidCount;
 const allErrors = rows.flatMap((r) => r.e.expected.validationResults);
@@ -140,7 +146,7 @@ for (const g of groups) {
     lines.push(`| ${g} | ${list.length} | ${columns.map((c) => count(list.filter((r) => columnOf(r) === c))).join(' | ')} |`);
 }
 lines.push(`| **Total** | **${rows.length}** | ${columns.map((c) => `**${count(rows.filter((r) => columnOf(r) === c))}**`).join(' | ')} |`, '',
-    'The columns group these categories of expected.json: Core is Policy, Rule, Action, Party and Asset; Constraints is Constraint and Constraint compatibility; Profiles is Profile; Conflicts is Inconsistency.', '');
+    'The columns group these categories of expected.json: Core is Policy, Rule, Action, Constraint, Party and Asset; Constraints is Constraint compatibility; Profiles is Profile; Conflicts is Inconsistency.', '');
 
 // RQ1: TP, FN, FP and TN. Invalid is the positive class.
 lines.push('## RQ1. Detection', '',
@@ -222,7 +228,22 @@ const cellText = (c) => (f1(c) === null ? '–' : `${f1(c).toFixed(2)} (TP ${c.t
 for (const v of VALIDATORS) lines.push(`| ${v} | ${columns.map((c) => cellText(cells[v][c])).join(' | ')} |`);
 lines.push('', '![F1 score by category](heatmap.svg)');
 
-// Heatmap of RQ2: pastel colors from light (0) to darker (1). The text is white only on very dark colors.
+// RQ4: the time of each validator, from times.csv (run-benchmark.sh writes it). Without this file there is no RQ4 section.
+const timesPath = join(RESULTS, 'times.csv');
+if (existsSync(timesPath)) {
+    lines.push('', '## RQ4. Performance', '',
+        'How long does the validation take? This is the total time of each validator for all the policies, and the mean time per policy.',
+        'It includes the start of each validator, so it is only an approximation.', '',
+        '| Validator | Total (s) | Policies | Per policy (s) |', '|---|---|---|---|');
+    for (const t of readCsv(timesPath)) {
+        lines.push(`| ${t.validator} | ${t.seconds} | ${t.files} | ${(t.seconds / t.files).toFixed(2)} |`);
+    }
+    lines.push('',
+        '- odrl-validator does more work than the other SHACL validators: it normalizes each policy first, it has many more shapes (around 100 node shapes, against 10 in odrl-multi-agent-shacl and 6 in agentodrl-shacl), it adds the shapes of the profiles, and it looks for conflicts with N3 rules.',
+        '- odrlapi starts a new Java process for each policy, so most of its time is the start of Java.');
+}
+
+// Heatmap of RQ2
 const RAMP = [ '#f3f8f6', '#e4f1ec', '#d3e9e1', '#c1e0d6', '#afd6ca', '#9dccbf', '#8bc2b4', '#79b7a8', '#69ac9d', '#5aa192' ];
 const rgb = (hex) => [ 1, 3, 5 ].map((i) => parseInt(hex.slice(i, i + 2), 16));
 function mix(t) {
