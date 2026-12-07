@@ -399,13 +399,11 @@
     ],
     "originalLabel": null,
     "expected": {
-      "valid": false,
-      "validationResults": [
-        "Unknown leftOperand"
-      ],
+      "valid": true,
+      "validationResults": [],
       "conflicts": []
     },
-    "justification": ":hasPaidAccount is typed as odrl:LeftOperand in the policy, but it is not in the TOSL profile"
+    "justification": "Termination clause. The policy declares :hasPaidAccount as odrl:LeftOperand itself; it is not in the TOSL profile. The ODRL Information Model does not forbid a local declaration, so the policy is valid"
   },
   {
     "id": "openai_25_permission21",

@@ -999,7 +999,7 @@
     {
         "id": "sample056",
         "file": "sample056.ttl",
-        "category": "Action",
+        "category": "Profile",
         "requirements": [
             "R13",
             "R122"
@@ -1017,7 +1017,7 @@
     {
         "id": "sample057",
         "file": "sample057.ttl",
-        "category": "Action",
+        "category": "Profile",
         "requirements": [
             "R13",
             "R32"
@@ -1050,7 +1050,7 @@
     {
         "id": "sample058-fixed",
         "file": "sample058-fixed.ttl",
-        "category": "Constraint",
+        "category": "Profile",
         "requirements": [
             "R41"
         ],
@@ -1067,7 +1067,7 @@
     {
         "id": "sample059",
         "file": "sample059.ttl",
-        "category": "Constraint",
+        "category": "Profile",
         "requirements": [
             "R41"
         ],
@@ -1099,7 +1099,7 @@
     {
         "id": "sample060-fixed",
         "file": "sample060-fixed.ttl",
-        "category": "Constraint",
+        "category": "Profile",
         "requirements": [
             "R42"
         ],
@@ -1118,7 +1118,7 @@
     {
         "id": "sample061",
         "file": "sample061.ttl",
-        "category": "Constraint",
+        "category": "Profile",
         "requirements": [
             "R42"
         ],
@@ -1451,7 +1451,7 @@
     {
         "id": "sample077",
         "file": "sample077.ttl",
-        "category": "Constraint",
+        "category": "Profile",
         "requirements": [
             "R41",
             "R106"
@@ -1469,7 +1469,7 @@
     {
         "id": "sample078",
         "file": "sample078.ttl",
-        "category": "Action",
+        "category": "Profile",
         "requirements": [
             "R35"
         ],
@@ -1484,7 +1484,7 @@
     {
         "id": "sample079",
         "file": "sample079.ttl",
-        "category": "Action",
+        "category": "Profile",
         "requirements": [
             "R113"
         ],
