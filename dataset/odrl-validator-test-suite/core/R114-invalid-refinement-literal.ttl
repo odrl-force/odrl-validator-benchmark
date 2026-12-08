@@ -1,0 +1,15 @@
+@prefix : <http://example.com/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+:policy1 a odrl:Set ;
+    odrl:permission :perm1 .
+
+:perm1 a odrl:Permission ;
+    odrl:action [
+        rdf:value odrl:print ;
+        odrl:refinement "only in black and white"
+    ] ;
+    odrl:target :file1 .
+
+:file1 a odrl:Asset .

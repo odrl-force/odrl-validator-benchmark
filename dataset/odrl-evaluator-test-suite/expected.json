@@ -1,31 +1,479 @@
 [
-  {"id":"policy-1","file":"policy-1.ttl","expected":{"valid":false,"validationResults":["Permission without action","Permission without target"],"conflicts":[]}},
-  {"id":"policy-2","file":"policy-2.ttl","expected":{"valid":false,"validationResults":["Prohibition without action","Prohibition without target"],"conflicts":[]}},
-  {"id":"policy-3","file":"policy-3.ttl","expected":{"valid":false,"validationResults":["Permission without target"],"conflicts":[]}},
-  {"id":"policy-4","file":"policy-4.ttl","expected":{"valid":false,"validationResults":["Prohibition without target"],"conflicts":[]}},
-  {"id":"policy-5","file":"policy-5.ttl","expected":{"valid":false,"validationResults":["Permission without target"],"conflicts":[]}},
-  {"id":"policy-6","file":"policy-6.ttl","expected":{"valid":false,"validationResults":["Prohibition without target"],"conflicts":[]}},
-  {"id":"policy-7","file":"policy-7.ttl","expected":{"valid":false,"validationResults":["Permission without target"],"conflicts":[]}},
-  {"id":"policy-8","file":"policy-8.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-9","file":"policy-9.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-10","file":"policy-10.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-11","file":"policy-11.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-12","file":"policy-12.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-13","file":"policy-13.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-14","file":"policy-14.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-15","file":"policy-15.ttl","expected":{"valid":false,"validationResults":["The operands of odrl:and are not a list"],"conflicts":[]},"note":"The operands of the logical constraint are not an RDF list. The ODRL IM says that the operand is a list of constraints. We corrected the same case in odrlapi-samples/sample024, but the odrl-validator test config expects this policy to be valid."},
-  {"id":"policy-16","file":"policy-16.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-17","file":"policy-17.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-18","file":"policy-18.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-19","file":"policy-19.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-20","file":"policy-20.ttl","expected":{"valid":false,"validationResults":["The operands of odrl:or and odrl:and are not a list"],"conflicts":[]},"note":"The operands of the logical constraint are not an RDF list. The ODRL IM says that the operand is a list of constraints. We corrected the same case in odrlapi-samples/sample024, but the odrl-validator test config expects this policy to be valid."},
-  {"id":"policy-21","file":"policy-21.ttl","expected":{"valid":false,"validationResults":["The operands of odrl:and are not a list"],"conflicts":[]},"note":"The operands of the logical constraint are not an RDF list. The ODRL IM says that the operand is a list of constraints. We corrected the same case in odrlapi-samples/sample024, but the odrl-validator test config expects this policy to be valid."},
-  {"id":"policy-22","file":"policy-22.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-23","file":"policy-23.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-24","file":"policy-24.ttl","expected":{"valid":false,"validationResults":["Several right operands: with isAnyOf/isNoneOf the values must be given as one list, not as several odrl:rightOperand values"],"conflicts":[]}},
-  {"id":"policy-25","file":"policy-25.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-26","file":"policy-26.ttl","expected":{"valid":false,"validationResults":["Several right operands: with isAnyOf/isNoneOf the values must be given as one list, not as several odrl:rightOperand values"],"conflicts":[]}},
-  {"id":"policy-27","file":"policy-27.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-28","file":"policy-28.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}},
-  {"id":"policy-29","file":"policy-29.ttl","expected":{"valid":true,"validationResults":[],"conflicts":[]}}
+  {
+    "id": "policy-1",
+    "file": "policy-1.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R11",
+      "R25"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule without action",
+        "Permission without target"
+      ],
+      "conflicts": []
+    },
+    "justification": "Empty permission without action and target"
+  },
+  {
+    "id": "policy-2",
+    "file": "policy-2.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R11",
+      "R27"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule without action",
+        "Prohibition without target"
+      ],
+      "conflicts": []
+    },
+    "justification": "Empty prohibition without action and target"
+  },
+  {
+    "id": "policy-3",
+    "file": "policy-3.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R25"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Permission without target"
+      ],
+      "conflicts": []
+    },
+    "justification": "Permission without target"
+  },
+  {
+    "id": "policy-4",
+    "file": "policy-4.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R27"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Prohibition without target"
+      ],
+      "conflicts": []
+    },
+    "justification": "Prohibition without target"
+  },
+  {
+    "id": "policy-5",
+    "file": "policy-5.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R25"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Permission without target"
+      ],
+      "conflicts": []
+    },
+    "justification": "Permission without target"
+  },
+  {
+    "id": "policy-6",
+    "file": "policy-6.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R27"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Prohibition without target"
+      ],
+      "conflicts": []
+    },
+    "justification": "Prohibition without target"
+  },
+  {
+    "id": "policy-7",
+    "file": "policy-7.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R25"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Permission without target"
+      ],
+      "conflicts": []
+    },
+    "justification": "Permission without target"
+  },
+  {
+    "id": "policy-8",
+    "file": "policy-8.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R11",
+      "R25"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Valid permission with action and asset"
+  },
+  {
+    "id": "policy-9",
+    "file": "policy-9.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R51",
+      "R52"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Valid constraint with correct datetime operator and right operand"
+  },
+  {
+    "id": "policy-10",
+    "file": "policy-10.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R51",
+      "R52"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Valid constraint with correct datetime operator and right operand"
+  },
+  {
+    "id": "policy-11",
+    "file": "policy-11.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R51",
+      "R52"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Valid constraint with correct datetime operator and right operand"
+  },
+  {
+    "id": "policy-12",
+    "file": "policy-12.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R51",
+      "R52"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Valid constraint with correct datetime operator and right operand"
+  },
+  {
+    "id": "policy-13",
+    "file": "policy-13.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R51",
+      "R52"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Valid constraint with correct datetime operator and right operand"
+  },
+  {
+    "id": "policy-14",
+    "file": "policy-14.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R51",
+      "R52"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Valid constraint with correct datetime operator and right operand"
+  },
+  {
+    "id": "policy-15",
+    "file": "policy-15.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R43"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Logical constraint operands are not a list"
+      ],
+      "conflicts": []
+    },
+    "justification": "The operands of the logical constraint are not an RDF list"
+  },
+  {
+    "id": "policy-16",
+    "file": "policy-16.ttl",
+    "category": "Party",
+    "requirements": [
+      "R101"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The assignee is a PartyCollection with an IRI as source"
+  },
+  {
+    "id": "policy-17",
+    "file": "policy-17.ttl",
+    "category": "Asset",
+    "requirements": [
+      "R105"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The target is an AssetCollection with an IRI as source"
+  },
+  {
+    "id": "policy-18",
+    "file": "policy-18.ttl",
+    "category": "Asset",
+    "requirements": [
+      "R101",
+      "R105"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The assignee is a PartyCollection and the target is an AssetCollection, both with an IRI as source"
+  },
+  {
+    "id": "policy-19",
+    "file": "policy-19.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R26"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a duty to compensate"
+  },
+  {
+    "id": "policy-20",
+    "file": "policy-20.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R43"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Logical constraint operands are not a list"
+      ],
+      "conflicts": []
+    },
+    "justification": "The operands of the nested odrl:or and odrl:and are not RDF lists"
+  },
+  {
+    "id": "policy-21",
+    "file": "policy-21.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R43"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Logical constraint operands are not a list"
+      ],
+      "conflicts": []
+    },
+    "justification": "The operands of the logical constraint are not an RDF list"
+  },
+  {
+    "id": "policy-22",
+    "file": "policy-22.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R51",
+      "R52"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:dateTime can be an xsd:date"
+  },
+  {
+    "id": "policy-23",
+    "file": "policy-23.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R77",
+      "R78"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "odrl:purpose with eq and an IRI as rightOperand"
+  },
+  {
+    "id": "policy-24",
+    "file": "policy-24.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R38",
+      "R39"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Several rightOperands instead of a list"
+      ],
+      "conflicts": []
+    },
+    "justification": "isAnyOf with two odrl:rightOperand values instead of one list"
+  },
+  {
+    "id": "policy-25",
+    "file": "policy-25.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R77",
+      "R78"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "odrl:purpose with isA and an IRI as rightOperand"
+  },
+  {
+    "id": "policy-26",
+    "file": "policy-26.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R38",
+      "R39"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Several rightOperands instead of a list"
+      ],
+      "conflicts": []
+    },
+    "justification": "isNoneOf with two odrl:rightOperand values instead of one list"
+  },
+  {
+    "id": "policy-27",
+    "file": "policy-27.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R55",
+      "R56"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "odrl:deliveryChannel with eq and an IRI as rightOperand"
+  },
+  {
+    "id": "policy-28",
+    "file": "policy-28.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N5"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "A rule with two actions is split into two rules, one for each action"
+  },
+  {
+    "id": "policy-29",
+    "file": "policy-29.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Compact policy: the action is at policy level and it is copied to the rule"
+  }
 ]

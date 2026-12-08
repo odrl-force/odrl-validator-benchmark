@@ -11,4 +11,4 @@
         odrl:target <http://example.com/music/1999.mp3>, <http://example.com/music/PurpleRain.mp3> ;
         odrl:assigner <http://example.com/org/sony-music> ;
         odrl:action odrl:play, odrl:stream
-    ] .
+    ]

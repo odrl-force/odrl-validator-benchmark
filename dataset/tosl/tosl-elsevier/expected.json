@@ -1,0 +1,281 @@
+[
+  {
+    "id": "API_Service_Agreement_2017",
+    "file": "API_Service_Agreement_2017.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4",
+      "N5"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The whole agreement. It uses TOSL actions, TOSL leftOperands and TOSL properties on the policy (tosl:onDispute) and on a permission (tosl:trigger)"
+  },
+  {
+    "id": "elsevier_01_permission01",
+    "file": "elsevier_01_permission01.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 1.1. Permission to use the service with a duty to consent (tosl:consent, tosl:consentType)"
+  },
+  {
+    "id": "elsevier_02_permission02",
+    "file": "elsevier_02_permission02.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 1.2. Permission to modify the agreement with a duty to inform and two duties linked with tosl:trigger, a property of the TOSL profile"
+  },
+  {
+    "id": "elsevier_03_permission03",
+    "file": "elsevier_03_permission03.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 1.3. Permission to use with a refinement on tosl:compliance and a duty to inform by email"
+  },
+  {
+    "id": "elsevier_04_permission04",
+    "file": "elsevier_04_permission04.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 2.1. Permission with the TOSL action tosl:terminate and constraints on tosl:justification"
+  },
+  {
+    "id": "elsevier_05_permission05",
+    "file": "elsevier_05_permission05.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N5",
+      "R13"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 2.2. Permission with three actions (odrl:modify, tosl:terminate, tosl:remove), it is split into one rule for each action"
+  },
+  {
+    "id": "elsevier_06_permission06",
+    "file": "elsevier_06_permission06.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 2.3. Permission with the TOSL action tosl:terminate and a constraint on tosl:inactivityPeriod"
+  },
+  {
+    "id": "elsevier_07_permission07",
+    "file": "elsevier_07_permission07.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 3.1.1. Permission to use with a refinement on tosl:compliance"
+  },
+  {
+    "id": "elsevier_08_permission08",
+    "file": "elsevier_08_permission08.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R79",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 3.1.2. Permission to use with a constraint on odrl:recipient"
+  },
+  {
+    "id": "elsevier_09_permission09",
+    "file": "elsevier_09_permission09.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 3.1.3. Permission to use with a refinement on the TOSL leftOperand tosl:effect"
+  },
+  {
+    "id": "elsevier_10_prohibition01",
+    "file": "elsevier_10_prohibition01.ttl",
+    "category": "Profile",
+    "requirements": [
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 3.1.4. Prohibition to distribute the service"
+  },
+  {
+    "id": "elsevier_11_liability01",
+    "file": "elsevier_11_liability01.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 3.2. Permission to use with a duty to consent. The asset uses tosl:limitationOfLiability, a property of the TOSL profile"
+  },
+  {
+    "id": "elsevier_12_permission10",
+    "file": "elsevier_12_permission10.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N5",
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 3.3. Permission and duty with three targets, they are split into one rule for each target"
+  },
+  {
+    "id": "elsevier_13_permission11",
+    "file": "elsevier_13_permission11.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "R67",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 3.4. Permission to display with a refinement on odrl:media and a duty with a refinement on tosl:licensingType"
+  },
+  {
+    "id": "elsevier_14_prohibition02",
+    "file": "elsevier_14_prohibition02.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 4. Prohibition with the TOSL action tosl:procedure. The asset uses tosl:limitationOfLiability, a property of the TOSL profile"
+  },
+  {
+    "id": "elsevier_15_permission12",
+    "file": "elsevier_15_permission12.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 5. Two permissions with the TOSL action tosl:terminate and duties to inform"
+  },
+  {
+    "id": "elsevier_16_litigation01",
+    "file": "elsevier_16_litigation01.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Clause 6. Permission to use with a duty to consent. The policy uses tosl:onDispute, a property of the TOSL profile"
+  }
+]

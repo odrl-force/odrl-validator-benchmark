@@ -1,0 +1,21 @@
+@prefix : <http://example.com/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# odrl:deliveryChannel
+# IRI, a string, or a list of these
+
+:policy1 a odrl:Policy ;
+    odrl:permission :perm1 .
+
+:perm1 a odrl:Permission ;
+    odrl:action odrl:distribute ;
+    odrl:target :file1 ;
+    odrl:constraint :constraint1 .
+
+:constraint1 a odrl:Constraint ;
+    odrl:leftOperand odrl:deliveryChannel ;
+    odrl:operator odrl:eq ;
+    odrl:rightOperand 1 .
+
+:file1 a odrl:Asset .

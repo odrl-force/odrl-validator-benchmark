@@ -1,0 +1,21 @@
+@prefix : <http://example.com/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# odrl:timeInterval
+# xsd:duration
+
+:policy1 a odrl:Policy ;
+    odrl:permission :perm1 .
+
+:perm1 a odrl:Permission ;
+    odrl:action odrl:use ;
+    odrl:target :file1 ;
+    odrl:constraint :constraint1 .
+
+:constraint1 a odrl:Constraint ;
+    odrl:leftOperand odrl:timeInterval ;
+    odrl:operator odrl:eq ;
+    odrl:rightOperand "2026-12-31T00:00:00"^^xsd:dateTime .
+
+:file1 a odrl:Asset .

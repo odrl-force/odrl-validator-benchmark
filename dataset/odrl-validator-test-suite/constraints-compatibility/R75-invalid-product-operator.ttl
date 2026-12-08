@@ -1,0 +1,20 @@
+@prefix : <http://example.com/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+# odrl:product only allows eq, neq, isA, isAnyOf and isNoneOf, and here it is odrl:lt
+:policy1 a odrl:Set ;
+    odrl:permission :perm1 .
+
+:perm1 a odrl:Permission ;
+    odrl:assignee :alice ;
+    odrl:action odrl:use ;
+    odrl:target :file1 ;
+    odrl:constraint [
+        a odrl:Constraint ;
+        odrl:leftOperand odrl:product ;
+        odrl:operator odrl:lt ;
+        odrl:rightOperand :publication
+    ] .
+
+:alice a odrl:Party .
+:file1 a odrl:Asset .

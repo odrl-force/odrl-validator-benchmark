@@ -1,85 +1,1546 @@
 [
-  { "id": "sample000", "file": "sample000.ttl", "expected": { "valid": false, "validationResults": ["warn a no-policy"], "conflicts": [] } },
-  { "id": "sample001", "file": "sample001.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample002", "file": "sample002.ttl", "expected": { "valid": false, "validationResults": ["policy without rules"], "conflicts": [] } },
-  { "id": "sample003", "file": "sample003.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample004", "file": "sample004.ttl", "expected": { "valid": false, "validationResults": ["Policy with no identifier"], "conflicts": [] } },
-  { "id": "sample005", "file": "sample005.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample006", "file": "sample006.ttl", "expected": { "valid": false, "validationResults": ["missing assigner in Offer"], "conflicts": [] } },
-  { "id": "sample007", "file": "sample007.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample008", "file": "sample008.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample009", "file": "sample009.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample010", "file": "sample010.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample011", "file": "sample011.ttl", "expected": { "valid": false, "validationResults": ["missing assigner in Agreement"], "conflicts": [] } },
-  { "id": "sample012", "file": "sample012.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample013", "file": "sample013.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample014", "file": "sample014.ttl", "expected": { "valid": false, "validationResults": ["missing assignee in Agreement"], "conflicts": [] } },
-  { "id": "sample015", "file": "sample015.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample016", "file": "sample016.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample017", "file": "sample017.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample018", "file": "sample018.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample019", "file": "sample019.ttl", "expected": { "valid": false, "validationResults": ["missing assignee in an Agreement Prohibition"], "conflicts": [] } },
-  { "id": "sample020", "file": "sample020.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample021", "file": "sample021.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample022", "file": "sample022.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample023", "file": "sample023.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample024", "file": "sample024.ttl", "expected": { "valid": false, "validationResults": ["The leftOperand is a literal (\"media\"), not an IRI: unknown element in LeftOperand"], "conflicts": [] } },
-  { "id": "sample025", "file": "sample025.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample026", "file": "sample026.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample027", "file": "sample027.ttl", "expected": { "valid": false, "validationResults": ["constraint lacks left operand"], "conflicts": [] } },
-  { "id": "sample028", "file": "sample028.ttl", "expected": { "valid": false, "validationResults": ["constraint lacks left operand"], "conflicts": [] } },
-  { "id": "sample029", "file": "sample029.ttl", "expected": { "valid": false, "validationResults": ["constraint has two left operands"], "conflicts": [] } },
-  { "id": "sample030", "file": "sample030.ttl", "expected": { "valid": false, "validationResults": ["constraint lacks operator"], "conflicts": [] } },
-  { "id": "sample031", "file": "sample031.ttl", "expected": { "valid": false, "validationResults": ["permission has no asset"], "conflicts": [] } },
-  { "id": "sample032", "file": "sample032.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample033", "file": "sample033.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample034", "file": "sample034.ttl", "expected": { "valid": false, "validationResults": ["The action is a literal (\"reproduce\"), not an IRI: unknown action"], "conflicts": [] } },
-  { "id": "sample035", "file": "sample035.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample036", "file": "sample036.ttl", "expected": { "valid": false, "validationResults": ["The remedy is a prohibition, but a remedy must be a duty"], "conflicts": [] } },
-  { "id": "sample037", "file": "sample037.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] }, "uncertain": true },
-  { "id": "sample038", "file": "sample038.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] }, "uncertain": true },
-  { "id": "sample039", "file": "sample039.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] }, "uncertain": true },
-  { "id": "sample040", "file": "sample040.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] }, "uncertain": true },
-  { "id": "sample041", "file": "sample041.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample042", "file": "sample042.ttl", "expected": { "valid": false, "validationResults": ["constraint lacks right operand"], "conflicts": [] } },
-  { "id": "sample043", "file": "sample043.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample044", "file": "sample044.ttl", "expected": { "valid": false, "validationResults": ["right operand reference to a literal"], "conflicts": [] } },
-  { "id": "sample045", "file": "sample045.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample046", "file": "sample046.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample047", "file": "sample047.ttl", "expected": { "valid": false, "validationResults": ["inheritance must not be circular"], "conflicts": [] } },
-  { "id": "sample048", "file": "sample048.ttl", "expected": { "valid": false, "validationResults": ["inheritance must not be circular"], "conflicts": [] } },
-  { "id": "sample049", "file": "sample049.ttl", "expected": { "valid": false, "validationResults": ["inheritsFrom refers to a nonexisting policy"], "conflicts": [] }, "uncertain": true },
-  { "id": "sample050", "file": "sample050.ttl", "expected": { "valid": false, "validationResults": ["inheritsFrom refers to a non-URI"], "conflicts": [] }, "uncertain": true },
-  { "id": "sample051", "file": "sample051.ttl", "expected": { "valid": false, "validationResults": ["The rule is both a permission and a prohibition"], "conflicts": [] } },
-  { "id": "sample052", "file": "sample052.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample053", "file": "sample053.ttl", "expected": { "valid": false, "validationResults": ["The leftOperand is a literal (\"media\"), not an IRI: unknown element in LeftOperand"], "conflicts": [] } },
-  { "id": "sample054", "file": "sample054.ttl", "expected": { "valid": false, "validationResults": ["values in the list of the operands must be constraints."], "conflicts": [] } },
-  { "id": "sample055", "file": "sample055.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample056", "file": "sample056.ttl", "expected": { "valid": false, "validationResults": ["The action is defined in a profile that is not loaded: unknown action"], "conflicts": [] } },
-  { "id": "sample057", "file": "sample057.ttl", "expected": { "valid": false, "validationResults": ["unknown action"], "conflicts": [] } },
-  { "id": "sample058", "file": "sample058.ttl", "expected": { "valid": false, "validationResults": ["unknown element in LeftOperand"], "conflicts": [] } },
-  { "id": "sample059", "file": "sample059.ttl", "expected": { "valid": false, "validationResults": ["The leftOperand is defined in a profile that is not loaded: unknown element in LeftOperand"], "conflicts": [] } },
-  { "id": "sample060", "file": "sample060.ttl", "expected": { "valid": false, "validationResults": ["unknown element in operator"], "conflicts": [] } },
-  { "id": "sample061", "file": "sample061.ttl", "expected": { "valid": false, "validationResults": ["The operator is defined in a profile that is not loaded: unknown element in operator"], "conflicts": [] } },
-  { "id": "sample062", "file": "sample062.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample063", "file": "sample063.ttl", "expected": { "valid": false, "validationResults": ["The conflict strategy is defined in a profile that is not loaded: unknown conflict strategy"], "conflicts": [] } },
-  { "id": "sample064", "file": "sample064.ttl", "expected": { "valid": false, "validationResults": ["strange conflict strategy"], "conflicts": [] } },
-  { "id": "sample065", "file": "sample065.ttl", "expected": { "valid": false, "validationResults": ["asset collection lacks source"], "conflicts": [] } },
-  { "id": "sample066", "file": "sample066.ttl", "expected": { "valid": false, "validationResults": ["party collection lacks source"], "conflicts": [] } },
-  { "id": "sample067", "file": "sample067.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample068", "file": "sample068.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample069", "file": "sample069.ttl", "expected": { "valid": false, "validationResults": ["wrong refinement"], "conflicts": [] } },
-  { "id": "sample070", "file": "sample070.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample071", "file": "sample071.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample072", "file": "sample072.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample073", "file": "sample073.ttl", "expected": { "valid": false, "validationResults": ["a remedy must not refer to a Duty that includes a consequence Duty"], "conflicts": [] } },
-  { "id": "sample074", "file": "sample074.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample075", "file": "sample075.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample076", "file": "sample076.ttl", "expected": { "valid": false, "validationResults": ["rightOperand is a blank node"], "conflicts": [] } },
-  { "id": "sample077", "file": "sample077.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample078", "file": "sample078.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample079", "file": "sample079.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample080", "file": "sample080.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample081", "file": "sample081.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } },
-  { "id": "sample082", "file": "sample082.ttl", "expected": { "valid": true, "validationResults": [], "conflicts": [] } }
+    {
+        "id": "sample000",
+        "file": "sample000.ttl",
+        "category": "Policy",
+        "requirements": [
+            "R01"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "No policy"
+            ],
+            "conflicts": []
+        },
+        "justification": "The file contains only a comment, so there are no triples and no Policy"
+    },
+    {
+        "id": "sample001",
+        "file": "sample001.ttl",
+        "category": "Policy",
+        "requirements": [
+            "R02",
+            "R11",
+            "R25"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Minimal valid policy: one permission with action and target"
+    },
+    {
+        "id": "sample002",
+        "file": "sample002.ttl",
+        "category": "Policy",
+        "requirements": [
+            "R02"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Policy without rules"
+            ],
+            "conflicts": []
+        },
+        "justification": "A Policy must have at least one permission, prohibition or obligation"
+    },
+    {
+        "id": "sample003",
+        "file": "sample003.ttl",
+        "category": "Policy",
+        "requirements": [
+            "R09",
+            "R10",
+            "R107"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Policy typed as both Offer and Agreement"
+            ],
+            "conflicts": []
+        },
+        "justification": "Typed as both Offer and Agreement. A policy class must be disjoint"
+    },
+    {
+        "id": "sample004",
+        "file": "sample004.ttl",
+        "category": "Policy",
+        "requirements": [
+            "R03"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Policy without IRI"
+            ],
+            "conflicts": []
+        },
+        "justification": "The policy is a blank node, but a Policy must be identified by an IRI"
+    },
+    {
+        "id": "sample005",
+        "file": "sample005.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R15",
+            "R16"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Target is a literal"
+            ],
+            "conflicts": []
+        },
+        "justification": "The target is a literal instead of an Asset"
+    },
+    {
+        "id": "sample006",
+        "file": "sample006.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R09"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Offer rule without assigner"
+            ],
+            "conflicts": []
+        },
+        "justification": "Every rule in an Offer must have one assigner"
+    },
+    {
+        "id": "sample007",
+        "file": "sample007.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R10"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Agreement with assigner and assignee in the rule"
+    },
+    {
+        "id": "sample008",
+        "file": "sample008.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "R10",
+            "N4"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Assigner and assignee are on the policy (compact policy)"
+    },
+    {
+        "id": "sample009",
+        "file": "sample009.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "R10",
+            "N4"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Assigner in the rule and assignee on the policy (compact policy)"
+    },
+    {
+        "id": "sample010",
+        "file": "sample010.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "R10",
+            "N4"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Assigner on the policy and assignee in the rule (compact policy)"
+    },
+    {
+        "id": "sample011",
+        "file": "sample011.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R10"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Agreement rule without assigner"
+            ],
+            "conflicts": []
+        },
+        "justification": "Agreement rule without assigner"
+    },
+    {
+        "id": "sample012",
+        "file": "sample012.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N1"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Assigner specified externally"
+    },
+    {
+        "id": "sample013",
+        "file": "sample013.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N1"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Assignee specified externally"
+    },
+    {
+        "id": "sample014",
+        "file": "sample014.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R10"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Agreement rule without assignee"
+            ],
+            "conflicts": []
+        },
+        "justification": "Agreement rule without assignee"
+    },
+    {
+        "id": "sample015",
+        "file": "sample015.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N5"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Permission with two assignees (Compound rule)"
+    },
+    {
+        "id": "sample016",
+        "file": "sample016.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R11",
+            "R25",
+            "R27"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Permission and prohibition over the same asset, but different actions"
+    },
+    {
+        "id": "sample017",
+        "file": "sample017.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R09"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Every rule in an Offer must have exactly one assigner"
+    },
+    {
+        "id": "sample018",
+        "file": "sample018.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N4"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Assigner specified in the policy"
+    },
+    {
+        "id": "sample019",
+        "file": "sample019.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R10"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Agreement rule without assignee"
+            ],
+            "conflicts": []
+        },
+        "justification": "Agreement rule prohibition without assignee"
+    },
+    {
+        "id": "sample020",
+        "file": "sample020.ttl",
+        "category": "Constraint compatibility",
+        "requirements": [
+            "R52"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Wrong rightOperand datatype for odrl:dateTime"
+            ],
+            "conflicts": []
+        },
+        "justification": "The vocabulary specifies that the rightOperand for odrl:dateTime must be xsd:date or xsd:dateTime, but the policy uses xsd:string"
+    },
+    {
+        "id": "sample021",
+        "file": "sample021.ttl",
+        "category": "Policy",
+        "requirements": [
+            "R07"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "odrl:conflict inside a rule"
+            ],
+            "conflicts": []
+        },
+        "justification": "odrl:conflict is a property of a Policy, but it is inside a rule, which the closed rule shape does not allow"
+    },
+    {
+        "id": "sample021-fixed",
+        "file": "sample021-fixed.ttl",
+        "category": "Inconsistency",
+        "requirements": [
+            "I2"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": [
+                "Permission and prohibition with the same action, target and assignee"
+            ]
+        },
+        "justification": "The permission and prohibition have the same assignee, target and action, so they are in conflict"
+    },
+    {
+        "id": "sample022",
+        "file": "sample022.ttl",
+        "category": "Action",
+        "requirements": [
+            "R34",
+            "R114"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Action with a refinement correctly specified"
+    },
+    {
+        "id": "sample023",
+        "file": "sample023.ttl",
+        "category": "Action",
+        "requirements": [
+            "R34",
+            "R114"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Action with a refinement correctly specified"
+    },
+    {
+        "id": "sample024",
+        "file": "sample024.ttl",
+        "category": "Action",
+        "requirements": [
+            "R34",
+            "R114"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "leftOperand is a literal",
+                "Logical constraint operands are not a list"
+            ],
+            "conflicts": []
+        },
+        "justification": "Action with a refinement incorrectly specified"
+    },
+    {
+        "id": "sample025",
+        "file": "sample025.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R26",
+            "R30"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Party is a literal",
+                "Unknown property in a rule"
+            ],
+            "conflicts": []
+        },
+        "justification": "Duty parties are not correctly specified"
+    },
+    {
+        "id": "sample026",
+        "file": "sample026.ttl",
+        "category": "Constraint compatibility",
+        "requirements": [
+            "R52"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Wrong rightOperand datatype for odrl:dateTime"
+            ],
+            "conflicts": []
+        },
+        "justification": "The vocabulary specifies that the rightOperand for odrl:dateTime must be xsd:date or xsd:dateTime, but the policy uses xsd:string"
+    },
+    {
+        "id": "sample027",
+        "file": "sample027.ttl",
+        "category": "Constraint",
+        "requirements": [
+            "R36"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Constraint without leftOperand"
+            ],
+            "conflicts": []
+        },
+        "justification": "Constraint without leftOperand"
+    },
+    {
+        "id": "sample028",
+        "file": "sample028.ttl",
+        "category": "Constraint",
+        "requirements": [
+            "R36"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Constraint without leftOperand"
+            ],
+            "conflicts": []
+        },
+        "justification": "Constraint without leftOperand"
+    },
+    {
+        "id": "sample029",
+        "file": "sample029.ttl",
+        "category": "Constraint",
+        "requirements": [
+            "R36"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Constraint with two leftOperands",
+                "Unknown leftOperand",
+                "Wrong rightOperand datatype for odrl:dateTime"
+            ],
+            "conflicts": []
+        },
+        "justification": "Constraint with two leftOperands"
+    },
+    {
+        "id": "sample030",
+        "file": "sample030.ttl",
+        "category": "Constraint",
+        "requirements": [
+            "R37"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Constraint without operator",
+                "Wrong rightOperand datatype for odrl:dateTime"
+            ],
+            "conflicts": []
+        },
+        "justification": "Constraint without operator"
+    },
+    {
+        "id": "sample031",
+        "file": "sample031.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R25"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Permission without target"
+            ],
+            "conflicts": []
+        },
+        "justification": "A Permission must have one odrl:target"
+    },
+    {
+        "id": "sample032",
+        "file": "sample032.ttl",
+        "category": "Syntax",
+        "requirements": [],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Turtle syntax error"
+            ],
+            "conflicts": []
+        },
+        "justification": "The file is not a valid RDF document"
+    },
+    {
+        "id": "sample032-fixed",
+        "file": "sample032-fixed.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N1",
+            "R25",
+            "R121"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Asset specified externally"
+    },
+    {
+        "id": "sample033",
+        "file": "sample033.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R02",
+            "R25",
+            "R27"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Permission and prohibition over the same asset, but not assigned to any party"
+    },
+    {
+        "id": "sample034",
+        "file": "sample034.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R12",
+            "R13",
+            "R34"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Action is a literal"
+            ],
+            "conflicts": []
+        },
+        "justification": "An action must be part of the ODRL Vocabulary or typed as odrl:Action in a profile"
+    },
+    {
+        "id": "sample035",
+        "file": "sample035.ttl",
+        "category": "Constraint compatibility",
+        "requirements": [
+            "R52",
+            "R26",
+            "R30"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Party is a literal",
+                "Unknown property in a rule",
+                "Wrong rightOperand datatype for odrl:dateTime"
+            ],
+            "conflicts": []
+        },
+        "justification": "The vocabulary specifies that the rightOperand for odrl:dateTime must be xsd:date or xsd:dateTime, but the policy uses xsd:string"
+    },
+    {
+        "id": "sample036",
+        "file": "sample036.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R28"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Remedy is not a Duty",
+                "Rule inside another rule"
+            ],
+            "conflicts": []
+        },
+        "justification": "A remedy must point to a Duty, but the policy uses a prohibition as a remedy"
+    },
+    {
+        "id": "sample037",
+        "file": "sample037.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N1",
+            "N4",
+            "R20"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "The same assigner is given in the policy, in the rule and with odrl:assignerOf. After normalization the rule has one assigner"
+    },
+    {
+        "id": "sample038",
+        "file": "sample038.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N1",
+            "N4",
+            "N5",
+            "R20"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "The policy and the rule have different assigners. After normalization the rule has two assigners and is split into two rules, one per assigner"
+    },
+    {
+        "id": "sample039",
+        "file": "sample039.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N1",
+            "N4",
+            "N5",
+            "R20"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "The policy and the rule have different assignees. After normalization the rule has two assignees and is split into two rules, one per assignee"
+    },
+    {
+        "id": "sample040",
+        "file": "sample040.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N1",
+            "N4",
+            "N5",
+            "R20"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "The policy and the rule have different assigners with the normalization process the rule is split into two rules, one per unique assigner"
+    },
+    {
+        "id": "sample041",
+        "file": "sample041.ttl",
+        "category": "Party",
+        "requirements": [
+            "R10",
+            "R18",
+            "R21",
+            "R122"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Assigner and assignee are blank nodes with rdf:value"
+    },
+    {
+        "id": "sample042",
+        "file": "sample042.ttl",
+        "category": "Constraint",
+        "requirements": [
+            "R23",
+            "R38"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Constraint without rightOperand"
+            ],
+            "conflicts": []
+        },
+        "justification": "Constraint without rightOperand or rightOperandReference"
+    },
+    {
+        "id": "sample043",
+        "file": "sample043.ttl",
+        "category": "Constraint",
+        "requirements": [
+            "R38",
+            "R40"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Constraint with a rightOperandReference that is an IRI"
+    },
+    {
+        "id": "sample044",
+        "file": "sample044.ttl",
+        "category": "Constraint",
+        "requirements": [
+            "R23",
+            "R40"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "rightOperandReference is a literal"
+            ],
+            "conflicts": []
+        },
+        "justification": "The rightOperandReference is a literal, but it must be an IRI"
+    },
+    {
+        "id": "sample045",
+        "file": "sample045.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N3",
+            "N4",
+            "R10"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "sample045b inherits the assigner from sample045, so its rule has assigner and assignee"
+    },
+    {
+        "id": "sample046",
+        "file": "sample046.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N3"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Nested inheritance (C from B, B from A) and inheritance from two policies (D from E and B)"
+    },
+    {
+        "id": "sample047",
+        "file": "sample047.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N3",
+            "R111"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Circular inheritance"
+            ],
+            "conflicts": []
+        },
+        "justification": "sample047 and sample047b inherit from each other, so the inheritance is circular"
+    },
+    {
+        "id": "sample048",
+        "file": "sample048.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N3",
+            "R111"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Circular inheritance"
+            ],
+            "conflicts": []
+        },
+        "justification": "sample048, sample048b and sample048c form an inheritance cycle"
+    },
+    {
+        "id": "sample049",
+        "file": "sample049.ttl",
+        "category": "Policy",
+        "requirements": [
+            "R06"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Parent policy not available"
+            ],
+            "conflicts": []
+        },
+        "justification": "inheritFrom refers to a policy that is not in the document"
+    },
+    {
+        "id": "sample050",
+        "file": "sample050.ttl",
+        "category": "Policy",
+        "requirements": [
+            "R06"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Parent policy is a literal"
+            ],
+            "conflicts": []
+        },
+        "justification": "inheritFrom is a literal, not a policy"
+    },
+    {
+        "id": "sample051",
+        "file": "sample051.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R108"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Rule typed as both Permission and Prohibition"
+            ],
+            "conflicts": []
+        },
+        "justification": "The permission is typed as both Permission and Prohibition, which are disjoint"
+    },
+    {
+        "id": "sample052",
+        "file": "sample052.ttl",
+        "category": "Action",
+        "requirements": [
+            "R34",
+            "R114",
+            "R43",
+            "R44"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Action refinement with a logical constraint (odrl:xone) over a list of two constraints (example 14 in the IM)"
+    },
+    {
+        "id": "sample053",
+        "file": "sample053.ttl",
+        "category": "Constraint",
+        "requirements": [
+            "R23",
+            "R41"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Constraint without leftOperand, operator and rightOperand",
+                "leftOperand is a literal"
+            ],
+            "conflicts": []
+        },
+        "justification": "The constraint only has p1:unknown, which is not an ODRL operand, and the profile is not loaded. C1 also has a literal leftOperand"
+    },
+    {
+        "id": "sample054",
+        "file": "sample054.ttl",
+        "category": "Constraint",
+        "requirements": [
+            "R41",
+            "R43",
+            "R44"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Logical constraint operand is not a Constraint",
+                "leftOperand is a literal"
+            ],
+            "conflicts": []
+        },
+        "justification": "C1 in the odrl:xone list is not a Constraint, and C2 has a literal leftOperand"
+    },
+    {
+        "id": "sample055",
+        "file": "sample055.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R11",
+            "R41"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Rule without action",
+                "Unknown leftOperand"
+            ],
+            "conflicts": []
+        },
+        "justification": "The action is inside the target (AssetCollection), not in the rule, so the rule has no action. odrl:runningTime is not in the ODRL vocabulary and the profile is not loaded"
+    },
+    {
+        "id": "sample056",
+        "file": "sample056.ttl",
+        "category": "Profile",
+        "requirements": [
+            "R13",
+            "R122"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Unknown action"
+            ],
+            "conflicts": []
+        },
+        "justification": "Unknown action. The profile is declared but not loaded, so the action cannot be checked"
+    },
+    {
+        "id": "sample057",
+        "file": "sample057.ttl",
+        "category": "Profile",
+        "requirements": [
+            "R13",
+            "R32"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Unknown action"
+            ],
+            "conflicts": []
+        },
+        "justification": "Unknown action and no profile declared"
+    },
+    {
+        "id": "sample058",
+        "file": "sample058.ttl",
+        "category": "Syntax",
+        "requirements": [],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Turtle syntax error"
+            ],
+            "conflicts": []
+        },
+        "justification": "';' is missing after the action, so the file is not valid Turtle"
+    },
+    {
+        "id": "sample058-fixed",
+        "file": "sample058-fixed.ttl",
+        "category": "Profile",
+        "requirements": [
+            "R41"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Unknown leftOperand"
+            ],
+            "conflicts": []
+        },
+        "justification": "Unknown leftOperand. The profile is not declared and loaded, so the leftOperand cannot be checked"
+    },
+    {
+        "id": "sample059",
+        "file": "sample059.ttl",
+        "category": "Profile",
+        "requirements": [
+            "R41"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Unknown leftOperand"
+            ],
+            "conflicts": []
+        },
+        "justification": "Unknown leftOperand. The profile is declared but not loaded, so the leftOperand cannot be checked"
+    },
+    {
+        "id": "sample060",
+        "file": "sample060.ttl",
+        "category": "Syntax",
+        "requirements": [],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Turtle syntax error"
+            ],
+            "conflicts": []
+        },
+        "justification": "';' is missing after the action, so the file is not valid Turtle"
+    },
+    {
+        "id": "sample060-fixed",
+        "file": "sample060-fixed.ttl",
+        "category": "Profile",
+        "requirements": [
+            "R42"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Unknown operator",
+                "Operator not allowed for odrl:dateTime",
+                "Wrong rightOperand datatype for odrl:dateTime"
+            ],
+            "conflicts": []
+        },
+        "justification": "Unknown operator. The profile is not declared and loaded, so the operator cannot be checked"
+    },
+    {
+        "id": "sample061",
+        "file": "sample061.ttl",
+        "category": "Profile",
+        "requirements": [
+            "R42"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Unknown operator",
+                "Operator not allowed for odrl:dateTime",
+                "Wrong rightOperand datatype for odrl:dateTime"
+            ],
+            "conflicts": []
+        },
+        "justification": "Unknown operator. The profile is declared but not loaded, so the operator cannot be checked"
+    },
+    {
+        "id": "sample062",
+        "file": "sample062.ttl",
+        "category": "Policy",
+        "requirements": [
+            "R07",
+            "R08"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Conflict strategy odrl:perm on the policy"
+    },
+    {
+        "id": "sample063",
+        "file": "sample063.ttl",
+        "category": "Policy",
+        "requirements": [
+            "R08"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Unknown conflict strategy"
+            ],
+            "conflicts": []
+        },
+        "justification": "Unknown conflict strategy. The profile is declared but not loaded, so the strategy cannot be checked"
+    },
+    {
+        "id": "sample064",
+        "file": "sample064.ttl",
+        "category": "Policy",
+        "requirements": [
+            "R08"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Unknown conflict strategy"
+            ],
+            "conflicts": []
+        },
+        "justification": "Unknown conflict strategy and no profile declared"
+    },
+    {
+        "id": "sample065",
+        "file": "sample065.ttl",
+        "category": "Asset",
+        "requirements": [
+            "R31",
+            "R11",
+            "R41"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Collection with refinement without source",
+                "Rule without action",
+                "Unknown leftOperand"
+            ],
+            "conflicts": []
+        },
+        "justification": "The AssetCollection with refinement has no source. Also, the action is inside the target, so the rule has no action, and odrl:runningTime is not in the ODRL vocabulary"
+    },
+    {
+        "id": "sample066",
+        "file": "sample066.ttl",
+        "category": "Party",
+        "requirements": [
+            "R31",
+            "R11",
+            "R41"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Collection with refinement without source",
+                "Rule without action",
+                "Unknown leftOperand"
+            ],
+            "conflicts": []
+        },
+        "justification": "The PartyCollection with refinement has no source. Also, the action is inside the assignee, so the rule has no action, and foaf:age is not in the ODRL vocabulary"
+    },
+    {
+        "id": "sample067",
+        "file": "sample067.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R11",
+            "R41"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Rule without action",
+                "Unknown leftOperand"
+            ],
+            "conflicts": []
+        },
+        "justification": "The action is inside the assignee (PartyCollection), not in the rule, so the rule has no action. foaf:age is not in the ODRL vocabulary and the profile is not loaded"
+    },
+    {
+        "id": "sample068",
+        "file": "sample068.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R30",
+            "R34",
+            "R114",
+            "N4"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Duty with a consequence whose action has a refinement"
+    },
+    {
+        "id": "sample069",
+        "file": "sample069.ttl",
+        "category": "Constraint",
+        "requirements": [
+            "R38",
+            "R114"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Constraint without rightOperand"
+            ],
+            "conflicts": []
+        },
+        "justification": "The refinement of the compensate action has no rightOperand"
+    },
+    {
+        "id": "sample070",
+        "file": "sample070.ttl",
+        "category": "Syntax",
+        "requirements": [],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Turtle syntax error"
+            ],
+            "conflicts": []
+        },
+        "justification": "'.' is missing at the end of the file, so the file is not valid Turtle"
+    },
+    {
+        "id": "sample070-fixed",
+        "file": "sample070-fixed.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N5"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Two actions and two asset are defined in the same rule, so after normalization the rule is split into four rules, one per combination of action and asset"
+    },
+    {
+        "id": "sample071",
+        "file": "sample071.ttl",
+        "category": "Syntax",
+        "requirements": [],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Turtle syntax error"
+            ],
+            "conflicts": []
+        },
+        "justification": "'.' is missing at the end of the file, so the file is not valid Turtle"
+    },
+    {
+        "id": "sample071-fixed",
+        "file": "sample071-fixed.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N5"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Three actions and two asset are defined in the same rule, so after normalization the rule is split into six rules, one per combination of action and asset"
+    },
+    {
+        "id": "sample072",
+        "file": "sample072.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R10",
+            "R28",
+            "N2"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Prohibition with a remedy"
+    },
+    {
+        "id": "sample073",
+        "file": "sample073.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R28",
+            "R29",
+            "R30",
+            "R52"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Remedy with consequence",
+                "Unknown property in a rule",
+                "Wrong rightOperand datatype for odrl:dateTime"
+            ],
+            "conflicts": []
+        },
+        "justification": "The remedy has a consequence, which is not allowed. Also, odrl:trakingParty is not an ODRL property and the rightOperand of odrl:dateTime is a plain string"
+    },
+    {
+        "id": "sample074",
+        "file": "sample074.ttl",
+        "category": "Party",
+        "requirements": [
+            "R18",
+            "N4",
+            "N5"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Party is a literal"
+            ],
+            "conflicts": []
+        },
+        "justification": "The assignee is a literal, not a Party"
+    },
+    {
+        "id": "sample075",
+        "file": "sample075.ttl",
+        "category": "Rule",
+        "requirements": [
+            "R25",
+            "R27"
+        ],
+        "originalLabel": null,
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Permission and prohibition on the same asset with different actions, so there is no conflict"
+    },
+    {
+        "id": "sample076",
+        "file": "sample076.ttl",
+        "category": "Syntax",
+        "requirements": [],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Turtle syntax error"
+            ],
+            "conflicts": []
+        },
+        "justification": "The rdfs @prefix line has no '.' at the end, so the file is not valid Turtle"
+    },
+    {
+        "id": "sample076-fixed",
+        "file": "sample076-fixed.ttl",
+        "category": "Constraint",
+        "requirements": [
+            "R39"
+        ],
+        "originalLabel": "invalid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "rightOperand is a blank node without value",
+                "Wrong rightOperand datatype for odrl:dateTime"
+            ],
+            "conflicts": []
+        },
+        "justification": "The rightOperand is a blank node, but it must be a literal, IRI, odrl:RightOperand instance, or a list of these"
+    },
+    {
+        "id": "sample077",
+        "file": "sample077.ttl",
+        "category": "Profile",
+        "requirements": [
+            "R41",
+            "R106"
+        ],
+        "originalLabel": null,
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Unknown leftOperand"
+            ],
+            "conflicts": []
+        },
+        "justification": "The leftOperand of the AssetCollection refinement is not in the ODRL vocabulary and the profile is not loaded"
+    },
+    {
+        "id": "sample078",
+        "file": "sample078.ttl",
+        "category": "Profile",
+        "requirements": [
+            "R35"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Actions declared with odrl:includedIn. The permission and the prohibition have different targets, so there is no conflict"
+    },
+    {
+        "id": "sample079",
+        "file": "sample079.ttl",
+        "category": "Profile",
+        "requirements": [
+            "R113"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Actions declared with odrl:implies. The permission and the prohibition have different targets, so there is no conflict"
+    },
+    {
+        "id": "sample080",
+        "file": "sample080.ttl",
+        "category": "Asset",
+        "requirements": [
+            "R25"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Parts of the target declared with odrl:partOf outside the policy"
+    },
+    {
+        "id": "sample081",
+        "file": "sample081.ttl",
+        "category": "Party",
+        "requirements": [
+            "R18"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": true,
+            "validationResults": [],
+            "conflicts": []
+        },
+        "justification": "Members of the assignee declared with odrl:partOf outside the policy"
+    },
+    {
+        "id": "sample082",
+        "file": "sample082.ttl",
+        "category": "Normalization",
+        "requirements": [
+            "N10"
+        ],
+        "originalLabel": "valid",
+        "expected": {
+            "valid": false,
+            "validationResults": [
+                "Replacing policy not available"
+            ],
+            "conflicts": []
+        },
+        "justification": "The policy is replaced (dct:isReplacedBy) by sample005, which is not in the document"
+    }
 ]

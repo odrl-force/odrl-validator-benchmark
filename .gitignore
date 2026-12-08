@@ -11,3 +11,8 @@ validators/odrlapi/licensius/
 validators/odrl-multi-agent-shacl/odrl_shapes.ttl
 validators/odrl-multi-agent-shacl/odrl_shapes.commit
 validators/odrl-multi-agent-shacl/.venv/
+
+# SHACL shapes of AgentODRL, downloaded by validators/agentodrl-shacl/setup.sh
+validators/agentodrl-shacl/ODRL_Rule_Shapes.ttl
+validators/agentodrl-shacl/shapes.commit
+validators/agentodrl-shacl/.venv/

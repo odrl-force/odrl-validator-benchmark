@@ -1,0 +1,20 @@
+@prefix : <http://example.com/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+# odrl:spatialCoordinates
+# Allows eq and neq
+
+:policy1 a odrl:Policy ;
+    odrl:permission :perm1 .
+
+:perm1 a odrl:Permission ;
+    odrl:action odrl:use ;
+    odrl:target :file1 ;
+    odrl:constraint :constraint1 .
+
+:constraint1 a odrl:Constraint ;
+    odrl:leftOperand odrl:spatialCoordinates ;
+    odrl:operator odrl:isA ;
+    odrl:rightOperand "37,-5" .
+
+:file1 a odrl:Asset .

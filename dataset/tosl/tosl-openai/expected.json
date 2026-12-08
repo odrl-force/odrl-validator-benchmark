@@ -1,0 +1,673 @@
+[
+  {
+    "id": "Europe_terms_of_use_2024",
+    "file": "Europe_terms_of_use_2024.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "R87"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Unknown leftOperand",
+        "rightOperand of odrl:spatial is not an IRI"
+      ],
+      "conflicts": []
+    },
+    "justification": "The whole terms. The rightOperand of odrl:spatial is a list of strings, not IRIs, and :hasPaidAccount is a leftOperand that is not in the TOSL profile"
+  },
+  {
+    "id": "openai_01_obligation01",
+    "file": "openai_01_obligation01.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType"
+  },
+  {
+    "id": "openai_02_permission01",
+    "file": "openai_02_permission01.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a refinement on foaf:age, which is a leftOperand of the TOSL profile"
+  },
+  {
+    "id": "openai_03_prohibition01",
+    "file": "openai_03_prohibition01.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N5",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Prohibition with eight actions, it is split into one rule for each action"
+  },
+  {
+    "id": "openai_04_permission02",
+    "file": "openai_04_permission02.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N5",
+      "R13"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with two actions, one of them from TOSL (tosl:allowDownload)"
+  },
+  {
+    "id": "openai_05_permission03",
+    "file": "openai_05_permission03.ttl",
+    "category": "Profile",
+    "requirements": [
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with only ODRL Core terms and TOSL party and asset types"
+  },
+  {
+    "id": "openai_06_permission04",
+    "file": "openai_06_permission04.ttl",
+    "category": "Profile",
+    "requirements": [
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with only ODRL Core terms and TOSL party and asset types"
+  },
+  {
+    "id": "openai_07_liability01",
+    "file": "openai_07_liability01.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType"
+  },
+  {
+    "id": "openai_08_permission05",
+    "file": "openai_08_permission05.ttl",
+    "category": "Profile",
+    "requirements": [
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a refinement on odrl:payAmount"
+  },
+  {
+    "id": "openai_09_permission06",
+    "file": "openai_09_permission06.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a refinement on the TOSL leftOperand tosl:compliance"
+  },
+  {
+    "id": "openai_10_permission07",
+    "file": "openai_10_permission07.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a refinement on the TOSL leftOperand tosl:justification"
+  },
+  {
+    "id": "openai_11_liability02",
+    "file": "openai_11_liability02.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType"
+  },
+  {
+    "id": "openai_12_permission08",
+    "file": "openai_12_permission08.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a refinement on odrl:purpose and a duty with the TOSL action tosl:evaluate"
+  },
+  {
+    "id": "openai_13_permission09",
+    "file": "openai_13_permission09.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a refinement on the TOSL leftOperand tosl:compliance"
+  },
+  {
+    "id": "openai_14_permission10",
+    "file": "openai_14_permission10.ttl",
+    "category": "Profile",
+    "requirements": [
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a constraint on odrl:event and duties to inform and compensate"
+  },
+  {
+    "id": "openai_15_permission11",
+    "file": "openai_15_permission11.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with a constraint on the TOSL leftOperand tosl:compliance"
+  },
+  {
+    "id": "openai_16_permission12",
+    "file": "openai_16_permission12.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the TOSL action tosl:terminate and a constraint on odrl:elapsedTime"
+  },
+  {
+    "id": "openai_17_permission13",
+    "file": "openai_17_permission13.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the TOSL action tosl:terminate"
+  },
+  {
+    "id": "openai_18_permission14",
+    "file": "openai_18_permission14.ttl",
+    "category": "Profile",
+    "requirements": [
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission to modify with a constraint on odrl:delayPeriod and a duty to inform"
+  },
+  {
+    "id": "openai_19_permission15",
+    "file": "openai_19_permission15.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the TOSL action tosl:terminate"
+  },
+  {
+    "id": "openai_20_permission16",
+    "file": "openai_20_permission16.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the TOSL action tosl:terminate and constraints on odrl:elapsedTime and tosl:consumerResidentCountry"
+  },
+  {
+    "id": "openai_21_permission17",
+    "file": "openai_21_permission17.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the TOSL action tosl:terminate and a constraint on tosl:justification"
+  },
+  {
+    "id": "openai_22_permission18",
+    "file": "openai_22_permission18.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "R39",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the TOSL action tosl:terminate and a constraint on tosl:justification. The rightOperand :legalRequirement is defined in the policy, which is allowed"
+  },
+  {
+    "id": "openai_23_permission19",
+    "file": "openai_23_permission19.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "R39",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the TOSL action tosl:terminate and a constraint on tosl:justification. The rightOperand :riskOrHarm is defined in the policy, which is allowed"
+  },
+  {
+    "id": "openai_24_permission20",
+    "file": "openai_24_permission20.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Termination clause. The policy declares :hasPaidAccount as odrl:LeftOperand itself; it is not in the TOSL profile. The ODRL Information Model does not forbid a local declaration, so the policy is valid"
+  },
+  {
+    "id": "openai_25_permission21",
+    "file": "openai_25_permission21.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "R39",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the TOSL action tosl:remove and a constraint on tosl:justification. The rightOperand :riskOrHarm is defined in the policy, which is allowed"
+  },
+  {
+    "id": "openai_26_permission22",
+    "file": "openai_26_permission22.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the TOSL action tosl:appeal"
+  },
+  {
+    "id": "openai_27_liability03",
+    "file": "openai_27_liability03.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType"
+  },
+  {
+    "id": "openai_28_liability04",
+    "file": "openai_28_liability04.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:limitationOfLiability, a property of the TOSL profile"
+  },
+  {
+    "id": "openai_29_liability05",
+    "file": "openai_29_liability05.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:liability, a property of the TOSL profile"
+  },
+  {
+    "id": "openai_30_permission23",
+    "file": "openai_30_permission23.ttl",
+    "category": "Profile",
+    "requirements": [
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission to inform with a constraint on odrl:deliveryChannel"
+  },
+  {
+    "id": "openai_31_litigation01",
+    "file": "openai_31_litigation01.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:onDispute, a property of the TOSL profile"
+  },
+  {
+    "id": "openai_32_litigation02",
+    "file": "openai_32_litigation02.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:onDispute, a property of the TOSL profile"
+  },
+  {
+    "id": "openai_33_permission24",
+    "file": "openai_33_permission24.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the TOSL action tosl:claim and a constraint on odrl:deliveryChannel"
+  },
+  {
+    "id": "openai_34_prohibition02",
+    "file": "openai_34_prohibition02.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Prohibition with the TOSL action tosl:assign"
+  },
+  {
+    "id": "openai_35_permission25",
+    "file": "openai_35_permission25.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with the TOSL action tosl:assign"
+  },
+  {
+    "id": "openai_36_permission26",
+    "file": "openai_36_permission26.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N5",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Permission with two targets, it is split into one rule for each target"
+  },
+  {
+    "id": "openai_37_prohibition03",
+    "file": "openai_37_prohibition03.ttl",
+    "category": "Constraint compatibility",
+    "requirements": [
+      "R87"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "rightOperand of odrl:spatial is not an IRI"
+      ],
+      "conflicts": []
+    },
+    "justification": "The rightOperand of odrl:spatial is a list of strings (\"CU\", \"IR\", ...), not IRIs"
+  },
+  {
+    "id": "openai_38_liability06",
+    "file": "openai_38_liability06.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:liability, a property of the TOSL profile"
+  },
+  {
+    "id": "openai_39_obligation02",
+    "file": "openai_39_obligation02.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Obligation to compensate with a constraint on tosl:justification"
+  },
+  {
+    "id": "openai_40_litigation03",
+    "file": "openai_40_litigation03.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R41",
+      "N4"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:onDispute, a property of the TOSL profile"
+  }
+]
