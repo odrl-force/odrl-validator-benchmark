@@ -16,3 +16,9 @@ validators/odrl-multi-agent-shacl/.venv/
 validators/agentodrl-shacl/ODRL_Rule_Shapes.ttl
 validators/agentodrl-shacl/shapes.commit
 validators/agentodrl-shacl/.venv/
+
+# SHACL shapes and ODRL ontology of ODRL-Engine, downloaded by validators/odrl-engine-shacl/setup.sh
+validators/odrl-engine-shacl/odrl-shacl.ttl
+validators/odrl-engine-shacl/ODRL22.ttl
+validators/odrl-engine-shacl/shapes.commit
+validators/odrl-engine-shacl/.venv/
