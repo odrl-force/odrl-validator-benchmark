@@ -1,0 +1,8 @@
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+<http://example.com/policy:3333> a odrl:Offer ;
+    odrl:permission [ odrl:action odrl:display ;
+            odrl:assigner <http://example.com/party:0001> ;
+            odrl:target <http://example.com/asset:3333> ] ;
+    odrl:profile <http://example.com/odrl:profile:02> .
+

@@ -1,0 +1,14 @@
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+<http://example.com/policy:5555> a odrl:Agreement ;
+    odrl:conflict odrl:perm ;
+    odrl:permission [ odrl:action odrl:display ;
+            odrl:assignee <http://example.com/assignee:55> ;
+            odrl:assigner <http://example.com/MyPix:55> ;
+            odrl:target <http://example.com/photoAlbum:55> ] ;
+    odrl:profile <http://example.com/odrl:profile:08> ;
+    odrl:prohibition [ odrl:action odrl:archive ;
+            odrl:assignee <http://example.com/assignee:55> ;
+            odrl:assigner <http://example.com/MyPix:55> ;
+            odrl:target <http://example.com/photoAlbum:55> ] .
+

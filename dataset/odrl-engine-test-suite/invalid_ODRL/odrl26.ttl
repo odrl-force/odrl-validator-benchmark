@@ -1,0 +1,12 @@
+@prefix dc1: <http://purl.org/dc/terms/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+<http://example.com/policy:8888> a odrl:Policy ;
+    dc1:coverage <https://www.iso.org/obp/ui/#iso:code:3166:AU-QLD> ;
+    dc1:creator "Billie Enterprises LLC" ;
+    dc1:description "This policy covers..." ;
+    dc1:issued "2017-01-01T12:00" ;
+    dc1:replaces <http://example.com/policy:8887> ;
+    odrl:permission [ ] ;
+    odrl:profile <http://example.com/odrl:profile:22> .
+

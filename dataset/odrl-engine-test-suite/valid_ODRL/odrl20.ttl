@@ -1,0 +1,11 @@
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+<http://example.com/policy:33CC> a odrl:Agreement ;
+    odrl:profile <http://example.com/odrl:profile:09> ;
+    odrl:prohibition [ odrl:action odrl:index ;
+            odrl:assignee <http://example.com/org:99> ;
+            odrl:assigner <http://example.com/person:88> ;
+            odrl:remedy [ odrl:action odrl:anonymize ;
+                    odrl:target <http://example.com/data:77> ] ;
+            odrl:target <http://example.com/data:77> ] .
+

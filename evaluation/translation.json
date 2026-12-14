@@ -99,7 +99,12 @@
         {"message": "^inheritFrom must reference an existing", "errors": ["Parent policy not available", "Parent policy is a literal"]},
         {"message": "inherit directly or indirectly from itself", "errors": ["Circular inheritance"]},
         {"message": "is replaced by .* not defined in the input", "errors": ["Replacing policy not available"]},
-        {"message": "^Expected ", "errors": ["Turtle syntax error"]}
+        {"message": "^Expected ", "errors": ["Turtle syntax error"]},
+        {"message": "^A (permission|duty) must not have a remedy", "errors": ["Remedy outside a prohibition"]},
+        {"message": "^A (permission|prohibition) must not have a consequence", "errors": ["Consequence outside a duty"]},
+        {"message": "^Predicate is not allowed \\(closed shape\\)", "errors": ["Unknown property in a rule", "odrl:conflict inside a rule", "Rule inside another rule", "Refinement in a policy or rule", "Profile property in a policy or rule"]},
+        {"message": "^Value does not have shape <http://example.com/RuleShape>", "skip": "follow-on"},
+        {"message": "^The policy type must be an ODRL policy class", "errors": []}
     ],
     "odrlapi": [
         {"message": "^There is no policy", "errors": ["No policy"]},
@@ -151,6 +156,27 @@
         {"message": "^The Constraint must have at least one 'odrl:rightOperand'", "errors": ["Constraint without rightOperand", "rightOperand is a blank node without value"]},
         {"message": "^Value does not conform to Shape :ConstraintShape", "skip": "follow-on"},
         {"message": "^The 'dc:(issued|title)' property|^Less than 1 values on .*->dc1?:(creator|description)$|^The 'odrl:profile' property is missing|^The Constraint's 'odrl:uid' property|^Less than 1 values on .*->odrl:(uid|constraint)$", "errors": []},
+        {"message": "^at line \\d+ of <>", "errors": ["Turtle syntax error"]}
+    ],
+    "odrl-engine-shacl": [
+        {"message": "^Value is not of Node Kind sh:IRI", "errors": ["Policy without IRI"]},
+        {"message": "must conform to one or more shapes in \\[ sh:node pe:odrlMaterialisedPolicy \\]", "errors": ["Policy without IRI", "Policy without rules", "Rule without action", "Action is a literal", "Permission without target", "Prohibition without target", "Profile is not an IRI", "Parent policy is a literal", "Unknown conflict strategy", "Several conflict strategies"]},
+        {"message": "^A policy of type Offer should have", "errors": ["Offer rule without assigner"]},
+        {"message": "^A policy of type Agreement should have", "errors": ["Agreement rule without assigner", "Agreement rule without assignee"]},
+        {"message": "^A constraint must have exactly one Left Operand", "errors": ["Constraint without leftOperand", "Constraint with two leftOperands", "leftOperand is a literal"]},
+        {"message": "^A constraint must have exactly one Right Operand", "errors": ["Constraint without rightOperand", "Several rightOperands instead of a list", "rightOperand and rightOperandReference together"]},
+        {"message": "^A constraint must have exactly one operator", "errors": ["Constraint without operator", "Several operators", "Unknown operator"]},
+        {"message": "^Logic constraints must use", "errors": ["Logical constraint operands are not a list", "Several logical operators"]},
+        {"message": "^Less than 1 values on .*->rdf:(first|rest)$", "errors": ["Logical constraint operands are not a list"]},
+        {"message": "must conform to one or more shapes in \\[ sh:class odrl:Constraint \\]", "errors": ["Logical constraint operand is not a Constraint", "Constraint is a literal"]},
+        {"message": "^Actions should be identified either by an IRI", "errors": ["Action is a literal", "Action refinement without rdf:value"]},
+        {"message": "^An action, party or asset cannot have a constraint", "errors": ["Constraint in an action, party or asset"]},
+        {"message": "^A policy cannot have a refinement", "errors": ["Refinement in a policy or rule"]},
+        {"message": "^A consequence or remedy must not have an outgoing odrl:consequence", "errors": ["Remedy with consequence", "Consequence outside a duty"]},
+        {"message": "^A consequence or remedy must not have an outgoing odrl:remedy", "errors": ["Remedy outside a prohibition"]},
+        {"message": "must not have an outgoing odrl:(permission|prohibition|obligation|duty) relation", "errors": ["Rule inside another rule"]},
+        {"message": "^A (permission|duty/obligation) must not have an outgoing odrl:remedy", "errors": ["Remedy outside a prohibition"]},
+        {"message": "^A (permission|prohibition) must not have an outgoing odrl:consequence", "errors": ["Consequence outside a duty"]},
         {"message": "^at line \\d+ of <>", "errors": ["Turtle syntax error"]}
     ]
 }

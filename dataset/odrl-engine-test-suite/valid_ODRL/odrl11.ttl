@@ -1,0 +1,21 @@
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.com/policy:88> a odrl:Offer ;
+    odrl:permission [ odrl:action [ rdf:value odrl:reproduce ;
+                    odrl:refinement [ odrl:xone ( <http://example.com/p:88/C1> <http://example.com/p:88/C2> ) ] ] ;
+            odrl:assigner <http://example.com/org/paisley-park> ;
+            odrl:target <http://example.com/book/1999> ] ;
+    odrl:profile <http://example.com/odrl:profile:10> .
+
+<http://example.com/p:88/C1> a odrl:Constraint ;
+    odrl:leftOperand odrl:media ;
+    odrl:operator odrl:eq ;
+    odrl:rightOperand "online"^^xsd:string .
+
+<http://example.com/p:88/C2> a odrl:Constraint ;
+    odrl:leftOperand odrl:media ;
+    odrl:operator odrl:eq ;
+    odrl:rightOperand "print"^^xsd:string .
+

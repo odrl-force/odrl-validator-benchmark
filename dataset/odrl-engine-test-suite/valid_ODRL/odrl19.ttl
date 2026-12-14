@@ -1,0 +1,13 @@
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+<http://example.com/policy:66> a odrl:Agreement ;
+    odrl:permission [ odrl:action odrl:distribute ;
+            odrl:assignee <http://example.com/person:88> ;
+            odrl:assigner <http://example.com/org:99> ;
+            odrl:duty [ odrl:action odrl:attribute ;
+                    odrl:attributedParty <http://australia.gov.au/> ;
+                    odrl:consequence [ odrl:action odrl:acceptTracking ;
+                            odrl:trackingParty <http://example.com/dept:100> ] ] ;
+            odrl:target <http://example.com/data:77> ] ;
+    odrl:profile <http://example.com/odrl:profile:09> .
+

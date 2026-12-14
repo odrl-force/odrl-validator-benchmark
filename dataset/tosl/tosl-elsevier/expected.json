@@ -11,11 +11,13 @@
     ],
     "originalLabel": null,
     "expected": {
-      "valid": true,
-      "validationResults": [],
+      "valid": false,
+      "validationResults": [
+        "Profile property in a policy or rule"
+      ],
       "conflicts": []
     },
-    "justification": "The whole agreement. It uses TOSL actions, TOSL leftOperands and TOSL properties on the policy (tosl:onDispute) and on a permission (tosl:trigger)"
+    "justification": "The whole agreement. It uses TOSL actions, TOSL leftOperands and TOSL properties on the policy (tosl:onDispute) and on a permission (tosl:trigger). The ODRL profile mechanism (Information Model, Section 3.3) does not include new properties on a policy or a rule, so the policy is invalid"
   },
   {
     "id": "elsevier_01_permission01",
@@ -44,11 +46,13 @@
     ],
     "originalLabel": null,
     "expected": {
-      "valid": true,
-      "validationResults": [],
+      "valid": false,
+      "validationResults": [
+        "Profile property in a policy or rule"
+      ],
       "conflicts": []
     },
-    "justification": "Clause 1.2. Permission to modify the agreement with a duty to inform and two duties linked with tosl:trigger, a property of the TOSL profile"
+    "justification": "Clause 1.2. Permission to modify the agreement with a duty to inform and two duties linked with tosl:trigger, a property of the TOSL profile. The ODRL profile mechanism (Information Model, Section 3.3) does not include new properties on a policy or a rule, so the policy is invalid"
   },
   {
     "id": "elsevier_03_permission03",
@@ -272,10 +276,12 @@
     ],
     "originalLabel": null,
     "expected": {
-      "valid": true,
-      "validationResults": [],
+      "valid": false,
+      "validationResults": [
+        "Profile property in a policy or rule"
+      ],
       "conflicts": []
     },
-    "justification": "Clause 6. Permission to use with a duty to consent. The policy uses tosl:onDispute, a property of the TOSL profile"
+    "justification": "Clause 6. Permission to use with a duty to consent. The policy uses tosl:onDispute, a property of the TOSL profile. The ODRL profile mechanism (Information Model, Section 3.3) does not include new properties on a policy or a rule, so the policy is invalid"
   }
 ]
