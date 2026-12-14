@@ -1,0 +1,1008 @@
+[
+  {
+    "id": "invalid_ODRL/constraint_instead_of_refinement",
+    "file": "invalid_ODRL/constraint_instead_of_refinement.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R12",
+      "R41",
+      "R52"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Constraint in an action, party or asset",
+        "Unknown leftOperand",
+        "Wrong rightOperand datatype for odrl:dateTime"
+      ],
+      "conflicts": []
+    },
+    "justification": "The action of the duty has an odrl:constraint instead of an odrl:refinement. Also, adminLevel and example.com/age are not in the ODRL vocabulary (the profile is not loaded), and one odrl:dateTime rightOperand is a plain string"
+  },
+  {
+    "id": "invalid_ODRL/edited_odrl22",
+    "file": "invalid_ODRL/edited_odrl22.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R11"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule without action"
+      ],
+      "conflicts": []
+    },
+    "justification": "IM example 22 without the actions"
+  },
+  {
+    "id": "invalid_ODRL/edited_odrl24",
+    "file": "invalid_ODRL/edited_odrl24.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R11"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule without action"
+      ],
+      "conflicts": []
+    },
+    "justification": "IM example 24 without the policy-level action"
+  },
+  {
+    "id": "invalid_ODRL/edited2_odrl24",
+    "file": "invalid_ODRL/edited2_odrl24.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R11"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule without action"
+      ],
+      "conflicts": []
+    },
+    "justification": "IM example 24 without the policy-level action: the first permission and the consequence have no action"
+  },
+  {
+    "id": "invalid_ODRL/obligation_permission",
+    "file": "invalid_ODRL/obligation_permission.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R30"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule inside another rule"
+      ],
+      "conflicts": []
+    },
+    "justification": "An obligation with a permission inside"
+  },
+  {
+    "id": "invalid_ODRL/obligation_remedy",
+    "file": "invalid_ODRL/obligation_remedy.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R28"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Remedy outside a prohibition"
+      ],
+      "conflicts": []
+    },
+    "justification": "An obligation with a remedy. Only a prohibition can have a remedy"
+  },
+  {
+    "id": "invalid_ODRL/odrl_9_invalid",
+    "file": "invalid_ODRL/odrl_9_invalid.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R23"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Refinement in a policy or rule"
+      ],
+      "conflicts": []
+    },
+    "justification": "IM example 9 with an odrl:refinement in the permission instead of an odrl:constraint"
+  },
+  {
+    "id": "invalid_ODRL/odrl1",
+    "file": "invalid_ODRL/odrl1.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R11"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule without action"
+      ],
+      "conflicts": []
+    },
+    "justification": "IM example 1 without the action"
+  },
+  {
+    "id": "invalid_ODRL/odrl12_invalid",
+    "file": "invalid_ODRL/odrl12_invalid.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R106",
+      "R41"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Constraint in an action, party or asset",
+        "Unknown leftOperand"
+      ],
+      "conflicts": []
+    },
+    "justification": "IM example 12 with an odrl:constraint in the AssetCollection instead of an odrl:refinement. runningTime is not in the ODRL vocabulary and the profile is not loaded"
+  },
+  {
+    "id": "invalid_ODRL/odrl26",
+    "file": "invalid_ODRL/odrl26.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R11",
+      "R25"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule without action",
+        "Permission without target"
+      ],
+      "conflicts": []
+    },
+    "justification": "IM example 26: the permission is empty"
+  },
+  {
+    "id": "invalid_ODRL/odrl28",
+    "file": "invalid_ODRL/odrl28.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R10",
+      "R06"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Agreement rule without assigner",
+        "Parent policy not available"
+      ],
+      "conflicts": []
+    },
+    "justification": "IM example 28: the assigner should come from the parent policy, but the parent is not in the document"
+  },
+  {
+    "id": "invalid_ODRL/one_assigner_assignee_needed",
+    "file": "invalid_ODRL/one_assigner_assignee_needed.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R10"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Agreement rule without assigner",
+        "Agreement rule without assignee"
+      ],
+      "conflicts": []
+    },
+    "justification": "The prohibition of the Agreement has no assignee and the permission has no assigner"
+  },
+  {
+    "id": "invalid_ODRL/one_assigner_needed",
+    "file": "invalid_ODRL/one_assigner_needed.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R09"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Offer rule without assigner"
+      ],
+      "conflicts": []
+    },
+    "justification": "No rule of the Offer has an assigner"
+  },
+  {
+    "id": "invalid_ODRL/permission_consequence",
+    "file": "invalid_ODRL/permission_consequence.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R30"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Consequence outside a duty"
+      ],
+      "conflicts": []
+    },
+    "justification": "A permission with a consequence. Only a duty can have a consequence"
+  },
+  {
+    "id": "invalid_ODRL/permission_duty_consequence_permission",
+    "file": "invalid_ODRL/permission_duty_consequence_permission.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R30"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule inside another rule"
+      ],
+      "conflicts": []
+    },
+    "justification": "The consequence of the duty has a permission inside"
+  },
+  {
+    "id": "invalid_ODRL/permission_duty_prohibition",
+    "file": "invalid_ODRL/permission_duty_prohibition.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R26"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule inside another rule"
+      ],
+      "conflicts": []
+    },
+    "justification": "The duty of the permission has a prohibition inside"
+  },
+  {
+    "id": "invalid_ODRL/permission_duty_remedy",
+    "file": "invalid_ODRL/permission_duty_remedy.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R28"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Remedy outside a prohibition"
+      ],
+      "conflicts": []
+    },
+    "justification": "The duty of the permission has a remedy. Only a prohibition can have a remedy"
+  },
+  {
+    "id": "invalid_ODRL/permission_obligation",
+    "file": "invalid_ODRL/permission_obligation.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R26"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule inside another rule"
+      ],
+      "conflicts": []
+    },
+    "justification": "A permission with an obligation inside (it should be a duty)"
+  },
+  {
+    "id": "invalid_ODRL/permission_permission",
+    "file": "invalid_ODRL/permission_permission.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R26"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule inside another rule"
+      ],
+      "conflicts": []
+    },
+    "justification": "A permission with a permission inside"
+  },
+  {
+    "id": "invalid_ODRL/permission_prohibition",
+    "file": "invalid_ODRL/permission_prohibition.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R26"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule inside another rule"
+      ],
+      "conflicts": []
+    },
+    "justification": "A permission with a prohibition inside"
+  },
+  {
+    "id": "invalid_ODRL/permission_remedy",
+    "file": "invalid_ODRL/permission_remedy.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R28"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Remedy outside a prohibition"
+      ],
+      "conflicts": []
+    },
+    "justification": "A permission with a remedy. Only a prohibition can have a remedy"
+  },
+  {
+    "id": "invalid_ODRL/prohibition_permission",
+    "file": "invalid_ODRL/prohibition_permission.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R28"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule inside another rule"
+      ],
+      "conflicts": []
+    },
+    "justification": "A prohibition with a permission inside"
+  },
+  {
+    "id": "invalid_ODRL/prohibition_remedy_permission",
+    "file": "invalid_ODRL/prohibition_remedy_permission.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R28"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Rule inside another rule"
+      ],
+      "conflicts": []
+    },
+    "justification": "The remedy of the prohibition has a permission inside"
+  },
+  {
+    "id": "invalid_ODRL/refinement_instead_of_constraint",
+    "file": "invalid_ODRL/refinement_instead_of_constraint.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R23",
+      "R09"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Refinement in a policy or rule",
+        "Offer rule without assigner"
+      ],
+      "conflicts": []
+    },
+    "justification": "The duty of the second permission has an odrl:refinement instead of an odrl:constraint. Also, the first permission of the Offer has no assigner"
+  },
+  {
+    "id": "invalid_ODRL/refinement_instead_of_constraint2",
+    "file": "invalid_ODRL/refinement_instead_of_constraint2.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R23"
+    ],
+    "originalLabel": "invalid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Refinement in a policy or rule"
+      ],
+      "conflicts": []
+    },
+    "justification": "The policy has an odrl:refinement instead of an odrl:constraint"
+  },
+  {
+    "id": "valid_ODRL/obligation_consequence",
+    "file": "valid_ODRL/obligation_consequence.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R30"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "An obligation with a consequence, which is allowed"
+  },
+  {
+    "id": "valid_ODRL/odrl1",
+    "file": "valid_ODRL/odrl1.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R11",
+      "R25"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 1: a Set with one permission"
+  },
+  {
+    "id": "valid_ODRL/odrl10",
+    "file": "valid_ODRL/odrl10.ttl",
+    "category": "Action",
+    "requirements": [
+      "R12",
+      "R114"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 10: action with a refinement. The unit is a string, not an IRI, which is only a warning"
+  },
+  {
+    "id": "valid_ODRL/odrl11",
+    "file": "valid_ODRL/odrl11.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R43"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 11: action refinement with an odrl:xone logical constraint"
+  },
+  {
+    "id": "valid_ODRL/odrl12",
+    "file": "valid_ODRL/odrl12.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R41"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Unknown leftOperand"
+      ],
+      "conflicts": []
+    },
+    "justification": "IM example 12. runningTime is not in the ODRL vocabulary; the profile is declared but not loaded, so the leftOperand cannot be checked"
+  },
+  {
+    "id": "valid_ODRL/odrl13",
+    "file": "valid_ODRL/odrl13.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R32",
+      "R41"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Unknown action",
+        "Unknown leftOperand"
+      ],
+      "conflicts": []
+    },
+    "justification": "IM example 13. ex:view (the prefix ex is not in the context) and foaf:age are not in the ODRL vocabulary; the profile is declared but not loaded"
+  },
+  {
+    "id": "valid_ODRL/odrl14",
+    "file": "valid_ODRL/odrl14.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R23",
+      "R52"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 14: odrl:dateTime constraint with an xsd:date"
+  },
+  {
+    "id": "valid_ODRL/odrl15",
+    "file": "valid_ODRL/odrl15.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R07"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 15: conflict strategy odrl:perm; the permission and the prohibition have different actions"
+  },
+  {
+    "id": "valid_ODRL/odrl16",
+    "file": "valid_ODRL/odrl16.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R10",
+      "R12"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 16: an obligation to compensate, with a refinement on the action"
+  },
+  {
+    "id": "valid_ODRL/odrl17",
+    "file": "valid_ODRL/odrl17.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R10",
+      "R30"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 17: compact Agreement; the obligation has a consequence"
+  },
+  {
+    "id": "valid_ODRL/odrl18",
+    "file": "valid_ODRL/odrl18.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R09",
+      "R26"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 18: an Offer whose permission has a duty"
+  },
+  {
+    "id": "valid_ODRL/odrl19",
+    "file": "valid_ODRL/odrl19.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R10",
+      "R26",
+      "R30"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 19: the duty of the permission has a consequence"
+  },
+  {
+    "id": "valid_ODRL/odrl2",
+    "file": "valid_ODRL/odrl2.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R09"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 2: an Offer whose rule has an assigner"
+  },
+  {
+    "id": "valid_ODRL/odrl20",
+    "file": "valid_ODRL/odrl20.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R10",
+      "R28"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 20: the prohibition has a remedy"
+  },
+  {
+    "id": "valid_ODRL/odrl21",
+    "file": "valid_ODRL/odrl21.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N4"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 21: a policy with one permission"
+  },
+  {
+    "id": "valid_ODRL/odrl22",
+    "file": "valid_ODRL/odrl22.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N5"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 22: compound rule with two actions and two targets"
+  },
+  {
+    "id": "valid_ODRL/odrl23",
+    "file": "valid_ODRL/odrl23.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N5"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 23: the atomic rules of IM example 22"
+  },
+  {
+    "id": "valid_ODRL/odrl24_edit1",
+    "file": "valid_ODRL/odrl24_edit1.ttl",
+    "category": "Profile",
+    "requirements": [
+      "R13",
+      "R32"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Unknown action"
+      ],
+      "conflicts": []
+    },
+    "justification": "IM example 24 with a duty and a consequence. The action acknowledge of the consequence is not in the ODRL vocabulary; the profile is declared but not loaded"
+  },
+  {
+    "id": "valid_ODRL/odrl24",
+    "file": "valid_ODRL/odrl24.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N4"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 24: compact policy, the action, target and assigner are at policy level"
+  },
+  {
+    "id": "valid_ODRL/odrl25",
+    "file": "valid_ODRL/odrl25.ttl",
+    "category": "Normalization",
+    "requirements": [
+      "N4"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 25: the atomic rules of IM example 24"
+  },
+  {
+    "id": "valid_ODRL/odrl27",
+    "file": "valid_ODRL/odrl27.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R06"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 27: the parent policy of odrl29, with the assigner at policy level"
+  },
+  {
+    "id": "valid_ODRL/odrl29",
+    "file": "valid_ODRL/odrl29.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R06"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Parent policy not available"
+      ],
+      "conflicts": []
+    },
+    "justification": "IM example 29. inheritFrom refers to policy:default, which is not in the document (it is in odrl27.ttl)"
+  },
+  {
+    "id": "valid_ODRL/odrl3",
+    "file": "valid_ODRL/odrl3.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R10"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 3: an Agreement whose rule has an assigner and an assignee"
+  },
+  {
+    "id": "valid_ODRL/odrl30",
+    "file": "valid_ODRL/odrl30.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R07"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 30: conflict strategy odrl:perm"
+  },
+  {
+    "id": "valid_ODRL/odrl31",
+    "file": "valid_ODRL/odrl31.ttl",
+    "category": "Policy",
+    "requirements": [
+      "R07"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 31: conflict strategy odrl:perm; the permission and the prohibition have different actions"
+  },
+  {
+    "id": "valid_ODRL/odrl4",
+    "file": "valid_ODRL/odrl4.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R09"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 4: an Offer whose rule has an assigner"
+  },
+  {
+    "id": "valid_ODRL/odrl5",
+    "file": "valid_ODRL/odrl5.ttl",
+    "category": "Asset",
+    "requirements": [
+      "R15"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 5: the target is an AssetCollection"
+  },
+  {
+    "id": "valid_ODRL/odrl6",
+    "file": "valid_ODRL/odrl6.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R10"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 6: an Agreement whose rule has an assigner and an assignee"
+  },
+  {
+    "id": "valid_ODRL/odrl7",
+    "file": "valid_ODRL/odrl7.ttl",
+    "category": "Party",
+    "requirements": [
+      "R18",
+      "R21"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 7: the parties are typed as Party and PartyCollection and have vcard metadata"
+  },
+  {
+    "id": "valid_ODRL/odrl8",
+    "file": "valid_ODRL/odrl8.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R09"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 8: an Offer whose rule has an assigner"
+  },
+  {
+    "id": "valid_ODRL/odrl9",
+    "file": "valid_ODRL/odrl9.ttl",
+    "category": "Constraint",
+    "requirements": [
+      "R23",
+      "R52"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "IM example 9: odrl:dateTime constraint with an xsd:date"
+  },
+  {
+    "id": "valid_ODRL/only_one_assigner_assignee_needed",
+    "file": "valid_ODRL/only_one_assigner_assignee_needed.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R10"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Agreement rule without assigner"
+      ],
+      "conflicts": []
+    },
+    "justification": "The permission of the Agreement has no assigner. Every rule of an Agreement must have an assigner and an assignee (Wiki V5, V6); only the prohibition has both"
+  },
+  {
+    "id": "valid_ODRL/only_one_assigner_needed",
+    "file": "valid_ODRL/only_one_assigner_needed.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R09"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": false,
+      "validationResults": [
+        "Offer rule without assigner"
+      ],
+      "conflicts": []
+    },
+    "justification": "The first permission of the Offer has no assigner. Every rule of an Offer must have an assigner (Wiki V4); only the second permission has one"
+  },
+  {
+    "id": "valid_ODRL/permission_duty_consequence",
+    "file": "valid_ODRL/permission_duty_consequence.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R26",
+      "R30"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The duties of the permission have consequences, which is allowed"
+  },
+  {
+    "id": "valid_ODRL/permission_duty",
+    "file": "valid_ODRL/permission_duty.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R26"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "A permission with a duty"
+  },
+  {
+    "id": "valid_ODRL/prohibition_remedy",
+    "file": "valid_ODRL/prohibition_remedy.ttl",
+    "category": "Rule",
+    "requirements": [
+      "R28"
+    ],
+    "originalLabel": "valid",
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "A prohibition with a remedy"
+  }
+]

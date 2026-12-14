@@ -1,0 +1,12 @@
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.com/policy:6163> a odrl:Offer ;
+    odrl:permission [ odrl:action odrl:distribute ;
+            odrl:assigner <http://example.com/org:616> ;
+            odrl:refinement [ odrl:leftOperand odrl:dateTime ;
+                    odrl:operator odrl:lt ;
+                    odrl:rightOperand "2018-01-01"^^xsd:date ] ;
+            odrl:target <http://example.com/document:1234> ] ;
+    odrl:profile <http://example.com/odrl:profile:10> .
+

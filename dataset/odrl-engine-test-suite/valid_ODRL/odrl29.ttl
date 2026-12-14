@@ -1,0 +1,14 @@
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+<http://example.com/policy:4444> a odrl:Agreement ;
+    odrl:inheritFrom <http://example.com/policy:default> ;
+    odrl:obligation [ odrl:action odrl:reviewPolicy ;
+            odrl:assignee <http://example.com/user:0001> ;
+            odrl:assigner <http://example.com/org-01> ;
+            odrl:target <http://example.com/asset:terms-and-conditions> ] ;
+    odrl:permission [ odrl:action odrl:display ;
+            odrl:assignee <http://example.com/user:0001> ;
+            odrl:assigner <http://example.com/org-01> ;
+            odrl:target <http://example.com/asset:5555> ] ;
+    odrl:profile <http://example.com/odrl:profile:30> .
+

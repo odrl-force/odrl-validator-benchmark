@@ -1,0 +1,14 @@
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.com/policy:42> a odrl:Agreement ;
+    odrl:obligation [ odrl:action [ rdf:value odrl:compensate ;
+                    odrl:refinement [ odrl:leftOperand odrl:payAmount ;
+                            odrl:operator odrl:eq ;
+                            odrl:rightOperand 500.00 ;
+                            odrl:unit "http://dbpedia.org/resource/Euro" ] ] ;
+            odrl:assignee <http://example.com/person:44> ;
+            odrl:assigner <http://example.com/org:43> ] ;
+    odrl:profile <http://example.com/odrl:profile:09> .
+

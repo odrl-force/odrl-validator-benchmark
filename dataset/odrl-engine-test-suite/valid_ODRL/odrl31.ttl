@@ -1,0 +1,11 @@
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+<http://example.com/policy:0002> a odrl:Policy ;
+    odrl:conflict odrl:perm ;
+    odrl:permission [ odrl:action odrl:display ;
+            odrl:assigner <http://example.com/owner:182> ;
+            odrl:target <http://example.com/asset:1212> ] ;
+    odrl:profile <http://example.com/odrl:profile:40> ;
+    odrl:prohibition [ odrl:action odrl:print ;
+            odrl:target <http://example.com/asset:1212> ] .
+

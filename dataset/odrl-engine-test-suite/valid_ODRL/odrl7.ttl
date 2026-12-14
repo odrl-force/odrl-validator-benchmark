@@ -1,0 +1,20 @@
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+
+<http://example.com/policy:777> a odrl:Agreement ;
+    odrl:permission [ odrl:action odrl:use ;
+            odrl:assignee <http://example.com/team/A> ;
+            odrl:assigner <http://example.com/org/sony-books> ;
+            odrl:target <http://example.com/looking-glass.ebook> ] ;
+    odrl:profile <http://example.com/odrl:profile:05> .
+
+<http://example.com/org/sony-books> a vcard:Organization,
+        odrl:Party ;
+    vcard:fn "Sony Books LCC" ;
+    vcard:hasEmail "sony-contact@example.com" .
+
+<http://example.com/team/A> a vcard:Group,
+        odrl:PartyCollection ;
+    vcard:fn "Team A" ;
+    vcard:hasEmail "teamA@example.com" .
+

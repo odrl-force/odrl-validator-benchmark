@@ -1,0 +1,8 @@
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+
+<http://example.com/policy:1012> a odrl:Offer ;
+    odrl:permission [ odrl:action odrl:play ;
+            odrl:assigner <http://example.com/org:abc> ;
+            odrl:target <http://example.com/music:1012> ] ;
+    odrl:profile <http://example.com/odrl:profile:06> .
+
