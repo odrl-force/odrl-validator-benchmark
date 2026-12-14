@@ -2169,5 +2169,165 @@
       ]
     },
     "justification": "The purpose must be both dpv:Advertising and dpv:NonCommercialResearch, so the permission can never be used"
+  },
+  {
+    "id": "I1-conflict-duty-of-permission",
+    "file": "conflicts/I1-conflict-duty-of-permission.ttl",
+    "category": "Inconsistency",
+    "requirements": [
+      "I1"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": [
+        "Duty and prohibition with the same action, target and assignee"
+      ]
+    },
+    "justification": "To distribute file1 Alice must attribute file2, but she must not attribute file2, so the permission can never be used"
+  },
+  {
+    "id": "I1-no-conflict-different-target",
+    "file": "conflicts/I1-no-conflict-different-target.ttl",
+    "category": "Inconsistency",
+    "requirements": [
+      "I1"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Alice must delete file1 and must not delete file2, so there is no conflict"
+  },
+  {
+    "id": "I1-no-conflict-different-dates",
+    "file": "conflicts/I1-no-conflict-different-dates.ttl",
+    "category": "Inconsistency",
+    "requirements": [
+      "I1"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Alice must delete file1 before 2026 and must not delete it from 2026, so the two rules never apply at the same time"
+  },
+  {
+    "id": "I2-conflict-strategy-perm",
+    "file": "conflicts/I2-conflict-strategy-perm.ttl",
+    "category": "Inconsistency",
+    "requirements": [
+      "I2"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": [
+        "Permission and prohibition with the same action, target and assignee"
+      ]
+    },
+    "justification": "Alice may print file1 and must not print it. The conflict strategy odrl:perm says which rule wins, but the conflict is still there"
+  },
+  {
+    "id": "I2-conflict-overlapping-dates",
+    "file": "conflicts/I2-conflict-overlapping-dates.ttl",
+    "category": "Inconsistency",
+    "requirements": [
+      "I2"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": [
+        "Permission and prohibition with the same action, target and assignee"
+      ]
+    },
+    "justification": "Alice may print file1 before 2027 and must not print it after 2026, so in 2026 both rules apply"
+  },
+  {
+    "id": "I2-no-conflict-different-dates",
+    "file": "conflicts/I2-no-conflict-different-dates.ttl",
+    "category": "Inconsistency",
+    "requirements": [
+      "I2"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "Alice may print file1 before 2026 and must not print it from 2026, so the two rules never apply at the same time"
+  },
+  {
+    "id": "I3-conflict-eq-and-neq",
+    "file": "conflicts/I3-conflict-eq-and-neq.ttl",
+    "category": "Inconsistency",
+    "requirements": [
+      "I3"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": [
+        "eq and neq constraints with the same leftOperand and rightOperand"
+      ]
+    },
+    "justification": "The place must be Spain and must not be Spain, so the permission can never be used"
+  },
+  {
+    "id": "I3-conflict-impossible-range",
+    "file": "conflicts/I3-conflict-impossible-range.ttl",
+    "category": "Inconsistency",
+    "requirements": [
+      "I3"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": [
+        "Constraints with the same leftOperand that can never be satisfied together"
+      ]
+    },
+    "justification": "The count must be lower than 5 and greater than 10, so the permission can never be used"
+  },
+  {
+    "id": "I3-no-conflict-eq-same-value",
+    "file": "conflicts/I3-no-conflict-eq-same-value.ttl",
+    "category": "Inconsistency",
+    "requirements": [
+      "I3"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The two constraints say that the place must be Spain, so they can be satisfied"
+  },
+  {
+    "id": "I3-no-conflict-possible-range",
+    "file": "conflicts/I3-no-conflict-possible-range.ttl",
+    "category": "Inconsistency",
+    "requirements": [
+      "I3"
+    ],
+    "originalLabel": null,
+    "expected": {
+      "valid": true,
+      "validationResults": [],
+      "conflicts": []
+    },
+    "justification": "The count must be greater than 5 and lower than 10, which is possible"
   }
 ]

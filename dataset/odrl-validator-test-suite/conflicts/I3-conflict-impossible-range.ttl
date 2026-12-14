@@ -1,0 +1,23 @@
+@prefix : <http://example.com/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:policy1 a odrl:Policy ;
+    odrl:permission :perm1 .
+
+:perm1 a odrl:Permission ;
+    odrl:assignee :alice ;
+    odrl:target :file1 ;
+    odrl:action odrl:print ;
+    odrl:constraint [
+        odrl:leftOperand odrl:count ;
+        odrl:operator odrl:lt ;
+        odrl:rightOperand "5"^^xsd:integer
+    ], [
+        odrl:leftOperand odrl:count ;
+        odrl:operator odrl:gt ;
+        odrl:rightOperand "10"^^xsd:integer
+    ] .
+
+:alice a odrl:Party .
+:file1 a odrl:Asset .

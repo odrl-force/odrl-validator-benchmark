@@ -126,11 +126,11 @@ It includes the start of each validator, so it is only an approximation.
 
 | Validator | Total (s) | Policies | Per policy (s) |
 |---|---|---|---|
-| odrl-validator | 27 | 397 | 0.07 |
-| odrl-multi-agent-shacl | 7 | 397 | 0.02 |
-| agentodrl-shacl | 6 | 397 | 0.02 |
-| odrlapi | 1105 | 397 | 2.78 |
-| odrl-engine-shacl | 131 | 397 | 0.33 |
+| odrl-validator | 25 | 407 | 0.06 |
+| odrl-multi-agent-shacl | 6 | 407 | 0.01 |
+| agentodrl-shacl | 6 | 407 | 0.01 |
+| odrlapi | 1160 | 407 | 2.85 |
+| odrl-engine-shacl | 136 | 407 | 0.33 |
 
 - odrl-validator does more work than the other SHACL validators: it normalizes each policy first, it has many more shapes (around 100 node shapes, against 10 in odrl-multi-agent-shacl, 6 in agentodrl-shacl and 15 in odrl-engine-shacl), it adds the shapes of the profiles, and it looks for conflicts with N3 rules.
 - odrlapi starts a new Java process for each policy, so most of its time is the start of Java.
