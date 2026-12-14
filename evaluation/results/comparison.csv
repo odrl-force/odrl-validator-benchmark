@@ -248,6 +248,16 @@ odrl-validator-test-suite,odrl-validator-test-suite/conflicts/I1-conflict-duty-a
 odrl-validator-test-suite,odrl-validator-test-suite/conflicts/I2-conflict-permission-and-prohibition.ttl,Inconsistency,valid,valid,valid,invalid,invalid,valid,0/0,0/0,0/0,0/0,0/0
 odrl-validator-test-suite,odrl-validator-test-suite/conflicts/I2-no-conflict-different-assignee.ttl,Inconsistency,valid,valid,valid,invalid,invalid,valid,0/0,0/0,0/0,0/0,0/0
 odrl-validator-test-suite,odrl-validator-test-suite/conflicts/I3-conflict-purpose-with-two-values.ttl,Inconsistency,valid,valid,valid,invalid,invalid,valid,0/0,0/0,0/0,0/0,0/0
+odrl-validator-test-suite,odrl-validator-test-suite/conflicts/I1-conflict-duty-of-permission.ttl,Inconsistency,valid,valid,valid,invalid,invalid,valid,0/0,0/0,0/0,0/0,0/0
+odrl-validator-test-suite,odrl-validator-test-suite/conflicts/I1-no-conflict-different-target.ttl,Inconsistency,valid,valid,valid,invalid,invalid,valid,0/0,0/0,0/0,0/0,0/0
+odrl-validator-test-suite,odrl-validator-test-suite/conflicts/I1-no-conflict-different-dates.ttl,Inconsistency,valid,valid,valid,invalid,invalid,valid,0/0,0/0,0/0,0/0,0/0
+odrl-validator-test-suite,odrl-validator-test-suite/conflicts/I2-conflict-strategy-perm.ttl,Inconsistency,valid,valid,invalid,invalid,invalid,valid,0/0,0/0,0/0,0/0,0/0
+odrl-validator-test-suite,odrl-validator-test-suite/conflicts/I2-conflict-overlapping-dates.ttl,Inconsistency,valid,valid,valid,invalid,invalid,valid,0/0,0/0,0/0,0/0,0/0
+odrl-validator-test-suite,odrl-validator-test-suite/conflicts/I2-no-conflict-different-dates.ttl,Inconsistency,valid,valid,valid,invalid,invalid,valid,0/0,0/0,0/0,0/0,0/0
+odrl-validator-test-suite,odrl-validator-test-suite/conflicts/I3-conflict-eq-and-neq.ttl,Inconsistency,valid,valid,valid,invalid,invalid,valid,0/0,0/0,0/0,0/0,0/0
+odrl-validator-test-suite,odrl-validator-test-suite/conflicts/I3-conflict-impossible-range.ttl,Inconsistency,valid,valid,valid,invalid,invalid,valid,0/0,0/0,0/0,0/0,0/0
+odrl-validator-test-suite,odrl-validator-test-suite/conflicts/I3-no-conflict-eq-same-value.ttl,Inconsistency,valid,valid,valid,invalid,invalid,valid,0/0,0/0,0/0,0/0,0/0
+odrl-validator-test-suite,odrl-validator-test-suite/conflicts/I3-no-conflict-possible-range.ttl,Inconsistency,valid,valid,valid,invalid,invalid,valid,0/0,0/0,0/0,0/0,0/0
 odrlapi-samples,odrlapi-samples/sample000.ttl,Policy,invalid,invalid,invalid,valid,valid,valid,1/1,1/1,0/1,0/1,0/1
 odrlapi-samples,odrlapi-samples/sample001.ttl,Policy,valid,valid,valid,invalid,invalid,valid,0/0,0/0,0/0,0/0,0/0
 odrlapi-samples,odrlapi-samples/sample002.ttl,Policy,invalid,invalid,invalid,invalid,invalid,invalid,1/1,1/1,1/1,1/1,1/1

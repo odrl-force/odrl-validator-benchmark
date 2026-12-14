@@ -1,0 +1,23 @@
+@prefix : <http://example.com/> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:policy1 a odrl:Policy ;
+    odrl:permission :perm1 .
+
+:perm1 a odrl:Permission ;
+    odrl:assignee :alice ;
+    odrl:target :file1 ;
+    odrl:action odrl:distribute ;
+    odrl:constraint [
+        odrl:leftOperand odrl:spatial ;
+        odrl:operator odrl:eq ;
+        odrl:rightOperand <http://dbpedia.org/resource/Spain>
+    ], [
+        odrl:leftOperand odrl:spatial ;
+        odrl:operator odrl:eq ;
+        odrl:rightOperand <http://dbpedia.org/resource/Spain>
+    ] .
+
+:alice a odrl:Party .
+:file1 a odrl:Asset .

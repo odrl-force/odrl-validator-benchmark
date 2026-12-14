@@ -20,12 +20,12 @@ The same results without our own test suite (odrl-validator-test-suite) are in [
   |---|---|---|---|---|
   | [odrlapi-samples](dataset/odrlapi-samples) | 90 | 55 | 35 | Examples of odrlapi, and our fixed versions of some of them |
   | [odrl-evaluator-test-suite](dataset/odrl-evaluator-test-suite) | 29 | 12 | 17 | ODRL Test Suite (SolidLab) |
-  | [odrl-validator-test-suite](dataset/odrl-validator-test-suite) | 130 | 90 | 40 | Tests of odrl-validator, and small tests that we wrote for the list of requirements |
+  | [odrl-validator-test-suite](dataset/odrl-validator-test-suite) | 140 | 90 | 50 | Tests of odrl-validator, and small tests that we wrote for the list of requirements |
   | [tosl/tosl-openai](dataset/tosl/tosl-openai) | 41 | 8 | 33 | OpenAI Europe Terms of Use, TOSL profile |
   | [tosl/tosl-elsevier](dataset/tosl/tosl-elsevier) | 17 | 3 | 14 | Elsevier API Service Agreement, TOSL profile |
   | [odrl-dpv](dataset/odrl-dpv) | 29 | 0 | 29 | DPV-ODRL profile (SDS 2026) |
   | [odrl-engine-test-suite](dataset/odrl-engine-test-suite) | 61 | 31 | 30 | Validation tests of ODRL-Engine, labelled by its authors |
-  | **Total** | **397** | **199** | **198** | |
+  | **Total** | **407** | **199** | **208** | |
 - `validators/`: one folder for each validator, with everything needed to run it on the dataset.
 - `evaluation/`: `evaluate.mjs` compares the results of the validators with the expected ones. A policy is invalid for a validator when the validator gives a violation; warnings and conflicts are not counted. To compare the messages of each validator with the expected errors, we map them with `translation.json`. Everything is saved in `evaluation/results/`, also the time of each validator (`times.csv`, RQ3 in the summary).
 
