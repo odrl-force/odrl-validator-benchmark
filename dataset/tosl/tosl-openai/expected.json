@@ -467,11 +467,13 @@
     ],
     "originalLabel": null,
     "expected": {
-      "valid": true,
-      "validationResults": [],
+      "valid": false,
+      "validationResults": [
+        "Profile property in a policy or rule"
+      ],
       "conflicts": []
     },
-    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:limitationOfLiability, a property of the TOSL profile"
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:limitationOfLiability, a property of the TOSL profile. The ODRL profile mechanism (Information Model, Section 3.3) does not include new properties on a policy or a rule, so the policy is invalid"
   },
   {
     "id": "openai_29_liability05",
@@ -484,11 +486,13 @@
     ],
     "originalLabel": null,
     "expected": {
-      "valid": true,
-      "validationResults": [],
+      "valid": false,
+      "validationResults": [
+        "Profile property in a policy or rule"
+      ],
       "conflicts": []
     },
-    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:liability, a property of the TOSL profile"
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:liability, a property of the TOSL profile. The ODRL profile mechanism (Information Model, Section 3.3) does not include new properties on a policy or a rule, so the policy is invalid"
   },
   {
     "id": "openai_30_permission23",
@@ -516,11 +520,13 @@
     ],
     "originalLabel": null,
     "expected": {
-      "valid": true,
-      "validationResults": [],
+      "valid": false,
+      "validationResults": [
+        "Profile property in a policy or rule"
+      ],
       "conflicts": []
     },
-    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:onDispute, a property of the TOSL profile"
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:onDispute, a property of the TOSL profile. The ODRL profile mechanism (Information Model, Section 3.3) does not include new properties on a policy or a rule, so the policy is invalid"
   },
   {
     "id": "openai_32_litigation02",
@@ -533,11 +539,13 @@
     ],
     "originalLabel": null,
     "expected": {
-      "valid": true,
-      "validationResults": [],
+      "valid": false,
+      "validationResults": [
+        "Profile property in a policy or rule"
+      ],
       "conflicts": []
     },
-    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:onDispute, a property of the TOSL profile"
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:onDispute, a property of the TOSL profile. The ODRL profile mechanism (Information Model, Section 3.3) does not include new properties on a policy or a rule, so the policy is invalid"
   },
   {
     "id": "openai_33_permission24",
@@ -631,11 +639,13 @@
     ],
     "originalLabel": null,
     "expected": {
-      "valid": true,
-      "validationResults": [],
+      "valid": false,
+      "validationResults": [
+        "Profile property in a policy or rule"
+      ],
       "conflicts": []
     },
-    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:liability, a property of the TOSL profile"
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:liability, a property of the TOSL profile. The ODRL profile mechanism (Information Model, Section 3.3) does not include new properties on a policy or a rule, so the policy is invalid"
   },
   {
     "id": "openai_39_obligation02",
@@ -664,10 +674,12 @@
     ],
     "originalLabel": null,
     "expected": {
-      "valid": true,
-      "validationResults": [],
+      "valid": false,
+      "validationResults": [
+        "Profile property in a policy or rule"
+      ],
       "conflicts": []
     },
-    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:onDispute, a property of the TOSL profile"
+    "justification": "Obligation with the TOSL action tosl:consent and the TOSL leftOperand tosl:consentType. The policy uses tosl:onDispute, a property of the TOSL profile. The ODRL profile mechanism (Information Model, Section 3.3) does not include new properties on a policy or a rule, so the policy is invalid"
   }
 ]

@@ -2,8 +2,9 @@
 // RQ1: does the validator tell valid and invalid policies apart?
 // RQ2: in which categories does it work well, and in which does it fail? (F1 score for each category)
 // Output in evaluation/results/: summary.md, errors.md, heatmap.svg and comparison.csv.
-// Usage: node evaluation/evaluate.mjs [--out folder] [folder ...]
+// Usage: node evaluation/evaluate.mjs [--out folder] [--exclude folder] [folder ...]
 // For example: node evaluation/evaluate.mjs odrlapi-samples. Without folders, it uses all of them.
+// --exclude leaves a folder out, for example: node evaluation/evaluate.mjs --exclude odrl-validator-test-suite
 
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'fs';
 import { dirname, join, resolve } from 'path';
@@ -15,7 +16,9 @@ const args = process.argv.slice(2);
 const outIndex = args.indexOf('--out');
 const OUT = outIndex === -1 ? RESULTS : resolve(args.splice(outIndex, 2)[1]);
 mkdirSync(OUT, { recursive: true });
-const VALIDATORS = [ 'odrl-validator', 'odrlapi', 'odrl-multi-agent-shacl', 'agentodrl-shacl' ];
+const excludeIndex = args.indexOf('--exclude');
+const EXCLUDED = excludeIndex === -1 ? [] : [ args.splice(excludeIndex, 2)[1].replace(/\/$/, '') ];
+const VALIDATORS = [ 'odrl-validator', 'odrlapi', 'odrl-multi-agent-shacl', 'agentodrl-shacl', 'odrl-engine-shacl' ];
 
 // Reads a CSV file
 function readCsv(path) {
@@ -36,6 +39,7 @@ const expected = [];
 for (const path of readdirSync(DATASET, { recursive: true }).filter((f) => f.endsWith('expected.json')).sort()) {
     const group = dirname(path);
     if (FOLDERS.length && !FOLDERS.some((f) => group === f || group.startsWith(`${f}/`))) continue;
+    if (EXCLUDED.some((f) => group === f || group.startsWith(`${f}/`))) continue;
     const text = readFileSync(join(DATASET, path), 'utf8');
     if (!text.trim()) {
         console.warn(`Skipped ${path}: it is empty`);
@@ -133,6 +137,7 @@ const requirements = new Set(rows.flatMap((r) => r.e.requirements ?? []));
 const count = (list) => `${list.filter(isInvalid).length} / ${list.filter((r) => !isInvalid(r)).length}`;
 const lines = [ '# Summary', '',
     `We validated ${expected.length} policies from \`dataset/\` (${groups.join(', ')}).`,
+    ...(EXCLUDED.length ? [ `These results leave out ${EXCLUDED.join(', ')}.` ] : []),
     'A validator rejects a policy when it gives at least one violation. Warnings and conflicts are not counted here.', '',
     '## Dataset', '',
     `There are ${rows.length} policies: ${invalidCount} invalid and ${validCount} valid.`,
@@ -192,6 +197,48 @@ for (const v of VALIDATORS) {
         + `${rows.reduce((n, r) => n + r.v[v].found.size, 0)}/${expectedErrors} | ${rows.reduce((n, r) => n + r.v[v].other.length, 0)} |`);
 }
 
+// RQ1: the labels of the people who wrote the policies (originalLabel), in the folders that have them.
+const labelled = (g) => rows.filter((r) => r.e.group === g && [ 'valid', 'invalid' ].includes(r.e.originalLabel));
+const labelGroups = groups.filter((g) => labelled(g).length > 0);
+if (labelGroups.length) {
+    const theirs = (r) => r.e.originalLabel === 'valid';
+    lines.push('', '### Original labels', '',
+        'Some policies come with a label (valid or invalid) from the people who wrote them: `originalLabel` in expected.json.',
+        'Our expected results do not always agree with these labels. These tables only count the policies with an original label.', '',
+        '| Folder | Policies with an original label | Same label as ours | Valid for them, invalid for us | Invalid for them, valid for us |', '|---|---|---|---|---|');
+    for (const g of labelGroups) {
+        const list = labelled(g);
+        lines.push(`| ${g} | ${list.length} | ${list.filter((r) => theirs(r) === r.e.expected.valid).length} | `
+            + `${list.filter((r) => theirs(r) && !r.e.expected.valid).length} | ${list.filter((r) => !theirs(r) && r.e.expected.valid).length} |`);
+    }
+    lines.push('', 'Policies that each validator gets right with the original labels and with our labels:', '',
+        `| Validator | ${labelGroups.map((g) => `${g}, original labels | ${g}, our labels`).join(' | ')} |`, `|---|${labelGroups.map(() => '---|---|').join('')}`);
+    for (const v of VALIDATORS) {
+        const right = (list, isValid) => list.filter((r) => (r.v[v].verdict === 'valid') === isValid(r)).length;
+        lines.push(`| ${v} | ${labelGroups.map((g) => {
+            const list = labelled(g);
+            return `${right(list, theirs)}/${list.length} | ${right(list, (r) => r.e.expected.valid)}/${list.length}`;
+        }).join(' | ')} |`);
+    }
+
+    // The table of RQ1, with the original labels instead of ours, for all the policies with an original label.
+    const all = labelGroups.flatMap(labelled);
+    lines.push('', `The table of RQ1 with the original labels, for the ${all.length} policies with an original label `
+        + `(${all.filter((r) => !theirs(r)).length} invalid and ${all.filter(theirs).length} valid for their authors):`, '',
+        '| Validator | TP | FN | FP | TN | Precision | Recall | F1 | Balanced accuracy |', '|---|---|---|---|---|---|---|---|---|');
+    for (const v of VALIDATORS) {
+        const rejects = (r) => r.v[v].verdict === 'invalid';
+        const tp = all.filter((r) => !theirs(r) && rejects(r)).length;
+        const fn = all.filter((r) => !theirs(r) && !rejects(r)).length;
+        const fp = all.filter((r) => theirs(r) && rejects(r)).length;
+        const tn = all.filter((r) => theirs(r) && !rejects(r)).length;
+        const f1 = (2 * tp) / (2 * tp + fn + fp);
+        const balanced = (tp / (tp + fn) + tn / (tn + fp)) / 2;
+        lines.push(`| ${v} | ${tp} | ${fn} | ${fp} | ${tn} | ${ratio(tp, tp + fp)} | ${ratio(tp, tp + fn)} | `
+            + `${Number.isFinite(f1) ? f1.toFixed(2) : '–'} | ${Number.isFinite(balanced) ? balanced.toFixed(2) : '–'} |`);
+    }
+}
+
 // RQ2: F1 for each column. TP = invalid policy rejected for the right reason, FN = the other invalid policies,
 // FP = valid policy rejected. In Conflicts we count conflicts: TP = expected and found, FN = expected but not found,
 // FP = found but not expected.
@@ -228,10 +275,10 @@ const cellText = (c) => (f1(c) === null ? '–' : `${f1(c).toFixed(2)} (TP ${c.t
 for (const v of VALIDATORS) lines.push(`| ${v} | ${columns.map((c) => cellText(cells[v][c])).join(' | ')} |`);
 lines.push('', '![F1 score by category](heatmap.svg)');
 
-// RQ4: the time of each validator, from times.csv (run-benchmark.sh writes it). Without this file there is no RQ4 section.
+// RQ3: the time of each validator, from times.csv (run-benchmark.sh writes it). Without this file there is no RQ3 section.
 const timesPath = join(RESULTS, 'times.csv');
 if (existsSync(timesPath)) {
-    lines.push('', '## RQ4. Performance', '',
+    lines.push('', '## RQ3. Performance', '',
         'How long does the validation take? This is the total time of each validator for all the policies, and the mean time per policy.',
         'It includes the start of each validator, so it is only an approximation.', '',
         '| Validator | Total (s) | Policies | Per policy (s) |', '|---|---|---|---|');
@@ -239,8 +286,9 @@ if (existsSync(timesPath)) {
         lines.push(`| ${t.validator} | ${t.seconds} | ${t.files} | ${(t.seconds / t.files).toFixed(2)} |`);
     }
     lines.push('',
-        '- odrl-validator does more work than the other SHACL validators: it normalizes each policy first, it has many more shapes (around 100 node shapes, against 10 in odrl-multi-agent-shacl and 6 in agentodrl-shacl), it adds the shapes of the profiles, and it looks for conflicts with N3 rules.',
-        '- odrlapi starts a new Java process for each policy, so most of its time is the start of Java.');
+        '- odrl-validator does more work than the other SHACL validators: it normalizes each policy first, it has many more shapes (around 100 node shapes, against 10 in odrl-multi-agent-shacl, 6 in agentodrl-shacl and 15 in odrl-engine-shacl), it adds the shapes of the profiles, and it looks for conflicts with N3 rules.',
+        '- odrlapi starts a new Java process for each policy, so most of its time is the start of Java.',
+        '- odrl-engine-shacl adds the ODRL ontology to each policy and uses RDFS inference, so it is slower than the other SHACL validators.');
 }
 
 // Heatmap of RQ2
