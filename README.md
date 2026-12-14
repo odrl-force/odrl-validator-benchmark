@@ -3,11 +3,11 @@ A benchmark to compare ODRL policy validators. All the validators are run on the
 
 We compare these validators:
 
-- [odrl-validator](https://github.com/odrl-force/odrl-validator), commit `b50f7da` (pull request #13), with the TOSL and DPV-ODRL profiles
-- [odrlapi](https://github.com/oeg-upm/licensius/tree/master/odrlapi), commit `9949458`
-- The SHACL shapes of [odrl-multi-agent-llm](https://github.com/Daham-Mustaf/odrl-multi-agent-llm) (`odrl-multi-agent-shacl`), commit `c701396`, see [its README](validators/odrl-multi-agent-shacl/README.md)
-- The SHACL shapes of [AgentODRL](https://github.com/keman-ruc/wanle-Agentodrl) (`agentodrl-shacl`), commit `d55ed23`, see [its README](validators/agentodrl-shacl/README.md)
-- The SHACL shapes of [ODRL-Engine](https://github.com/DIPS-Tools/ODRL-Engine) (`odrl-engine-shacl`), commit `672a9e9`, see [its README](validators/odrl-engine-shacl/README.md)
+- [odrl-validator](https://github.com/odrl-force/odrl-validator), commit `b50f7da`, with the TOSL and DPV-ODRL profiles
+- [odrlapi](https://github.com/oeg-upm/licensius/tree/master/odrlapi), commit `9949458`, see [README](validators/odrlapi/README.md)
+- The SHACL shapes of [odrl-multi-agent-llm](https://github.com/Daham-Mustaf/odrl-multi-agent-llm) (`odrl-multi-agent-shacl`), commit `c701396`, see [README](validators/odrl-multi-agent-shacl/README.md)
+- The SHACL shapes of [AgentODRL](https://github.com/keman-ruc/wanle-Agentodrl) (`agentodrl-shacl`), commit `d55ed23`, see [README](validators/agentodrl-shacl/README.md)
+- The SHACL shapes of [ODRL-Engine](https://github.com/DIPS-Tools/ODRL-Engine) (`odrl-engine-shacl`), commit `672a9e9`, see [README](validators/odrl-engine-shacl/README.md)
 
 You can find the results in [evaluation/results/summary.md](evaluation/results/summary.md), and the errors that each validator found in every policy in [evaluation/results/errors.md](evaluation/results/errors.md).
 The same results without our own test suite (odrl-validator-test-suite) are in [evaluation/results-without-odrl-validator-test-suite](evaluation/results-without-odrl-validator-test-suite/summary.md).
