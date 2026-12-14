@@ -7,6 +7,6 @@
   },
   "dependencies": {
     "n3": "^2.0.3",
-    "odrl-validator": "github:odrl-force/odrl-validator#dc10ea9de80a3304d58345bce88cd811070d20fb"
+    "odrl-validator": "github:odrl-force/odrl-validator#b50f7da69649b51e612cddfb6e2703715bf3187f"
   }
 }
