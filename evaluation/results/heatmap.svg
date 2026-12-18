@@ -26,9 +26,9 @@
 <rect x="583" y="55" width="124" height="58" rx="6" fill="rgb(112,177,162)"/>
 <text x="645" y="84" text-anchor="middle" font-size="17" fill="#1f2a28">0.84</text>
 <text x="645" y="101" text-anchor="middle" font-size="11" fill="#1f2a28">TP 18 · FN 7 · FP 0</text>
-<rect x="713" y="55" width="124" height="58" rx="6" fill="rgb(120,183,168)"/>
-<text x="775" y="84" text-anchor="middle" font-size="17" fill="#1f2a28">0.78</text>
-<text x="775" y="101" text-anchor="middle" font-size="11" fill="#1f2a28">TP 9 · FN 4 · FP 1</text>
+<rect x="713" y="55" width="124" height="58" rx="6" fill="rgb(115,179,164)"/>
+<text x="775" y="84" text-anchor="middle" font-size="17" fill="#1f2a28">0.82</text>
+<text x="775" y="101" text-anchor="middle" font-size="11" fill="#1f2a28">TP 9 · FN 4 · FP 0</text>
 <rect x="843" y="55" width="124" height="58" rx="6" fill="rgb(90,161,146)"/>
 <text x="905" y="84" text-anchor="middle" font-size="17" fill="#1f2a28">1.00</text>
 <text x="905" y="101" text-anchor="middle" font-size="11" fill="#1f2a28">TP 6 · FN 0 · FP 0</text>

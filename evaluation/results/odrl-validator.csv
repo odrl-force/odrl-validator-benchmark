@@ -244,7 +244,7 @@ odrl-validator-test-suite/core/R43-invalid-logical-constraint.ttl,false,2,0,0,"V
 odrl-validator-test-suite/core/R44-invalid-logical-constraint-list.ttl,false,1,0,0,"Violation: Each constraint must conform to ODRL constraint or ODRL logical constraint."
 odrl-validator-test-suite/core/R99-invalid-party-uid-literal.ttl,false,2,0,0,"Violation: Assignee should be a supported party or a blank node with rdf:value. | Violation: A Party may have one uid, and it must be an IRI."
 odrl-validator-test-suite/normalization/N1-valid-properties-outside-the-rules.ttl,true,0,0,0,""
-odrl-validator-test-suite/normalization/N10-no-conflict-replaced-policy.ttl,true,0,0,1,"Conflict: The permission and prohibition have the same assignee, target and action, and their constraints allow them to apply at the same time. The policy has no conflict strategy, so by default (odrl:invalid) the whole policy is void"
+odrl-validator-test-suite/normalization/N10-no-conflict-replaced-policy.ttl,true,0,0,0,""
 odrl-validator-test-suite/normalization/N2-valid-untyped-rules.ttl,true,0,0,0,""
 odrl-validator-test-suite/normalization/N3-valid-inherited-rules.ttl,true,0,0,0,""
 odrl-validator-test-suite/normalization/N4-valid-compact-policy.ttl,true,0,0,0,""

@@ -1,11 +1,12 @@
 @prefix : <http://example.com/> .
 @prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix dct: <http://purl.org/dc/terms/> .
 
-# policy1 is replaced by policy2, so only policy2 counts.
+# policy1 is replaced by policy2 (dct:isReplacedBy), so only policy2 counts.
 # policy1 has a conflict, policy2 does not.
 
 :policy1 a odrl:Set ;
-    odrl:isReplacedBy :policy2 ;
+    dct:isReplacedBy :policy2 ;
     odrl:permission :perm1 ;
     odrl:prohibition :proh1 .
 
