@@ -111,7 +111,7 @@ The score goes from 0 (worst) to 1 (best). A "–" means that there are no polic
 
 | Validator | Core | Normalization | Constraints | Profiles | Conflicts | Syntax |
 |---|---|---|---|---|---|---|
-| odrl-validator | 0.99 (TP 117, FN 3, FP 0) | 1.00 (TP 3, FN 0, FP 0) | 1.00 (TP 45, FN 0, FP 0) | 0.84 (TP 18, FN 7, FP 0) | 0.78 (TP 9, FN 4, FP 1) | 1.00 (TP 6, FN 0, FP 0) |
+| odrl-validator | 0.99 (TP 117, FN 3, FP 0) | 1.00 (TP 3, FN 0, FP 0) | 1.00 (TP 45, FN 0, FP 0) | 0.84 (TP 18, FN 7, FP 0) | 0.82 (TP 9, FN 4, FP 0) | 1.00 (TP 6, FN 0, FP 0) |
 | odrlapi | 0.56 (TP 48, FN 72, FP 3) | 0.40 (TP 2, FN 1, FP 5) | 0.00 (TP 0, FN 45, FP 0) | 0.42 (TP 7, FN 18, FP 1) | 0.00 (TP 0, FN 13, FP 0) | 0.50 (TP 2, FN 4, FP 0) |
 | odrl-multi-agent-shacl | 0.42 (TP 46, FN 74, FP 52) | 0.00 (TP 0, FN 3, FP 38) | 0.00 (TP 0, FN 45, FP 14) | 0.00 (TP 0, FN 25, FP 45) | 0.00 (TP 0, FN 13, FP 0) | 1.00 (TP 6, FN 0, FP 0) |
 | agentodrl-shacl | 0.24 (TP 22, FN 98, FP 38) | 0.00 (TP 0, FN 3, FP 38) | 0.00 (TP 0, FN 45, FP 24) | 0.00 (TP 0, FN 25, FP 73) | 0.00 (TP 0, FN 13, FP 0) | 1.00 (TP 6, FN 0, FP 0) |
